@@ -2,15 +2,15 @@
   "windows": [
     {
       "window": "week",
-      "rangeStart": "2026-11-21",
-      "rangeEnd": "2026-11-27",
-      "updatedAt": "2026-11-27T22:26:51+08:00",
+      "rangeStart": "2026-11-22",
+      "rangeEnd": "2026-11-28",
+      "updatedAt": "2026-11-28T22:22:34+08:00",
       "coverageCount": 6,
       "mode": "generated",
       "insights": [
         {
           "title": "Agent从演示走向生产治理",
-          "summary": "本周多期日报显示，Agent 应用的重心从“能不能做”转向“如何可控地做”：Google 工程师提出 Learn、Guard、Review、Score 四层生产路线，企业侧开始用检查清单评估 Copilot Studio 项目，开发者则讨论上下文漂移、工具权限与数据库误操作等风险。影响是组织采用 Agent 前需先补齐审查、评分与权限边界，而非只比较模型能力。",
+          "summary": "本周多期日报显示，Agent 应用的重心从“能不能做”转向“如何可控地做”：Google 工程师提出 Learn、Guard、Review、Score 四层生产路线图，Google 要求 Agent 经 Workspace MCP 服务器访问 Gmail、Drive，Claude Code 团队推出 PR 审查与守护智能体。这意味着企业采用 Agent 时，权限边界、审查与评分环节正成为落地前提，而非事后补丁。",
           "sources": [
             {
               "title": "Google engineers publish a four-layer roadmap for running AI agents in production",
@@ -18,56 +18,66 @@
               "publishedAt": "2026-11-26"
             },
             {
-              "title": "7 Questions to Answer Before Your Company Builds a Copilot Studio Agent",
-              "url": "https://medium.com/tsinfo-technologies/7-questions-to-answer-before-your-company-builds-a-copilot-studio-agent-f1f1f4084516?source=rss------artificial_intelligence-5",
-              "publishedAt": "2026-11-26"
-            },
-            {
-              "title": "上下文漂移如何影响你的 AI Agent：470 项实验与一个免费的 MCP 解法",
-              "url": "https://aihot.news/items/br6usy3mxv1q0mzxhgf9y8qam",
-              "publishedAt": "2026-11-26"
-            }
-          ]
-        },
-        {
-          "title": "编码Agent进入代码审查与交付链",
-          "summary": "编码 Agent 正从补全代码扩展到 PR 审查、CI 修复与合并冲突处理：Claude Code 团队推出 Code Review、PR Steward 等智能体，GitHub 也将 Copilot 代码审查计费默认归到组织。与此同时，开发者强调 AI 审查结果需稳定映射为告警，避免措辞变化制造重复噪音。影响是代码审查成为 Agent 落地最明确的组织级工作流入口。",
-          "sources": [
-            {
-              "title": "Claude Code 团队发布实用指南讲解 Claude Ship 的 PR 审查与守护用法",
-              "url": "https://aihot.news/items/uyodjb16jngloilypsm1d3q0d",
-              "publishedAt": "2026-11-25"
-            },
-            {
-              "title": "Copilot code review billing will default to the organization",
-              "url": "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization",
-              "publishedAt": "2026-11-26"
-            },
-            {
-              "title": "From AI Findings to SARIF: Keep Alerts Stable Across Runs",
-              "url": "https://dev.to/pavelespitia/from-ai-findings-to-sarif-keep-alerts-stable-across-runs-2329",
-              "publishedAt": "2026-11-27"
-            }
-          ]
-        },
-        {
-          "title": "办公套件与垂直场景被Agent接管",
-          "summary": "办公与垂直行业出现明确的 Agent 接入路径：Google 将 Workspace MCP 服务器正式开放并计划要求 Agent 经其访问 Gmail、Drive 等服务，千问 App 开放代打电话，Figma 演示用 Specs 与 agent 生成开发计划。影响是 Agent 不再停留在聊天框，而是嵌入邮件、日程、设计交付与电话沟通等具体流程，组织需同步调整权限与数据驻留策略。",
-          "sources": [
-            {
               "title": "Google 强制 AI Agent 走 Workspace MCP 服务器，Gmail 服务器不能发邮件",
               "url": "https://aihot.news/items/vboh9u5yjfjgj1ha6rl804tkh",
               "publishedAt": "2026-11-26"
             },
             {
-              "title": "千问APP免费开放千问Go打电话服务，经授权可代打电话和定时来电",
-              "url": "https://aihot.news/items/cebavio3uyjwli5r3imsuq1si",
+              "title": "Claude Code 团队发布实用指南讲解 Claude Ship 的 PR 审查与守护用法",
+              "url": "https://aihot.news/items/uyodjb16jngloilypsm1d3q0d",
+              "publishedAt": "2026-11-25"
+            }
+          ]
+        },
+        {
+          "title": "技能包与工作台成编程新形态",
+          "summary": "开发者社区连续多日围绕 Claude Code 技能包展开：Claude-BugHunter 以技能包形式封装漏洞挖掘流程，superpowers 提供技能框架与方法论，也有人警告批量安装技能会悄悄损害代码库。同时出现自建 AI 工程工作台、多模型协同调度的实践。编程工作流正从单一对话转向可复用技能、多 Agent 分工与统一工作台的组织方式。",
+          "sources": [
+            {
+              "title": "elementalsouls/Claude-BugHunter",
+              "url": "https://github.com/elementalsouls/Claude-BugHunter",
+              "publishedAt": "2026-11-28"
+            },
+            {
+              "title": "obra/superpowers",
+              "url": "https://github.com/obra/superpowers",
+              "publishedAt": "2026-11-28"
+            },
+            {
+              "title": "Why Bulk-Installing Skills in Claude Code and Antigravity Is Quietly Hurting Your Codebase",
+              "url": "https://dev.to/aligh98/why-bulk-installing-skills-in-claude-code-and-antigravity-is-quietly-hurting-your-codebase-481c",
+              "publishedAt": "2026-11-28"
+            },
+            {
+              "title": "卡兹克分享 Claude、GPT、Gemini 三模型协同调度方法",
+              "url": "https://aihot.news/items/hz782dpcwhurj6584rtd13eaf",
+              "publishedAt": "2026-11-23"
+            }
+          ]
+        },
+        {
+          "title": "垂直场景落地伴随权限与信任风险",
+          "summary": "客服、销售、法务等垂直场景出现可复用的 Agent 落地案例，如 Richpanel 用 GPT-6 系列自动化支持流程、Clay 用 Codex 与 ChatGPT 辅助销售研究。但同期也曝出 Agent 访问私有链接、工具输出引发攻击、数据库误操作等风险，说明行业采用正从“接入模型”转向“设计权限与审计”，信任机制成为垂直落地的关键变量。",
+          "sources": [
+            {
+              "title": "Richpanel helps companies automate 50% of support in 30 days",
+              "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
               "publishedAt": "2026-11-25"
             },
             {
-              "title": "Figma 演示用 Specs 与 Figma agent 把上下文变成可实现的开发计划",
-              "url": "https://aihot.news/items/w612ivonntodntv1ydkt2lqwh",
-              "publishedAt": "2026-11-21"
+              "title": "Clay helps sales teams win with Codex and ChatGPT",
+              "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+              "publishedAt": "2026-11-26"
+            },
+            {
+              "title": "Dragos 调查称 MiniMax 在用户请求不存储的情况下仍打开提示词中的私有链接",
+              "url": "https://aihot.news/items/v5fxjqr2vapkk9vn1j9a8ke96",
+              "publishedAt": "2026-11-27"
+            },
+            {
+              "title": "A Routine Docs Lookup Carried the Attack: What ContextCrush (CVE-2026-75130) Teaches About Gating Actions Caused by Tool Output",
+              "url": "https://dev.to/ginigenai_hp_0ae441ead91f/a-routine-docs-lookup-carried-the-attack-what-contextcrush-cve-2026-75130-teaches-about-gating-gi4",
+              "publishedAt": "2026-11-22"
             }
           ]
         }
