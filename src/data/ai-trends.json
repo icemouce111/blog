@@ -2,25 +2,25 @@
   "windows": [
     {
       "window": "week",
-      "rangeStart": "2026-11-22",
-      "rangeEnd": "2026-11-28",
-      "updatedAt": "2026-11-28T22:22:34+08:00",
+      "rangeStart": "2026-11-23",
+      "rangeEnd": "2026-11-29",
+      "updatedAt": "2026-11-29T21:46:52+08:00",
       "coverageCount": 6,
       "mode": "generated",
       "insights": [
         {
-          "title": "Agent从演示走向生产治理",
-          "summary": "本周多期日报显示，Agent 应用的重心从“能不能做”转向“如何可控地做”：Google 工程师提出 Learn、Guard、Review、Score 四层生产路线图，Google 要求 Agent 经 Workspace MCP 服务器访问 Gmail、Drive，Claude Code 团队推出 PR 审查与守护智能体。这意味着企业采用 Agent 时，权限边界、审查与评分环节正成为落地前提，而非事后补丁。",
+          "title": "编码智能体从单点试用走向工程化治理",
+          "summary": "本周多期日报显示，编码智能体正从单对话框试用转向带规则、计划与审查的工程化工作流：开发者讨论 Antigravity 的 Rules、Plan 与双模型接力，也反思批量安装技能对代码库的隐性伤害；Claude Code 团队推出含 PR 审查与守护智能体的 Claude Ship。应用层影响是团队开始把智能体纳入代码评审与合并流程，而非只当补全工具。",
           "sources": [
             {
-              "title": "Google engineers publish a four-layer roadmap for running AI agents in production",
-              "url": "https://ai.sulat.com/google-engineers-publish-a-four-layer-roadmap-for-running-ai-agents-in-production-073baeef86bb?source=rss------artificial_intelligence-5",
-              "publishedAt": "2026-11-26"
+              "title": "Antigravity 进阶工作流全解：从 Rules、Plan、Grill-me 到双模型接力、Swarm 与动态工作流",
+              "url": "https://www.cnblogs.com/iwanc/p/23814667",
+              "publishedAt": "2026-11-29"
             },
             {
-              "title": "Google 强制 AI Agent 走 Workspace MCP 服务器，Gmail 服务器不能发邮件",
-              "url": "https://aihot.news/items/vboh9u5yjfjgj1ha6rl804tkh",
-              "publishedAt": "2026-11-26"
+              "title": "Why Bulk-Installing Skills in Claude Code and Antigravity Is Quietly Hurting Your Codebase",
+              "url": "https://dev.to/aligh98/why-bulk-installing-skills-in-claude-code-and-antigravity-is-quietly-hurting-your-codebase-481c",
+              "publishedAt": "2026-11-28"
             },
             {
               "title": "Claude Code 团队发布实用指南讲解 Claude Ship 的 PR 审查与守护用法",
@@ -30,54 +30,49 @@
           ]
         },
         {
-          "title": "技能包与工作台成编程新形态",
-          "summary": "开发者社区连续多日围绕 Claude Code 技能包展开：Claude-BugHunter 以技能包形式封装漏洞挖掘流程，superpowers 提供技能框架与方法论，也有人警告批量安装技能会悄悄损害代码库。同时出现自建 AI 工程工作台、多模型协同调度的实践。编程工作流正从单一对话转向可复用技能、多 Agent 分工与统一工作台的组织方式。",
+          "title": "Agent 接入企业系统需权限与数据边界",
+          "summary": "围绕 Agent 进入生产系统，本周信号集中在权限与数据边界：Google 要求 Agent 经 Workspace MCP 服务器访问 Gmail、Drive 等服务，直接调用 REST API 将受限；有文章指出数据驻留与 Agent 权限必须分开设计；另有实测称模型在多数运行中察觉文件冲突却不主动告知用户。应用层意味着企业采用 Agent 时，接入方式与授权策略正成为落地前提。",
           "sources": [
             {
-              "title": "elementalsouls/Claude-BugHunter",
-              "url": "https://github.com/elementalsouls/Claude-BugHunter",
-              "publishedAt": "2026-11-28"
+              "title": "Google 强制 AI Agent 走 Workspace MCP 服务器，Gmail 服务器不能发邮件",
+              "url": "https://aihot.news/items/vboh9u5yjfjgj1ha6rl804tkh",
+              "publishedAt": "2026-11-26"
             },
             {
-              "title": "obra/superpowers",
-              "url": "https://github.com/obra/superpowers",
-              "publishedAt": "2026-11-28"
+              "title": "Private AI Is Not Enough: Why Data Residency and Agent Permissions Must Be Separate",
+              "url": "https://medium.com/@agents_78378/private-ai-is-not-enough-why-data-residency-and-agent-permissions-must-be-separate-4291e586dbb0?source=rss------artificial_intelligence-5",
+              "publishedAt": "2026-11-25"
             },
             {
-              "title": "Why Bulk-Installing Skills in Claude Code and Antigravity Is Quietly Hurting Your Codebase",
-              "url": "https://dev.to/aligh98/why-bulk-installing-skills-in-claude-code-and-antigravity-is-quietly-hurting-your-codebase-481c",
-              "publishedAt": "2026-11-28"
-            },
-            {
-              "title": "卡兹克分享 Claude、GPT、Gemini 三模型协同调度方法",
-              "url": "https://aihot.news/items/hz782dpcwhurj6584rtd13eaf",
-              "publishedAt": "2026-11-23"
+              "title": "上下文漂移如何影响你的 AI Agent：470 项实验与一个免费的 MCP 解法",
+              "url": "https://aihot.news/items/br6usy3mxv1q0mzxhgf9y8qam",
+              "publishedAt": "2026-11-26"
             }
           ]
         },
         {
-          "title": "垂直场景落地伴随权限与信任风险",
-          "summary": "客服、销售、法务等垂直场景出现可复用的 Agent 落地案例，如 Richpanel 用 GPT-6 系列自动化支持流程、Clay 用 Codex 与 ChatGPT 辅助销售研究。但同期也曝出 Agent 访问私有链接、工具输出引发攻击、数据库误操作等风险，说明行业采用正从“接入模型”转向“设计权限与审计”，信任机制成为垂直落地的关键变量。",
+          "title": "垂直场景出现可交付的 Agent 产品形态",
+          "summary": "本周应用层出现更具体的垂直 Agent：可短信交互的 A/B 测试智能体在独立分支改站并附前后截图；客服 Agent 被要求不止回答问题；千问 Go 经授权可代打电话、定时来电。同时创作者侧出现 AI 电影挑战赛与推荐合作等变现入口。趋势是 Agent 从通用问答下沉到营销、客服、生活服务与内容创作等可交付场景。",
           "sources": [
             {
-              "title": "Richpanel helps companies automate 50% of support in 30 days",
-              "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
+              "title": "We built an A/B testing agent you can text, and taught it not to overclaim",
+              "url": "https://dev.to/prxmy/we-built-an-ab-testing-agent-you-can-text-and-taught-it-not-to-overclaim-5fk2",
+              "publishedAt": "2026-11-29"
+            },
+            {
+              "title": "What I Learned Building an AI Customer Service Agent That Does More Than Answer Questions",
+              "url": "https://dev.to/amol_walunj_d2ca1ae7a2241/what-i-learned-building-an-ai-customer-service-agent-that-does-more-than-answer-questions-2e74",
+              "publishedAt": "2026-11-29"
+            },
+            {
+              "title": "千问APP免费开放千问Go打电话服务，经授权可代打电话和定时来电",
+              "url": "https://aihot.news/items/cebavio3uyjwli5r3imsuq1si",
               "publishedAt": "2026-11-25"
             },
             {
-              "title": "Clay helps sales teams win with Codex and ChatGPT",
-              "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-              "publishedAt": "2026-11-26"
-            },
-            {
-              "title": "Dragos 调查称 MiniMax 在用户请求不存储的情况下仍打开提示词中的私有链接",
-              "url": "https://aihot.news/items/v5fxjqr2vapkk9vn1j9a8ke96",
-              "publishedAt": "2026-11-27"
-            },
-            {
-              "title": "A Routine Docs Lookup Carried the Attack: What ContextCrush (CVE-2026-75130) Teaches About Gating Actions Caused by Tool Output",
-              "url": "https://dev.to/ginigenai_hp_0ae441ead91f/a-routine-docs-lookup-carried-the-attack-what-contextcrush-cve-2026-75130-teaches-about-gating-gi4",
-              "publishedAt": "2026-11-22"
+              "title": "AKOOL AI 电影挑战赛",
+              "url": "https://akool.com/zh/aifilmchallenge",
+              "publishedAt": "2026-11-29"
             }
           ]
         }
@@ -85,57 +80,62 @@
     },
     {
       "window": "month",
-      "rangeStart": "2026-10-19",
-      "rangeEnd": "2026-11-17",
-      "updatedAt": "2026-11-17T16:15:30+08:00",
+      "rangeStart": "2026-11-02",
+      "rangeEnd": "2026-11-29",
+      "updatedAt": "2026-11-29T21:46:52+08:00",
       "coverageCount": 14,
       "mode": "generated",
       "insights": [
         {
-          "title": "Agent技能从私有配置走向可移植资产",
-          "summary": "Agent Skills被捐给基金会托管，社区同时出现安全审计、设计、视频剪辑等技能包，技能开始以SKILL.md形式跨运行时复用。应用层影响是团队把提示词升级为可版本管理的技能目录，交付质量更依赖技能来源审计与验收标准，而非单次提问技巧。",
+          "title": "Agent从演示走向生产治理",
+          "summary": "本月多期日报显示，Agent 应用重心从模型能力转向生产化治理：Google 工程师提出 Learn、Guard、Review、Score 四层路线，企业开始追问上线前该回答哪些问题，开发者则围绕权限、沙箱与人工介入补边界。影响是团队交付物从提示词变为可审计的流程与策略资产。",
           "sources": [
             {
-              "title": "Donating Agent Skills to the Agentic AI Foundation",
+              "title": "Google engineers publish a four-layer roadmap for running AI agents in production",
+              "url": "https://ai.sulat.com/google-engineers-publish-a-four-layer-roadmap-for-running-ai-agents-in-production-073baeef86bb?source=rss------artificial_intelligence-5",
+              "publishedAt": "2026-11-26"
+            },
+            {
+              "title": "7 Questions to Answer Before Your Company Builds a Copilot Studio Agent",
+              "url": "https://medium.com/tsinfo-technologies/7-questions-to-answer-before-your-company-builds-a-copilot-studio-agent-f1f1f4084516?source=rss------artificial_intelligence-5",
+              "publishedAt": "2026-11-26"
+            }
+          ]
+        },
+        {
+          "title": "技能包成可复用工作流资产",
+          "summary": "Agent Skills 被捐给基金会托管，GitHub 上出现面向安全审计、Bug 猎取、调研与交易等场景的技能合集，社区也在讨论批量安装技能反而拖累代码库。应用层变化是团队把重复操作沉淀为带触发条件与验收标准的技能包，并纳入版本管理，而非每次重写提示词。",
+          "sources": [
+            {
+              "title": "Anthropic 把 Agent Skills 捐给 Agentic AI Foundation",
               "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
               "publishedAt": "2026-11-02"
             },
             {
-              "title": "cloudflare/security-audit-skill",
-              "url": "https://github.com/cloudflare/security-audit-skill",
-              "publishedAt": "2026-11-07"
+              "title": "Why Bulk-Installing Skills in Claude Code and Antigravity Is Quietly Hurting Your Codebase",
+              "url": "https://dev.to/aligh98/why-bulk-installing-skills-in-claude-code-and-antigravity-is-quietly-hurting-your-codebase-481c",
+              "publishedAt": "2026-11-28"
             }
           ]
         },
         {
-          "title": "企业办公AI从个人试用转向流程嵌入",
-          "summary": "律所尽调、企业内部法律知识、工单审批与全员办公助手等案例显示，AI正被嵌入具体岗位流程：AI做初筛归类与摘要，人做判断签字。对组织的含义是推广路径从个人效率工具转向可展示的部门案例与流程改造，合规与复核环节成为落地前提。",
+          "title": "办公与垂直流程被Agent接管",
+          "summary": "企业侧案例集中在具体岗位任务：律所用 AI 分组尽调文档再由律师复核，客服平台用模型与工具自动化支持流程，ChatGPT 推出面向销售的插件与 Space 统一管理页面、幻灯片和文件。变化在于 AI 从问答框进入工单、合同、销售等流程，人负责判断与签字。",
           "sources": [
             {
-              "title": "Legora is building the agentic operating system for legal work",
-              "url": "https://openai.com/index/legora-agentic-operating-system-for-legal-work",
-              "publishedAt": "2026-10-28"
+              "title": "Connected intelligence for in-house legal",
+              "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
+              "publishedAt": "2026-11-25"
             },
             {
-              "title": "How AT&T is rethinking in-house legal work with OpenAI",
-              "url": "https://openai.com/index/att-legal",
-              "publishedAt": "2026-10-23"
-            }
-          ]
-        },
-        {
-          "title": "Agent进入运维与安全值守场景",
-          "summary": "面向生产环境的AI值班与可观测产品集中出现，覆盖故障修复、SRE运维与代码扫描告警自动修复，Agent从辅助编码延伸到线上值守与安全响应。影响在于团队需同步建立权限边界、告警复核与成本控制，否则自动化动作会放大误判风险。",
-          "sources": [
-            {
-              "title": "Polylane",
-              "url": "https://www.producthunt.com/products/polylane/launches/polylane",
-              "publishedAt": "2026-10-28"
+              "title": "Richpanel helps companies automate 50% of support in 30 days",
+              "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
+              "publishedAt": "2026-11-25"
             },
             {
-              "title": "Agentic autofix for code scanning alerts general availability",
-              "url": "https://github.blog/changelog/2026-10-15-agentic-autofix-for-code-scanning-alerts-general-availability",
-              "publishedAt": "2026-10-19"
+              "title": "Introducing ChatGPT for Sales",
+              "url": "https://openai.com/index/introducing-chatgpt-for-sales",
+              "publishedAt": "2026-11-18"
             }
           ]
         }
