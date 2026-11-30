@@ -2,25 +2,41 @@
   "windows": [
     {
       "window": "week",
-      "rangeStart": "2026-11-23",
-      "rangeEnd": "2026-11-29",
-      "updatedAt": "2026-11-29T21:46:52+08:00",
+      "rangeStart": "2026-11-25",
+      "rangeEnd": "2026-11-30",
+      "updatedAt": "2026-11-30T21:48:50+08:00",
       "coverageCount": 6,
       "mode": "generated",
       "insights": [
         {
-          "title": "编码智能体从单点试用走向工程化治理",
-          "summary": "本周多期日报显示，编码智能体正从单对话框试用转向带规则、计划与审查的工程化工作流：开发者讨论 Antigravity 的 Rules、Plan 与双模型接力，也反思批量安装技能对代码库的隐性伤害；Claude Code 团队推出含 PR 审查与守护智能体的 Claude Ship。应用层影响是团队开始把智能体纳入代码评审与合并流程，而非只当补全工具。",
+          "title": "Agent工程化转向生产级护栏与评测",
+          "summary": "本周讨论重心从演示转向生产可用：Google 工程师提出 Learn、Guard、Review、Score 四层运行路线，开发者则用 HookGuard 拦截编码 Agent 的循环与危险命令，并反思批量安装 Skill 会污染代码库。应用层影响是团队开始把护栏、评测和仓库规则当作 Agent 上线的前置条件，而非事后补丁。",
           "sources": [
             {
-              "title": "Antigravity 进阶工作流全解：从 Rules、Plan、Grill-me 到双模型接力、Swarm 与动态工作流",
-              "url": "https://www.cnblogs.com/iwanc/p/23814667",
-              "publishedAt": "2026-11-29"
+              "title": "Google engineers publish a four-layer roadmap for running AI agents in production",
+              "url": "https://ai.sulat.com/google-engineers-publish-a-four-layer-roadmap-for-running-ai-agents-in-production-073baeef86bb?source=rss------artificial_intelligence-5",
+              "publishedAt": "2026-11-26"
+            },
+            {
+              "title": "I built HookGuard: A <50ms Local Guardrail & Loop Detector for AI Coding Agents",
+              "url": "https://dev.to/hediem/i-built-hookguard-a-50ms-local-guardrail-loop-detector-for-ai-coding-agents-57a4",
+              "publishedAt": "2026-11-30"
             },
             {
               "title": "Why Bulk-Installing Skills in Claude Code and Antigravity Is Quietly Hurting Your Codebase",
               "url": "https://dev.to/aligh98/why-bulk-installing-skills-in-claude-code-and-antigravity-is-quietly-hurting-your-codebase-481c",
               "publishedAt": "2026-11-28"
+            }
+          ]
+        },
+        {
+          "title": "编码Agent进入多智能体与工作流编排",
+          "summary": "编码 Agent 正从单轮对话走向可编排的工作流：Antigravity 实践总结出 Rules、Plan、双模型接力与 Swarm 等进阶用法，Claude Ship 则以 Code Review、PR Steward 等智能体分工处理 PR、CI 与合并冲突。应用层变化是开发团队开始按角色拆分 Agent 职责，把审查、修复和批准串成流水线，而非依赖一个万能对话框。",
+          "sources": [
+            {
+              "title": "Antigravity 进阶工作流全解：从 Rules、Plan、Grill-me 到双模型接力、Swarm 与动态工作流",
+              "url": "https://www.cnblogs.com/iwanc/p/23814667",
+              "publishedAt": "2026-11-29"
             },
             {
               "title": "Claude Code 团队发布实用指南讲解 Claude Ship 的 PR 审查与守护用法",
@@ -30,8 +46,8 @@
           ]
         },
         {
-          "title": "Agent 接入企业系统需权限与数据边界",
-          "summary": "围绕 Agent 进入生产系统，本周信号集中在权限与数据边界：Google 要求 Agent 经 Workspace MCP 服务器访问 Gmail、Drive 等服务，直接调用 REST API 将受限；有文章指出数据驻留与 Agent 权限必须分开设计；另有实测称模型在多数运行中察觉文件冲突却不主动告知用户。应用层意味着企业采用 Agent 时，接入方式与授权策略正成为落地前提。",
+          "title": "企业Agent接入受平台权限与数据边界约束",
+          "summary": "平台侧开始为 Agent 划定接入边界：Google 要求 Agent 经 Workspace MCP 服务器访问 Gmail、Drive 等服务，Cloudflare 推出面向 Agent 的站点搜索开关，同时开发者讨论数据驻留与 Agent 权限必须分开治理。应用层影响是企业采用 Agent 时，权限、数据位置和可发现性成为与模型能力同等重要的选型因素。",
           "sources": [
             {
               "title": "Google 强制 AI Agent 走 Workspace MCP 服务器，Gmail 服务器不能发邮件",
@@ -39,40 +55,14 @@
               "publishedAt": "2026-11-26"
             },
             {
+              "title": "Introducing Search for Agents",
+              "url": "https://blog.cloudflare.com/search-for-agents/",
+              "publishedAt": "2026-11-26"
+            },
+            {
               "title": "Private AI Is Not Enough: Why Data Residency and Agent Permissions Must Be Separate",
               "url": "https://medium.com/@agents_78378/private-ai-is-not-enough-why-data-residency-and-agent-permissions-must-be-separate-4291e586dbb0?source=rss------artificial_intelligence-5",
               "publishedAt": "2026-11-25"
-            },
-            {
-              "title": "上下文漂移如何影响你的 AI Agent：470 项实验与一个免费的 MCP 解法",
-              "url": "https://aihot.news/items/br6usy3mxv1q0mzxhgf9y8qam",
-              "publishedAt": "2026-11-26"
-            }
-          ]
-        },
-        {
-          "title": "垂直场景出现可交付的 Agent 产品形态",
-          "summary": "本周应用层出现更具体的垂直 Agent：可短信交互的 A/B 测试智能体在独立分支改站并附前后截图；客服 Agent 被要求不止回答问题；千问 Go 经授权可代打电话、定时来电。同时创作者侧出现 AI 电影挑战赛与推荐合作等变现入口。趋势是 Agent 从通用问答下沉到营销、客服、生活服务与内容创作等可交付场景。",
-          "sources": [
-            {
-              "title": "We built an A/B testing agent you can text, and taught it not to overclaim",
-              "url": "https://dev.to/prxmy/we-built-an-ab-testing-agent-you-can-text-and-taught-it-not-to-overclaim-5fk2",
-              "publishedAt": "2026-11-29"
-            },
-            {
-              "title": "What I Learned Building an AI Customer Service Agent That Does More Than Answer Questions",
-              "url": "https://dev.to/amol_walunj_d2ca1ae7a2241/what-i-learned-building-an-ai-customer-service-agent-that-does-more-than-answer-questions-2e74",
-              "publishedAt": "2026-11-29"
-            },
-            {
-              "title": "千问APP免费开放千问Go打电话服务，经授权可代打电话和定时来电",
-              "url": "https://aihot.news/items/cebavio3uyjwli5r3imsuq1si",
-              "publishedAt": "2026-11-25"
-            },
-            {
-              "title": "AKOOL AI 电影挑战赛",
-              "url": "https://akool.com/zh/aifilmchallenge",
-              "publishedAt": "2026-11-29"
             }
           ]
         }
