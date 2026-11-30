@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-11-30",
   "collection": {
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "searches": 2,
     "searchFailures": 0,
     "discovered": 1,
     "pagesChecked": 10,
-    "pageFailures": 2,
-    "verified": 2,
+    "pageFailures": 1,
+    "verified": 1,
     "directoriesChecked": 1,
     "modelStatus": "completed",
     "discoveryFingerprint": "469404ab43bd470a06012d23222d209533604aaf8d4a87f4d944743f78434b54",
@@ -612,7 +612,7 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-11-30",
       "discoveredAt": "2026-11-18",
       "pendingReason": "官方页面发生变化或需重新确认",
       "checkNote": "金额或门槛数字不受对应原文支持"
@@ -938,7 +938,7 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-11-30",
       "discoveredAt": "2026-11-19",
       "pendingReason": "官方页面发生变化或需重新确认",
       "checkNote": "奖励或门槛缺少官方原文证据"
@@ -1091,7 +1091,7 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-11-30",
       "discoveredAt": "2026-11-17",
       "pendingReason": "本次未能读取官方细则，待重新核实",
       "checkNote": "本次未读到完整官方页面，保留上次核验日期"
@@ -1117,10 +1117,10 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-11-30",
       "discoveredAt": "2026-11-19",
       "pendingReason": "官方页面发生变化或需重新确认",
-      "checkNote": "奖励或门槛缺少官方原文证据"
+      "checkNote": "金额或门槛数字不受对应原文支持"
     },
     {
       "id": "discovered-70b1875100f6",
@@ -1193,7 +1193,7 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-11-30",
       "discoveredAt": "2026-11-17",
       "pendingReason": "官方页面发生变化或需重新确认",
       "checkNote": "金额或门槛数字不受对应原文支持"
@@ -1419,7 +1419,7 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-11-30",
       "discoveredAt": "2026-11-17",
       "pendingReason": "官方页面发生变化或需重新确认",
       "checkNote": "奖励或门槛缺少官方原文证据"
@@ -1715,6 +1715,31 @@
       "pendingReason": "新发现，尚未完成官方身份与活动细则核验"
     },
     {
+      "id": "discovered-ca8e7cd65b3d",
+      "title": "好创意大赛官网",
+      "discoverySummary": "页面介绍百度 AI 互动内容专项赛的投稿平台和截止时间；参赛资格与具体规则需核实。",
+      "discoveryEngine": "codex-web",
+      "organizer": "待核实",
+      "type": "新活动线索",
+      "url": "",
+      "sourceUrl": "https://www.cdec.org.cn/articleDetail/2552",
+      "rewardTypes": [],
+      "reward": "奖励细则待核实",
+      "requirements": "参与门槛待核实",
+      "deadline": null,
+      "deadlineKind": "unknown",
+      "deadlineText": "截止时间待核实",
+      "fitStage": "apply",
+      "fit": "需核对是否适合起步阶段的AI内容创作",
+      "minFollowers": null,
+      "priority": 50,
+      "verification": "pending",
+      "verifiedAt": null,
+      "checkedAt": null,
+      "discoveredAt": "2026-11-30",
+      "pendingReason": "新发现，尚未完成官方身份与活动细则核验"
+    },
+    {
       "id": "discovered-cdcc172ed296",
       "title": "Fiava Creator Program: Brief & Agreement | Fiava",
       "discoverySummary": "介绍创作者内容合作、按观看表现计酬及邀请流程；地区、任务授权和付款条件待核实。",
@@ -1806,7 +1831,7 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-11-30",
       "discoveredAt": "2026-11-17",
       "pendingReason": "官方页面发生变化或需重新确认",
       "checkNote": "金额或门槛数字不受对应原文支持"
@@ -2005,8 +2030,8 @@
       "minFollowers": null,
       "priority": 72,
       "verification": "official",
-      "verifiedAt": "2026-11-28",
-      "checkedAt": "2026-11-28",
+      "verifiedAt": "2026-11-30",
+      "checkedAt": "2026-11-30",
       "sourceHash": "0f6568e355a9dd9d41ec0ef3373b8eb0366994e5a7c72629d431b98d750110dd"
     },
     {
