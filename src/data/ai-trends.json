@@ -3,14 +3,35 @@
     {
       "window": "week",
       "rangeStart": "2026-11-25",
-      "rangeEnd": "2026-11-30",
-      "updatedAt": "2026-11-30T21:48:50+08:00",
-      "coverageCount": 6,
+      "rangeEnd": "2026-12-01",
+      "updatedAt": "2026-12-01T21:51:06+08:00",
+      "coverageCount": 7,
       "mode": "generated",
       "insights": [
         {
-          "title": "Agent工程化转向生产级护栏与评测",
-          "summary": "本周讨论重心从演示转向生产可用：Google 工程师提出 Learn、Guard、Review、Score 四层运行路线，开发者则用 HookGuard 拦截编码 Agent 的循环与危险命令，并反思批量安装 Skill 会污染代码库。应用层影响是团队开始把护栏、评测和仓库规则当作 Agent 上线的前置条件，而非事后补丁。",
+          "title": "编码智能体从写代码转向工程化护栏",
+          "summary": "本周开发者讨论的焦点不再是模型能否写代码，而是如何给编码智能体加约束：规则文件被绕过、批量安装技能反而污染代码库、编辑测试循环不应等待 CI、本地护栏与循环检测工具出现。这说明团队正把智能体纳入可审计的工程流程，用技能、钩子和仓库布局来兜住质量，而非单纯依赖模型能力。",
+          "sources": [
+            {
+              "title": "I Made My AI Agent Rule Files Read-Only. 5 of 8 Edits Still Bypassed It",
+              "url": "https://dev.to/seanjhkwon/i-made-my-ai-agent-rule-files-read-only-5-of-8-edits-still-bypassed-it-and-the-real-fix-broke-git-41mj",
+              "publishedAt": "2026-12-01"
+            },
+            {
+              "title": "Why Bulk-Installing Skills in Claude Code and Antigravity Is Quietly Hurting Your Codebase",
+              "url": "https://dev.to/aligh98/why-bulk-installing-skills-in-claude-code-and-antigravity-is-quietly-hurting-your-codebase-481c",
+              "publishedAt": "2026-11-28"
+            },
+            {
+              "title": "Why a coding agent's edit-test loop should not wait on CI",
+              "url": "https://dev.to/sandscale/why-a-coding-agents-edit-test-loop-should-not-wait-on-ci-53p7",
+              "publishedAt": "2026-12-01"
+            }
+          ]
+        },
+        {
+          "title": "多智能体协作进入生产编排与审查",
+          "summary": "Agent swarm 与多审查智能体成为本周主线：Google 工程师给出 Learn、Guard、Review、Score 四层生产路线图，GitHub Copilot 代码审查用多个互补智能体重建档位，Antigravity 推出 Orchestrator 与 /swarm。应用层的变化是审查、验证与任务分发被拆成并行角色，组织开始按风险分级配置智能体，而不是让单个对话循环包办全部工作。",
           "sources": [
             {
               "title": "Google engineers publish a four-layer roadmap for running AI agents in production",
@@ -18,51 +39,35 @@
               "publishedAt": "2026-11-26"
             },
             {
-              "title": "I built HookGuard: A <50ms Local Guardrail & Loop Detector for AI Coding Agents",
-              "url": "https://dev.to/hediem/i-built-hookguard-a-50ms-local-guardrail-loop-detector-for-ai-coding-agents-57a4",
-              "publishedAt": "2026-11-30"
+              "title": "GitHub Copilot code review 重建 Lite 与 Balanced 档位并推出新 Max 档",
+              "url": "https://aihot.news/items/a2cu897elot1wbp3w267u0hgz",
+              "publishedAt": "2026-12-01"
             },
             {
-              "title": "Why Bulk-Installing Skills in Claude Code and Antigravity Is Quietly Hurting Your Codebase",
-              "url": "https://dev.to/aligh98/why-bulk-installing-skills-in-claude-code-and-antigravity-is-quietly-hurting-your-codebase-481c",
-              "publishedAt": "2026-11-28"
+              "title": "Google Antigravity 负责人 Varun Mohan 谈智能体如何重塑软件工程",
+              "url": "https://aihot.news/items/qvgc3ulngg9nhw6zficn3kikp",
+              "publishedAt": "2026-12-01"
             }
           ]
         },
         {
-          "title": "编码Agent进入多智能体与工作流编排",
-          "summary": "编码 Agent 正从单轮对话走向可编排的工作流：Antigravity 实践总结出 Rules、Plan、双模型接力与 Swarm 等进阶用法，Claude Ship 则以 Code Review、PR Steward 等智能体分工处理 PR、CI 与合并冲突。应用层变化是开发团队开始按角色拆分 Agent 职责，把审查、修复和批准串成流水线，而非依赖一个万能对话框。",
+          "title": "企业把智能体接入客服与办公系统",
+          "summary": "客服与办公场景出现可复用的落地路径：Netomi 用前沿模型构建面向企业的智能体数字体验，Richpanel 以工具和流程武装支持智能体，Google 则要求智能体经 Workspace MCP 服务器访问 Gmail、Drive 等服务。变化在于智能体从回答问题转向执行任务与接入既有系统，权限、数据驻留和接入方式随之成为组织采用的前置条件。",
           "sources": [
             {
-              "title": "Antigravity 进阶工作流全解：从 Rules、Plan、Grill-me 到双模型接力、Swarm 与动态工作流",
-              "url": "https://www.cnblogs.com/iwanc/p/23814667",
-              "publishedAt": "2026-11-29"
+              "title": "Netomi unlocks the agentic web for the enterprise",
+              "url": "https://openai.com/business/customer-stories/netomi-2026",
+              "publishedAt": "2026-12-01"
             },
             {
-              "title": "Claude Code 团队发布实用指南讲解 Claude Ship 的 PR 审查与守护用法",
-              "url": "https://aihot.news/items/uyodjb16jngloilypsm1d3q0d",
+              "title": "Richpanel helps companies automate 50% of support in 30 days",
+              "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
               "publishedAt": "2026-11-25"
-            }
-          ]
-        },
-        {
-          "title": "企业Agent接入受平台权限与数据边界约束",
-          "summary": "平台侧开始为 Agent 划定接入边界：Google 要求 Agent 经 Workspace MCP 服务器访问 Gmail、Drive 等服务，Cloudflare 推出面向 Agent 的站点搜索开关，同时开发者讨论数据驻留与 Agent 权限必须分开治理。应用层影响是企业采用 Agent 时，权限、数据位置和可发现性成为与模型能力同等重要的选型因素。",
-          "sources": [
+            },
             {
               "title": "Google 强制 AI Agent 走 Workspace MCP 服务器，Gmail 服务器不能发邮件",
               "url": "https://aihot.news/items/vboh9u5yjfjgj1ha6rl804tkh",
               "publishedAt": "2026-11-26"
-            },
-            {
-              "title": "Introducing Search for Agents",
-              "url": "https://blog.cloudflare.com/search-for-agents/",
-              "publishedAt": "2026-11-26"
-            },
-            {
-              "title": "Private AI Is Not Enough: Why Data Residency and Agent Permissions Must Be Separate",
-              "url": "https://medium.com/@agents_78378/private-ai-is-not-enough-why-data-residency-and-agent-permissions-must-be-separate-4291e586dbb0?source=rss------artificial_intelligence-5",
-              "publishedAt": "2026-11-25"
             }
           ]
         }
