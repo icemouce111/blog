@@ -2,36 +2,36 @@
   "windows": [
     {
       "window": "week",
-      "rangeStart": "2026-11-25",
-      "rangeEnd": "2026-12-01",
-      "updatedAt": "2026-12-01T21:51:06+08:00",
+      "rangeStart": "2026-11-26",
+      "rangeEnd": "2026-12-02",
+      "updatedAt": "2026-12-02T21:48:17+08:00",
       "coverageCount": 7,
       "mode": "generated",
       "insights": [
         {
-          "title": "编码智能体从写代码转向工程化护栏",
-          "summary": "本周开发者讨论的焦点不再是模型能否写代码，而是如何给编码智能体加约束：规则文件被绕过、批量安装技能反而污染代码库、编辑测试循环不应等待 CI、本地护栏与循环检测工具出现。这说明团队正把智能体纳入可审计的工程流程，用技能、钩子和仓库布局来兜住质量，而非单纯依赖模型能力。",
+          "title": "编码智能体从单轮对话转向多智能体编排",
+          "summary": "本周多期日报显示，编码智能体的工作流正从单对话框提示转向多智能体并行与动态编排：Claude Code 可一句话生成脚本运行子智能体团队，Antigravity 推出 Orchestrator、/swarm 与 Remote Agents，GitHub Copilot 代码审查也用多个独立审查智能体重建档位。这意味着团队需要重新设计任务拆分、上下文交接与结果汇总，而非只换模型。",
           "sources": [
             {
-              "title": "I Made My AI Agent Rule Files Read-Only. 5 of 8 Edits Still Bypassed It",
-              "url": "https://dev.to/seanjhkwon/i-made-my-ai-agent-rule-files-read-only-5-of-8-edits-still-bypassed-it-and-the-real-fix-broke-git-41mj",
+              "title": "Anthropic 介绍 Claude Code 动态工作流：一句话让子智能体团队跑任务",
+              "url": "https://aihot.news/items/c9nzfjb17ij3wgah6fnb4go8y",
+              "publishedAt": "2026-12-02"
+            },
+            {
+              "title": "Google Antigravity 负责人 Varun Mohan 谈智能体如何重塑软件工程",
+              "url": "https://aihot.news/items/qvgc3ulngg9nhw6zficn3kikp",
               "publishedAt": "2026-12-01"
             },
             {
-              "title": "Why Bulk-Installing Skills in Claude Code and Antigravity Is Quietly Hurting Your Codebase",
-              "url": "https://dev.to/aligh98/why-bulk-installing-skills-in-claude-code-and-antigravity-is-quietly-hurting-your-codebase-481c",
-              "publishedAt": "2026-11-28"
-            },
-            {
-              "title": "Why a coding agent's edit-test loop should not wait on CI",
-              "url": "https://dev.to/sandscale/why-a-coding-agents-edit-test-loop-should-not-wait-on-ci-53p7",
+              "title": "GitHub Copilot code review 重建 Lite 与 Balanced 档位并推出新 Max 档",
+              "url": "https://aihot.news/items/a2cu897elot1wbp3w267u0hgz",
               "publishedAt": "2026-12-01"
             }
           ]
         },
         {
-          "title": "多智能体协作进入生产编排与审查",
-          "summary": "Agent swarm 与多审查智能体成为本周主线：Google 工程师给出 Learn、Guard、Review、Score 四层生产路线图，GitHub Copilot 代码审查用多个互补智能体重建档位，Antigravity 推出 Orchestrator 与 /swarm。应用层的变化是审查、验证与任务分发被拆成并行角色，组织开始按风险分级配置智能体，而不是让单个对话循环包办全部工作。",
+          "title": "Agent 落地重心转向护栏、评测与生产运维",
+          "summary": "本周讨论集中在智能体进入生产后的可控性：Google 工程师提出 Learn、Guard、Review、Score 四层路线图，开发者分享只读规则文件仍被绕过、本地护栏与循环检测、编辑测试循环不应等待 CI 等实践，企业级可靠性基准也开始模拟多角色事务场景。应用层的变化是团队把预算从提示词转向审批、沙箱、回滚与持续评测。",
           "sources": [
             {
               "title": "Google engineers publish a four-layer roadmap for running AI agents in production",
@@ -39,35 +39,35 @@
               "publishedAt": "2026-11-26"
             },
             {
-              "title": "GitHub Copilot code review 重建 Lite 与 Balanced 档位并推出新 Max 档",
-              "url": "https://aihot.news/items/a2cu897elot1wbp3w267u0hgz",
+              "title": "I Made My AI Agent Rule Files Read-Only. 5 of 8 Edits Still Bypassed It (And the Real Fix Broke Git)",
+              "url": "https://dev.to/seanjhkwon/i-made-my-ai-agent-rule-files-read-only-5-of-8-edits-still-bypassed-it-and-the-real-fix-broke-git-41mj",
               "publishedAt": "2026-12-01"
             },
             {
-              "title": "Google Antigravity 负责人 Varun Mohan 谈智能体如何重塑软件工程",
-              "url": "https://aihot.news/items/qvgc3ulngg9nhw6zficn3kikp",
-              "publishedAt": "2026-12-01"
+              "title": "I built HookGuard: A <50ms Local Guardrail & Loop Detector for AI Coding Agents",
+              "url": "https://dev.to/hediem/i-built-hookguard-a-50ms-local-guardrail-loop-detector-for-ai-coding-agents-57a4",
+              "publishedAt": "2026-11-30"
             }
           ]
         },
         {
-          "title": "企业把智能体接入客服与办公系统",
-          "summary": "客服与办公场景出现可复用的落地路径：Netomi 用前沿模型构建面向企业的智能体数字体验，Richpanel 以工具和流程武装支持智能体，Google 则要求智能体经 Workspace MCP 服务器访问 Gmail、Drive 等服务。变化在于智能体从回答问题转向执行任务与接入既有系统，权限、数据驻留和接入方式随之成为组织采用的前置条件。",
+          "title": "垂直行业智能体从演示走向受约束的真实流程",
+          "summary": "本周出现面向具体业务的智能体实践：客服智能体被要求不猜测缺失输入、不只回答问题，A/B 测试智能体在独立分支改站并附前后截图，安全团队用编码智能体做授权测试，科研工作台加入文献定制功能。共同点是给智能体划定权限边界与人工确认点，让它在垂直流程中承担可审计的一环，而非开放式的万能助手。",
           "sources": [
             {
-              "title": "Netomi unlocks the agentic web for the enterprise",
-              "url": "https://openai.com/business/customer-stories/netomi-2026",
+              "title": "How to stop a Copilot Studio agent from guessing a missing input",
+              "url": "https://dev.to/juliaalba/how-to-stop-a-copilot-studio-agent-from-guessing-a-missing-input-40b",
               "publishedAt": "2026-12-01"
             },
             {
-              "title": "Richpanel helps companies automate 50% of support in 30 days",
-              "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-              "publishedAt": "2026-11-25"
+              "title": "We built an A/B testing agent you can text, and taught it not to overclaim",
+              "url": "https://dev.to/prxmy/we-built-an-ab-testing-agent-you-can-text-and-taught-it-not-to-overclaim-5fk2",
+              "publishedAt": "2026-11-29"
             },
             {
-              "title": "Google 强制 AI Agent 走 Workspace MCP 服务器，Gmail 服务器不能发邮件",
-              "url": "https://aihot.news/items/vboh9u5yjfjgj1ha6rl804tkh",
-              "publishedAt": "2026-11-26"
+              "title": "Google Antigravity 发布 Dataset Curator 和 Citation Checker 科学文献定制功能",
+              "url": "https://aihot.news/items/sdzv6ui1axqbuec03uoki9k8x",
+              "publishedAt": "2026-12-02"
             }
           ]
         }
@@ -139,14 +139,14 @@
     {
       "window": "year",
       "rangeStart": "2026-06-21",
-      "rangeEnd": "2026-11-02",
-      "updatedAt": "2026-11-02T21:32:42+08:00",
-      "coverageCount": 76,
+      "rangeEnd": "2026-12-02",
+      "updatedAt": "2026-12-02T21:48:17+08:00",
+      "coverageCount": 92,
       "mode": "generated",
       "insights": [
         {
-          "title": "Agent技能从私有配置走向可移植资产",
-          "summary": "Agent Skills被捐给基金会托管，GitHub把技能、自定义Agent与MCP服务器纳入用量指标，社区出现技能注册表与共享记忆项目。应用层变化是团队开始把提示词与工具组合当作可版本化、可审计的资产维护，交付质量更依赖流程设计而非单次提问。",
+          "title": "Agent技能与记忆走向可复用资产",
+          "summary": "日报显示，Agent能力正从单次提示词转向可复用、可版本化的技能包与共享记忆：Anthropic公开Skills仓库并捐给基金会，社区出现跨会话记忆与技能注册表项目。对团队而言，这意味着Agent交付更依赖技能库与记忆策略的维护，而非反复调参；个人可先把高频操作沉淀为可审计的技能条目。",
           "sources": [
             {
               "title": "Anthropic 把 Agent Skills 捐给 Agentic AI Foundation",
@@ -154,41 +154,51 @@
               "publishedAt": "2026-11-02"
             },
             {
-              "title": "Custom skills, agents, and MCP servers in usage metrics API",
-              "url": "https://github.blog/changelog/2026-10-22-custom-skills-agents-and-mcp-servers-in-usage-metrics-api",
-              "publishedAt": "2026-10-26"
+              "title": "claude-mem：把会话记忆压缩后再注入下一次会话",
+              "url": "https://github.com/thedotmack/claude-mem",
+              "publishedAt": "2026-11-02"
             }
           ]
         },
         {
-          "title": "编码Agent进入团队治理与成本核算阶段",
-          "summary": "GitHub为Copilot加入企业级Agent操作权限、模型策略API与共享自动化，Cloudflare公开用提示缓存和模型路由压低代码评审推理成本。组织采用从个人试用转向权限、预算与用量归因管理，团队需要先定义哪些操作需人工审批，再谈规模化推广。",
+          "title": "行业工作台取代通用对话框",
+          "summary": "法律、金融、医疗等垂直场景出现带数据源与权限的行业工作台：Astra for Law、ChatGPT for Financial Services、ChatGPT接入医疗数据源，律所与企业用其做文档审阅和初稿。应用层变化是AI从问答转向嵌入具体流程的“工作台”，人负责判断与签字；基层员工可先让AI做初筛归类，再人工复核。",
           "sources": [
+            {
+              "title": "Introducing Astra for Law",
+              "url": "https://openai.com/index/astra-for-law",
+              "publishedAt": "2026-09-21"
+            },
+            {
+              "title": "Introducing ChatGPT for Financial Services",
+              "url": "https://openai.com/index/introducing-chatgpt-financial-services",
+              "publishedAt": "2026-09-13"
+            },
+            {
+              "title": "Healthcare organizations can now connect EHR and additional industry data to ChatGPT",
+              "url": "https://openai.com/index/chatgpt-connects-health-records-and-healthcare-sources",
+              "publishedAt": "2026-09-04"
+            }
+          ]
+        },
+        {
+          "title": "Agent权限与安全边界成落地前提",
+          "summary": "随着编码Agent接入真实仓库与生产系统，权限最小化、沙箱与审计从最佳实践变成硬要求：Cloudflare为Workers推出细粒度授权，GitHub为Copilot加入企业级Agent操作审批，社区也出现Agent规则文件被绕过的实测。组织采用的关键不再是模型强弱，而是能否界定Agent可读可写范围并留下可追溯记录。",
+          "sources": [
+            {
+              "title": "Give every teammate and agent the right level of access to your Workers",
+              "url": "https://blog.cloudflare.com/workers-granular-authorization/",
+              "publishedAt": "2026-09-21"
+            },
             {
               "title": "Enterprise managed permissions for GitHub Copilot agent operations",
               "url": "https://github.blog/changelog/2026-09-09-enterprise-managed-permissions-for-github-copilot-agent-operations",
               "publishedAt": "2026-09-11"
             },
             {
-              "title": "Cutting our inference bill by 68% by being obsessive about optimization",
-              "url": "https://blog.cloudflare.com/obsessive-inference-optimization/",
-              "publishedAt": "2026-10-26"
-            }
-          ]
-        },
-        {
-          "title": "垂直行业工作台取代通用对话框",
-          "summary": "法律、金融、零售与政务出现带数据源和权限边界的行业工作台：律所用AI做交易尽调初筛并由律师复核，金融版本内置数据用于研究与客户材料，企业把工单审批接入聊天入口。落地重心从通用助手转向嵌入具体岗位流程，人负责判断与签字。",
-          "sources": [
-            {
-              "title": "律所用 AI 做交易尽调",
-              "url": "https://openai.com/index/ropes-gray-ai-diligence",
-              "publishedAt": "2026-11-02"
-            },
-            {
-              "title": "OpenAI 与 ServiceNow 扩大合作",
-              "url": "https://openai.com/index/openai-servicenow-partnership-expansion",
-              "publishedAt": "2026-11-02"
+              "title": "I Made My AI Agent Rule Files Read-Only. 5 of 8 Edits Still Bypassed It",
+              "url": "https://dev.to/seanjhkwon/i-made-my-ai-agent-rule-files-read-only-5-of-8-edits-still-bypassed-it-and-the-real-fix-broke-git-41mj",
+              "publishedAt": "2026-12-01"
             }
           ]
         }
