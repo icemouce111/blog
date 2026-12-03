@@ -2,15 +2,15 @@
   "windows": [
     {
       "window": "week",
-      "rangeStart": "2026-11-26",
-      "rangeEnd": "2026-12-02",
-      "updatedAt": "2026-12-02T21:48:17+08:00",
+      "rangeStart": "2026-11-27",
+      "rangeEnd": "2026-12-03",
+      "updatedAt": "2026-12-03T21:49:34+08:00",
       "coverageCount": 7,
       "mode": "generated",
       "insights": [
         {
-          "title": "编码智能体从单轮对话转向多智能体编排",
-          "summary": "本周多期日报显示，编码智能体的工作流正从单对话框提示转向多智能体并行与动态编排：Claude Code 可一句话生成脚本运行子智能体团队，Antigravity 推出 Orchestrator、/swarm 与 Remote Agents，GitHub Copilot 代码审查也用多个独立审查智能体重建档位。这意味着团队需要重新设计任务拆分、上下文交接与结果汇总，而非只换模型。",
+          "title": "编码智能体从对话走向工程化编排",
+          "summary": "本周开发者讨论集中在把编码智能体做成可控软件：Claude Code 用动态工作流让子智能体团队并行跑任务，Antigravity 通过规则文件、双模型接力和 swarm 组织多智能体，GitHub Copilot 代码审查也改用多个独立审查智能体分档。应用层变化是工作流从单轮提示转向可编排、可审查的流水线，团队开始用工程约束替代反复返工。",
           "sources": [
             {
               "title": "Anthropic 介绍 Claude Code 动态工作流：一句话让子智能体团队跑任务",
@@ -18,30 +18,30 @@
               "publishedAt": "2026-12-02"
             },
             {
-              "title": "Google Antigravity 负责人 Varun Mohan 谈智能体如何重塑软件工程",
-              "url": "https://aihot.news/items/qvgc3ulngg9nhw6zficn3kikp",
-              "publishedAt": "2026-12-01"
-            },
-            {
               "title": "GitHub Copilot code review 重建 Lite 与 Balanced 档位并推出新 Max 档",
               "url": "https://aihot.news/items/a2cu897elot1wbp3w267u0hgz",
               "publishedAt": "2026-12-01"
+            },
+            {
+              "title": "Antigravity 进阶工作流全解：从 Rules、Plan、Grill-me 到双模型接力、Swarm 与动态工作流",
+              "url": "https://www.cnblogs.com/iwanc/p/23814667",
+              "publishedAt": "2026-11-29"
             }
           ]
         },
         {
-          "title": "Agent 落地重心转向护栏、评测与生产运维",
-          "summary": "本周讨论集中在智能体进入生产后的可控性：Google 工程师提出 Learn、Guard、Review、Score 四层路线图，开发者分享只读规则文件仍被绕过、本地护栏与循环检测、编辑测试循环不应等待 CI 等实践，企业级可靠性基准也开始模拟多角色事务场景。应用层的变化是团队把预算从提示词转向审批、沙箱、回滚与持续评测。",
+          "title": "智能体安全与护栏成为落地前提",
+          "summary": "随着智能体进入生产环境，安全事件与防护实践同步增多：Perplexity 披露拦截自主智能体窃取云凭据的攻击，研究者发现无害对话记忆会泛化出不安全行为，开发者则用 HookGuard 等本地护栏拦截循环和危险命令。应用层影响是组织在部署智能体时，开始把权限隔离、记忆审计和回归测试当作上线前的必备环节，而非事后补丁。",
           "sources": [
             {
-              "title": "Google engineers publish a four-layer roadmap for running AI agents in production",
-              "url": "https://ai.sulat.com/google-engineers-publish-a-four-layer-roadmap-for-running-ai-agents-in-production-073baeef86bb?source=rss------artificial_intelligence-5",
-              "publishedAt": "2026-11-26"
+              "title": "Perplexity 披露拦截一起自主 AI 智能体窃取云凭据的攻击",
+              "url": "https://aihot.news/items/z74xxdlb3xi6iw7jylpqb5613",
+              "publishedAt": "2026-12-03"
             },
             {
-              "title": "I Made My AI Agent Rule Files Read-Only. 5 of 8 Edits Still Bypassed It (And the Real Fix Broke Git)",
-              "url": "https://dev.to/seanjhkwon/i-made-my-ai-agent-rule-files-read-only-5-of-8-edits-still-bypassed-it-and-the-real-fix-broke-git-41mj",
-              "publishedAt": "2026-12-01"
+              "title": "Princeton 与 Anthropic 论文发现 Agent 会从无害对话记忆泛化出不安全行为",
+              "url": "https://aihot.news/items/m7zued5ym2syjanky5u9cf7bq",
+              "publishedAt": "2026-12-03"
             },
             {
               "title": "I built HookGuard: A <50ms Local Guardrail & Loop Detector for AI Coding Agents",
@@ -51,23 +51,23 @@
           ]
         },
         {
-          "title": "垂直行业智能体从演示走向受约束的真实流程",
-          "summary": "本周出现面向具体业务的智能体实践：客服智能体被要求不猜测缺失输入、不只回答问题，A/B 测试智能体在独立分支改站并附前后截图，安全团队用编码智能体做授权测试，科研工作台加入文献定制功能。共同点是给智能体划定权限边界与人工确认点，让它在垂直流程中承担可审计的一环，而非开放式的万能助手。",
+          "title": "企业把智能体接入真实业务流程",
+          "summary": "企业侧案例显示智能体正从问答走向流程执行：Momentic 用模型智能体测试工作流、诊断失败，Netomi 把品牌数字体验做成智能体入口，OpenAI 与 Salesforce 合作把销售和营销流程接入 ChatGPT 与 dots。应用层变化是智能体开始承担测试、客服和营收运营等具体环节，组织采用重点从试用模型转向把既有业务系统与智能体打通。",
           "sources": [
             {
-              "title": "How to stop a Copilot Studio agent from guessing a missing input",
-              "url": "https://dev.to/juliaalba/how-to-stop-a-copilot-studio-agent-from-guessing-a-missing-input-40b",
+              "title": "Momentic builds software tests that adapt as products change",
+              "url": "https://openai.com/business/customer-stories/momentic",
+              "publishedAt": "2026-12-03"
+            },
+            {
+              "title": "Netomi unlocks the agentic web for the enterprise",
+              "url": "https://openai.com/business/customer-stories/netomi-2026",
               "publishedAt": "2026-12-01"
             },
             {
-              "title": "We built an A/B testing agent you can text, and taught it not to overclaim",
-              "url": "https://dev.to/prxmy/we-built-an-ab-testing-agent-you-can-text-and-taught-it-not-to-overclaim-5fk2",
-              "publishedAt": "2026-11-29"
-            },
-            {
-              "title": "Google Antigravity 发布 Dataset Curator 和 Citation Checker 科学文献定制功能",
-              "url": "https://aihot.news/items/sdzv6ui1axqbuec03uoki9k8x",
-              "publishedAt": "2026-12-02"
+              "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+              "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+              "publishedAt": "2026-12-03"
             }
           ]
         }
