@@ -2,71 +2,76 @@
   "windows": [
     {
       "window": "week",
-      "rangeStart": "2026-11-27",
-      "rangeEnd": "2026-12-03",
-      "updatedAt": "2026-12-03T21:49:34+08:00",
+      "rangeStart": "2026-11-28",
+      "rangeEnd": "2026-12-04",
+      "updatedAt": "2026-12-04T21:47:51+08:00",
       "coverageCount": 7,
       "mode": "generated",
       "insights": [
         {
-          "title": "编码智能体从对话走向工程化编排",
-          "summary": "本周开发者讨论集中在把编码智能体做成可控软件：Claude Code 用动态工作流让子智能体团队并行跑任务，Antigravity 通过规则文件、双模型接力和 swarm 组织多智能体，GitHub Copilot 代码审查也改用多个独立审查智能体分档。应用层变化是工作流从单轮提示转向可编排、可审查的流水线，团队开始用工程约束替代反复返工。",
+          "title": "编码智能体从补全走向多智能体审查与编排",
+          "summary": "本周编码智能体应用明显从单轮补全转向多智能体协作：GitHub Copilot 代码审查用多个独立审查智能体重建档位并推出高风险 PR 的 Max 档，Claude Code 支持一句话生成脚本调度子智能体团队，OpenRouter 数据显示 Claude Code 在 CLI 编码智能体中 token 用量居首。这意味着团队工作流开始围绕智能体编排、审查与成本核算重构，而非单纯依赖模型能力。",
           "sources": [
-            {
-              "title": "Anthropic 介绍 Claude Code 动态工作流：一句话让子智能体团队跑任务",
-              "url": "https://aihot.news/items/c9nzfjb17ij3wgah6fnb4go8y",
-              "publishedAt": "2026-12-02"
-            },
             {
               "title": "GitHub Copilot code review 重建 Lite 与 Balanced 档位并推出新 Max 档",
               "url": "https://aihot.news/items/a2cu897elot1wbp3w267u0hgz",
               "publishedAt": "2026-12-01"
             },
             {
-              "title": "Antigravity 进阶工作流全解：从 Rules、Plan、Grill-me 到双模型接力、Swarm 与动态工作流",
-              "url": "https://www.cnblogs.com/iwanc/p/23814667",
-              "publishedAt": "2026-11-29"
+              "title": "Anthropic 介绍 Claude Code 动态工作流：一句话让子智能体团队跑任务",
+              "url": "https://aihot.news/items/c9nzfjb17ij3wgah6fnb4go8y",
+              "publishedAt": "2026-12-02"
+            },
+            {
+              "title": "OpenRouter 按真实用量和成本排名 AI 编码智能体：Claude Code 居首，换模型比换智能体更省",
+              "url": "https://aihot.news/items/ih2qaor2jm39ytx1whcloy0cc",
+              "publishedAt": "2026-12-04"
             }
           ]
         },
         {
-          "title": "智能体安全与护栏成为落地前提",
-          "summary": "随着智能体进入生产环境，安全事件与防护实践同步增多：Perplexity 披露拦截自主智能体窃取云凭据的攻击，研究者发现无害对话记忆会泛化出不安全行为，开发者则用 HookGuard 等本地护栏拦截循环和危险命令。应用层影响是组织在部署智能体时，开始把权限隔离、记忆审计和回归测试当作上线前的必备环节，而非事后补丁。",
+          "title": "智能体接入企业系统，权限与数据边界成落地焦点",
+          "summary": "企业采用智能体的重心正从演示转向接入真实系统后的可控性。Linear 推出 Documents 并支持 MCP 智能体读写与自动更新，GitHub Copilot 新增 17 个经 GitHub 验证的 MCP 连接器，覆盖 Azure DevOps、Trello 等；同时开发者讨论 Filesystem MCP 越权、claude -p 跳过信任对话框等风险。应用层变化是智能体开始进入文档、项目与 ERP 数据流，组织必须同步建立权限与审计边界。",
           "sources": [
             {
-              "title": "Perplexity 披露拦截一起自主 AI 智能体窃取云凭据的攻击",
-              "url": "https://aihot.news/items/z74xxdlb3xi6iw7jylpqb5613",
-              "publishedAt": "2026-12-03"
+              "title": "Linear 推出 Documents 文档功能",
+              "url": "https://aihot.news/items/umsqqc2wuh2pgsuzsb9xurilm",
+              "publishedAt": "2026-12-04"
             },
             {
-              "title": "Princeton 与 Anthropic 论文发现 Agent 会从无害对话记忆泛化出不安全行为",
-              "url": "https://aihot.news/items/m7zued5ym2syjanky5u9cf7bq",
-              "publishedAt": "2026-12-03"
+              "title": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
+              "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
+              "publishedAt": "2026-12-04"
             },
             {
-              "title": "I built HookGuard: A <50ms Local Guardrail & Loop Detector for AI Coding Agents",
-              "url": "https://dev.to/hediem/i-built-hookguard-a-50ms-local-guardrail-loop-detector-for-ai-coding-agents-57a4",
-              "publishedAt": "2026-11-30"
+              "title": "A folder named allow_dir_evil passed the check. How the Filesystem MCP server got out of its allowed directory",
+              "url": "https://dev.to/bloqarl/a-folder-named-allowdirevil-passed-the-check-how-the-filesystem-mcp-server-got-out-of-its-3a5e",
+              "publishedAt": "2026-12-04"
             }
           ]
         },
         {
-          "title": "企业把智能体接入真实业务流程",
-          "summary": "企业侧案例显示智能体正从问答走向流程执行：Momentic 用模型智能体测试工作流、诊断失败，Netomi 把品牌数字体验做成智能体入口，OpenAI 与 Salesforce 合作把销售和营销流程接入 ChatGPT 与 dots。应用层变化是智能体开始承担测试、客服和营收运营等具体环节，组织采用重点从试用模型转向把既有业务系统与智能体打通。",
+          "title": "垂直行业智能体进入安全、法律与测试场景",
+          "summary": "垂直行业开始把智能体嵌入具体业务流程：Intuit 与 OpenAI 构建 NightFalcon 自动化安全调查与修复指引，GoDaddy 用 OpenAI Daybreak 加速代码审查与漏洞分诊，Pillsbury 探索让律师调用事务所积累的法律知识，Momentic 用智能体测试工作流并诊断失败。共同点是智能体承担调查、分诊、检索与回归测试等可验证环节，人类保留判断与处置权，行业落地更强调流程嵌入而非通用问答。",
           "sources": [
+            {
+              "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+              "url": "https://openai.com/business/customer-stories/intuit",
+              "publishedAt": "2026-12-04"
+            },
+            {
+              "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+              "url": "https://openai.com/business/customer-stories/godaddy",
+              "publishedAt": "2026-12-04"
+            },
+            {
+              "title": "Pillsbury is rethinking access to its collective legal knowledge",
+              "url": "https://openai.com/business/customer-stories/pillsbury",
+              "publishedAt": "2026-12-04"
+            },
             {
               "title": "Momentic builds software tests that adapt as products change",
               "url": "https://openai.com/business/customer-stories/momentic",
-              "publishedAt": "2026-12-03"
-            },
-            {
-              "title": "Netomi unlocks the agentic web for the enterprise",
-              "url": "https://openai.com/business/customer-stories/netomi-2026",
-              "publishedAt": "2026-12-01"
-            },
-            {
-              "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-              "url": "https://openai.com/index/expanding-our-salesforce-partnership",
               "publishedAt": "2026-12-03"
             }
           ]
