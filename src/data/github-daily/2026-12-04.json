@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04 21:34",
+  "mode": "analyzed",
+  "intro": "今日榜单由 Agent 技能与插件生态主导：编码 Agent 的可组合技能、桌面 Agent 与浏览器调试 MCP 集体升温，生成式 UI 与安全基础设施紧随其后。",
+  "repos": [
+    {
+      "rank": 1,
+      "fullName": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": 339025,
+      "starsToday": 743,
+      "forks": 28612,
+      "topics": [],
+      "what": "一套面向真实工程（而非「氛围编程」）的 Agent 技能集合，作者把自己 .agents 目录里日常用的技能开源出来，特点是体积小、可组合、可随意改写，且不绑定模型；核心技能如 /grill-me 与 /grill-with-docs 通过让 Agent 反过来向你密集提问来对齐需求，并用共享术语表（glossary）压缩 Agent 的啰嗦输出。",
+      "help": "适合被编码 Agent「答非所问」和「话太多」困扰的工程师：它针对两类常见失败模式给出可复用流程，让你在动手前先和 Agent 对齐意图，而不是让某个框架接管整个开发过程。",
+      "how": "以 Claude Code 为例执行 `claude plugin install mattpocock-skills@claude-plugins-official`（Codex、Copilot、Gemini CLI 各有对应命令，其他 Agent 可用 `npx skills@latest add mattpocock/skills -a <agent>`），然后在仓库里运行一次 `/setup-matt-pocock-skills`，回答 issue 跟踪器、标签和文档存放位置三个问题即可。"
+    },
+    {
+      "rank": 2,
+      "fullName": "andrewyng/openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "description": "",
+      "language": "Python",
+      "stars": 20204,
+      "starsToday": 291,
+      "forks": 2910,
+      "topics": [],
+      "what": "一个跑在本机的 AI 同事桌面应用，外加可复用的 Harness SDK：桌面端可接云端模型或 Ollama 本地模型，跨 GitHub、Slack、邮件、日历等工具执行研究、写作、代码审查等任务；SDK 提供 TypeScript 包与 Rust 引擎，替你处理 Agent 循环、工具调用、审批、流式输出与持久会话。",
+      "help": "适合想把 Agent 真正用进日常工作、又不想放弃控制权的人：它把治理做进架构——危险不可逆操作永远需要人工确认，审批可逐级升级为常驻规则或配置白名单，每次工具调用都记录审批来源，命令还可跑在 NVIDIA OpenShell 沙箱里。",
+      "how": "下载安装桌面应用（macOS 12+ 已签名公证并自动更新），在 Settings → Models & Keys 里填入模型密钥或指向 Ollama，选一个装着会议记录的文件夹，让它「读这些笔记，生成一页 brief.md，写之前先问我」，走完一次带审批的任务流程。"
+    },
+    {
+      "rank": 3,
+      "fullName": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "language": "TypeScript",
+      "stars": 21528,
+      "starsToday": 279,
+      "forks": 2585,
+      "topics": [],
+      "what": "Cursor 官方插件仓库与插件规范：每个插件是根目录下的独立文件夹，带自己的 .cursor-plugin/plugin.json 清单；插件覆盖教学、持续学习、团队工作流、深度分支审查（thermos）、并行云端 Agent 编排（orchestrate）、CLI 设计规范，以及 Gmail、Google Drive、GitHub、Playwright、Salesforce 等大量第三方集成。",
+      "help": "适合已经在用 Cursor 并想把 Agent 能力按场景拼装起来的开发者与团队：既能直接装官方与社区插件补足审查、文档、PR 评审等环节，也能照着规范把自己的工作流封装成可分发插件。",
+      "how": "先浏览 README 的插件表格挑一个（如 `create-plugin` 用来脚手架并校验新插件，或 `thermos` 做深度安全与正确性审查），进入对应插件目录读它的说明，按清单在 Cursor 中启用，再以 `create-plugin` 为模板试着写一个自己的最小插件。"
+    },
+    {
+      "rank": 4,
+      "fullName": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars": 16785,
+      "starsToday": 222,
+      "forks": 1154,
+      "topics": [],
+      "what": "一套与框架无关的生成式 UI（Generative UI）框架，核心是自研的紧凑流式语言 OpenUI Lang——比 JSON 少用最多 67% 的 token；流程是「组件库 → 自动生成系统提示词 → 模型输出 OpenUI Lang 流 → 渲染器边到边渲染」，官方提供 React、Vue、Svelte、Angular 运行时，React 还附带现成组件库与聊天界面。",
+      "help": "适合想让模型直接产出结构化界面而非纯文本的开发者：可用于构建助手、Copilot 和交互式产品流程，并且能复用 LangChain/LangGraph 生态，把流式 UI 接进已有 Agent。",
+      "how": "运行 `npx @openuidev/cli@latest create --name genui-chat-app` 生成一个自带流式渲染、内置 UI 和 OpenUI Lang 支持的完整示例应用，跑起来后先去官方 Playground 用默认组件库体验一次实时生成 UI。"
+    },
+    {
+      "rank": 5,
+      "fullName": "TauricResearch/TradingAgents",
+      "url": "https://github.com/TauricResearch/TradingAgents",
+      "description": "TradingAgents: Towards Agentic Finance Research",
+      "language": "TypeScript",
+      "stars": 124783,
+      "starsToday": 212,
+      "forks": 23853,
+      "topics": [],
+      "what": "一个面向金融研究的 Agent 系统：主 Agent 负责规划研究、调用数据工具与计算工具，并按需把任务分派给股票研究、宏观策略、量化研究、风险分析等各自独立上下文的专家 Agent；针对公司快照、财报预览、DCF 估值、宏观展望、组合审查等场景内置了以 Markdown 定义的技能，答案中每个数字都标注来源并附编号来源列表。",
+      "help": "适合需要做投研信息整合与量化分析的人：它只做研究与回答、不执行交易，支持 Tauric、OpenAI、Anthropic、Google、DeepSeek、OpenRouter 以及 vLLM/Ollama 自托管模型，也能用 ChatGPT 订阅登录。",
+      "how": "先到 tauric.ai 注册并创建 API key，执行 `curl -fsSL https://tauric.ai/tradingagents/install.sh | sh`（或 `npm i -g @tauric/tradingagents`），运行 `tradingagents` 后直接输入一个问题，用 `/model` 选模型、Shift+Tab 切到计划模式先看研究计划。"
+    },
+    {
+      "rank": 6,
+      "fullName": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "language": "TypeScript",
+      "stars": 60462,
+      "starsToday": 156,
+      "forks": 4862,
+      "topics": [],
+      "what": "把 Chrome DevTools 能力通过 MCP（模型上下文协议）服务器和 CLI 两种形态交给编码 Agent：底层用 puppeteer 驱动真实 Chrome 并自动等待操作结果，可录制性能 trace 并提取可执行建议，也能分析网络请求、截图、读取带 source map 的 console 报错；仓库还附带教 Agent 使用这些工具的 skills。",
+      "help": "适合要调试前端性能、排查内存泄漏、审计无障碍或做可靠浏览器自动化的开发者：让 Claude、Cursor、Copilot 等客户端直接操作实时浏览器，而不是靠猜。",
+      "how": "在 MCP 客户端配置里加入 `{\"mcpServers\":{\"chrome-devtools\":{\"command\":\"npx\",\"args\":[\"-y\",\"chrome-devtools-mcp@latest\"]}}}`，然后对 Agent 说「Check the performance of https://developers.chrome.com」，看它自动开浏览器并录制性能 trace。"
+    },
+    {
+      "rank": 7,
+      "fullName": "ravindu644/Droidspaces-OSS",
+      "url": "https://github.com/ravindu644/Droidspaces-OSS",
+      "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+      "language": "Kotlin",
+      "stars": 2913,
+      "starsToday": 134,
+      "forks": 312,
+      "topics": [],
+      "what": "一个轻量级、类 LXC 的容器运行时，用约 450 KB 的单个静态二进制在已 root 的 Android 手机或 Linux PC 上原生运行完整 Linux 发行版：每个容器以自己的 init（systemd、OpenRC 等）作为 PID 1 启动，无模拟、无虚拟机，因此性能无损耗；支持 NAT/网关/macvlan 三种网络模式、VirGL 与 Turnip 的 GPU 加速、PulseAudio 声音，甚至能在容器里再跑 Docker 和 Podman。",
+      "help": "适合想把旧手机变成家庭服务器、在 Android 上跑完整 Linux 服务，或在 Linux 上要一个比虚拟机轻得多的容器方案的人；代价是需要 root 和内核支持，且它是有特权的运行时，不应运行不信任的代码。",
+      "how": "Android 上从最新 release 安装 APK、授予 root 并让它装好后端后重启，打开 Containers 标签点「+」→ Repository 选发行版下载安装，再点 Start，在 Panel 标签里开 Terminal 拿到 shell；Linux 上先 `sudo droidspaces check` 确认环境。"
+    },
+    {
+      "rank": 8,
+      "fullName": "Infisical/infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "language": "TypeScript",
+      "stars": 31121,
+      "starsToday": 102,
+      "forks": 2525,
+      "topics": [],
+      "what": "一个开源的安全基础设施平台，把密钥管理、证书管理与特权访问、AI Agent 访问控制收在一处：密钥支持版本化、定时轮换、动态临时密钥、跨 GitHub/Vercel/AWS 同步、Kubernetes Operator 与不改代码的 Agent 注入，还能埋「蜜罐令牌」在诱饵凭证被使用时告警；另有仓库与本地密钥扫描、X.509 证书签发与续期。",
+      "help": "适合要把散落在各处环境变量和配置文件里的密钥集中治理的团队，以及需要在提交前拦截密钥泄露的开发者；对想给 AI Agent 分配受控凭证的场景也有对应能力。",
+      "how": "从自托管文档或 Infisical Cloud 起步，先接入一个项目把现有环境变量迁进仪表盘，然后在本地用 CLI 扫描文件、目录和 git 历史，并安装 pre-commit 钩子拦截含密钥的提交。"
+    },
+    {
+      "rank": 9,
+      "fullName": "Universidade-Livre/ciencia-da-computacao",
+      "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
+      "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
+      "language": "",
+      "stars": 21216,
+      "starsToday": 58,
+      "forks": 1710,
+      "topics": [],
+      "what": "一个葡萄牙语（巴西）的计算机科学自学课程表，参照巴西计算机教育指南与多所高校课纲组织，把各大学公开的免费课程按先修关系排成完整体系，每门课附推荐阅读，另设额外课程与额外书单收录不入选但优质的资源。",
+      "help": "适合懂葡萄牙语、想系统补齐计算机基础而非学某个具体技术栈的自学者；它强调自律与学习习惯，并提供 Telegram 社区和 issue 渠道求助与讨论。",
+      "how": "打开仓库的课程目录（Currículo），从第一门基础课开始，按先修顺序挑一门，读完该课的推荐阅读清单并在 Telegram 群里自我介绍、找学习伙伴。"
+    },
+    {
+      "rank": 10,
+      "fullName": "bitcoin/bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "language": "C++",
+      "stars": 90889,
+      "starsToday": 47,
+      "forks": 39476,
+      "topics": [],
+      "what": "比特币的核心实现（Bitcoin Core）：连接比特币点对点网络，下载并完整验证区块与交易，内置钱包，可选构建图形界面；master 分支持续构建与测试但不保证稳定，正式稳定版从发布分支打 tag，代码用 C++ 编写，测试含 C++ 单元测试与 Python 写的回归/集成测试。",
+      "help": "适合想运行全节点自行验证交易、或想参与比特币协议开发的工程师；README 明确提醒这是安全关键项目，任何错误都可能让人损失大量资金，代码审查与测试是开发瓶颈。",
+      "how": "普通用户直接从 boincore.org 下载现成二进制；开发者按 doc/build-*.md 编译后，用 `ctest` 跑单元测试、用 `build/test/functional/test_runner.py` 跑功能测试，然后去挑一个待测的 PR 帮忙做人工 QA。"
+    }
+  ],
+  "highlights": [
+    {
+      "repo": "mattpocock/skills",
+      "title": "把「先对齐再动手」做成可复用 Agent 技能",
+      "why": "它明确反对 GSD、BMAD、Spec-Kit 这类接管流程的方案，主张技能要小、可组合、可改写，并且已经适配 Claude Code、Codex、Copilot、Gemini CLI 等多家 Agent，处于被大量开发者日常使用的成熟阶段。",
+      "value": "对正在系统积累 Agent 工程能力的人，这是一份难得的「失败模式 → 技能设计」样本：需求错位用 grilling 提问解决，输出啰嗦用共享术语表解决，每个技能都能拆开讲成小白教程。",
+      "how": "今天用 30 秒装好插件并跑一次 `/setup-matt-pocock-skills`，然后在一个真实小改动上对比「直接让 Agent 做」与「先 /grill-me 再让它做」的差异，把过程记成教程素材。"
+    },
+    {
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "title": "让编码 Agent 真正操作浏览器",
+      "why": "由 Chrome DevTools 官方团队维护，同时提供 MCP 服务器与 CLI 两种形态，还附带 a11y 审计、cookie 调试、LCP 优化、内存泄漏排查等成套 skills，说明它已从「能连上」走到「教 Agent 怎么用好」。",
+      "value": "这是前端全栈能力与 Agent 工具链的交汇点：性能分析、网络排查、自动化测试都能被 Agent 直接执行，非常适合做成「AI 辅助前端调试」的实战教程。",
+      "how": "把 README 里的 mcpServers 配置粘进你的 MCP 客户端，用「Check the performance of https://developers.chrome.com」验证跑通，再换成本地项目首页录一次 trace，记录 Agent 给出的优化建议。"
+    },
+    {
+      "repo": "andrewyng/openworker",
+      "title": "把审批、审计与沙箱做进架构的桌面 Agent",
+      "why": "项目处于开放测试阶段且桌面端已支持自动更新，最值得关注的是它把治理当架构而非插件：硬性底线不可被任何模式绕过，审批可逐级升级为常驻规则，每次工具调用都记录审批来源，命令可进 OpenShell 沙箱。",
+      "value": "对做可靠工作流的人，这是一份可直接借鉴的「Agent 权限模型」参考实现；同时 Harness SDK 让同一套 Agent 循环能嵌进自己的桌面或 Web 应用，产品化路径清晰。",
+      "how": "装好桌面应用、接上模型，用「会议记录 → brief.md」这个官方首个任务走一遍审批流程，重点观察它何时请求批准、审计记录里如何标注审批来源。"
+    },
+    {
+      "repo": "thesysdev/openui",
+      "title": "用更省 token 的流式语言生成 UI",
+      "why": "它把生成式 UI 抽象成一套开放标准：自研 OpenUI Lang 比 JSON 省最多 67% token，核心解析与提示词生成层不依赖任何前端框架，再为 React、Vue、Svelte、Angular 分别提供运行时，并已有 LangChain 集成包。",
+      "value": "这是「模型输出即界面」的落地样板，适合转成小白教程：从组件库生成提示词、到流式渲染的每一步都能可视化演示，也便于做成可交付的聊天式产品原型。",
+      "how": "执行 `npx @openuidev/cli@latest create --name genui-chat-app` 生成示例应用并跑通，再对照 README 的流程图，把「组件库 → 系统提示词 → 模型 → 流 → 渲染」这条链路逐个文件读一遍。"
+    },
+    {
+      "repo": "Infisical/infisical",
+      "title": "密钥、证书与 Agent 凭证的统一治理",
+      "why": "它已从密钥管理扩展到证书生命周期、特权访问和 AI Agent 访问，功能面覆盖密钥同步、轮换、动态密钥、蜜罐令牌、仓库扫描与 Kubernetes Operator，属于基础设施层面的成熟开源项目。",
+      "value": "做全栈与 Agent 产品迟早要面对「密钥放哪、Agent 拿什么凭证」的问题，这个项目既能直接自托管使用，也是一份很好的安全工程教材，适合做成面向小白的密钥管理入门。",
+      "how": "今天先只做一件事：在本地用 CLI 扫描一个自己的仓库（含 git 历史）找泄露密钥，并装上 pre-commit 钩子，体验一次提交被拦截的完整流程。"
+    }
+  ]
+}
