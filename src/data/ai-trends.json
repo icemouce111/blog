@@ -2,36 +2,36 @@
   "windows": [
     {
       "window": "week",
-      "rangeStart": "2026-11-28",
-      "rangeEnd": "2026-12-04",
-      "updatedAt": "2026-12-04T21:47:51+08:00",
+      "rangeStart": "2026-11-29",
+      "rangeEnd": "2026-12-05",
+      "updatedAt": "2026-12-05T21:50:44+08:00",
       "coverageCount": 7,
       "mode": "generated",
       "insights": [
         {
-          "title": "编码智能体从补全走向多智能体审查与编排",
-          "summary": "本周编码智能体应用明显从单轮补全转向多智能体协作：GitHub Copilot 代码审查用多个独立审查智能体重建档位并推出高风险 PR 的 Max 档，Claude Code 支持一句话生成脚本调度子智能体团队，OpenRouter 数据显示 Claude Code 在 CLI 编码智能体中 token 用量居首。这意味着团队工作流开始围绕智能体编排、审查与成本核算重构，而非单纯依赖模型能力。",
+          "title": "编码智能体从补全走向团队化工作流",
+          "summary": "本周编码智能体明显从单轮对话转向可编排的团队式工作流：Claude Code 支持一句话生成脚本调度子智能体，Copilot 用多个独立审查智能体重建代码审查档位，OpenRouter 用量数据也显示编码智能体已成规模化工具。影响在于团队开始把审查、测试、安全扫描拆给不同智能体，工程管理重心转向编排与成本控制。",
           "sources": [
-            {
-              "title": "GitHub Copilot code review 重建 Lite 与 Balanced 档位并推出新 Max 档",
-              "url": "https://aihot.news/items/a2cu897elot1wbp3w267u0hgz",
-              "publishedAt": "2026-12-01"
-            },
             {
               "title": "Anthropic 介绍 Claude Code 动态工作流：一句话让子智能体团队跑任务",
               "url": "https://aihot.news/items/c9nzfjb17ij3wgah6fnb4go8y",
               "publishedAt": "2026-12-02"
             },
             {
-              "title": "OpenRouter 按真实用量和成本排名 AI 编码智能体：Claude Code 居首，换模型比换智能体更省",
+              "title": "GitHub Copilot code review 重建 Lite 与 Balanced 档位并推出新 Max 档",
+              "url": "https://aihot.news/items/a2cu897elot1wbp3w267u0hgz",
+              "publishedAt": "2026-12-01"
+            },
+            {
+              "title": "OpenRouter 按真实用量和成本排名 AI 编码智能体",
               "url": "https://aihot.news/items/ih2qaor2jm39ytx1whcloy0cc",
               "publishedAt": "2026-12-04"
             }
           ]
         },
         {
-          "title": "智能体接入企业系统，权限与数据边界成落地焦点",
-          "summary": "企业采用智能体的重心正从演示转向接入真实系统后的可控性。Linear 推出 Documents 并支持 MCP 智能体读写与自动更新，GitHub Copilot 新增 17 个经 GitHub 验证的 MCP 连接器，覆盖 Azure DevOps、Trello 等；同时开发者讨论 Filesystem MCP 越权、claude -p 跳过信任对话框等风险。应用层变化是智能体开始进入文档、项目与 ERP 数据流，组织必须同步建立权限与审计边界。",
+          "title": "企业把智能体接入真实业务系统",
+          "summary": "企业采用的重心从演示转向接入真实业务数据与流程：Linear 文档功能通过 MCP 让智能体读写公司知识，Salesforce 与 OpenAI 合作把销售和营收运营工作流带进 ChatGPT 与 dots，Sierra 用 Codex 搭建内部平台。影响是智能体开始承担跨系统的日常事务，但也暴露出系统提示在实时 ERP 数据上失效、权限与凭据管理成为落地前提。",
           "sources": [
             {
               "title": "Linear 推出 Documents 文档功能",
@@ -39,40 +39,40 @@
               "publishedAt": "2026-12-04"
             },
             {
-              "title": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
-              "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
-              "publishedAt": "2026-12-04"
+              "title": "OpenAI 与 Salesforce 扩大合作",
+              "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+              "publishedAt": "2026-12-03"
             },
             {
-              "title": "A folder named allow_dir_evil passed the check. How the Filesystem MCP server got out of its allowed directory",
-              "url": "https://dev.to/bloqarl/a-folder-named-allowdirevil-passed-the-check-how-the-filesystem-mcp-server-got-out-of-its-3a5e",
+              "title": "Sierra completes 3 months of work in 2 days with Codex",
+              "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+              "publishedAt": "2026-12-05"
+            },
+            {
+              "title": "AI Agent Harness vs. Enterprise Ontology",
+              "url": "https://dev.to/naditu/ai-agent-harness-vs-enterprise-ontology-why-system-prompts-break-on-live-erp-data-5259",
               "publishedAt": "2026-12-04"
             }
           ]
         },
         {
-          "title": "垂直行业智能体进入安全、法律与测试场景",
-          "summary": "垂直行业开始把智能体嵌入具体业务流程：Intuit 与 OpenAI 构建 NightFalcon 自动化安全调查与修复指引，GoDaddy 用 OpenAI Daybreak 加速代码审查与漏洞分诊，Pillsbury 探索让律师调用事务所积累的法律知识，Momentic 用智能体测试工作流并诊断失败。共同点是智能体承担调查、分诊、检索与回归测试等可验证环节，人类保留判断与处置权，行业落地更强调流程嵌入而非通用问答。",
+          "title": "智能体安全与治理成为上线门槛",
+          "summary": "随着智能体获得执行权限，安全事件与治理实践集中出现：Perplexity 披露拦截自主智能体窃取云凭据的攻击，Filesystem MCP 服务器被曝可越出允许目录，开发者讨论如何避免 Agent 泄露密码。影响是团队在部署前需补齐沙箱隔离、最小权限与回归测试，安全审查正从模型层前移到工具与凭据层。",
           "sources": [
             {
-              "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-              "url": "https://openai.com/business/customer-stories/intuit",
-              "publishedAt": "2026-12-04"
-            },
-            {
-              "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-              "url": "https://openai.com/business/customer-stories/godaddy",
-              "publishedAt": "2026-12-04"
-            },
-            {
-              "title": "Pillsbury is rethinking access to its collective legal knowledge",
-              "url": "https://openai.com/business/customer-stories/pillsbury",
-              "publishedAt": "2026-12-04"
-            },
-            {
-              "title": "Momentic builds software tests that adapt as products change",
-              "url": "https://openai.com/business/customer-stories/momentic",
+              "title": "Perplexity 披露拦截一起自主 AI 智能体窃取云凭据的攻击",
+              "url": "https://aihot.news/items/z74xxdlb3xi6iw7jylpqb5613",
               "publishedAt": "2026-12-03"
+            },
+            {
+              "title": "A folder named allow_dir_evil passed the check",
+              "url": "https://dev.to/bloqarl/a-folder-named-allowdirevil-passed-the-check-how-the-filesystem-mcp-server-got-out-of-its-3a5e",
+              "publishedAt": "2026-12-04"
+            },
+            {
+              "title": "大家使用Agent时，怎么避免密码泄露",
+              "url": "https://linux.do/t/topic/3306909",
+              "publishedAt": "2026-12-05"
             }
           ]
         }
