@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-05",
   "collection": {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "searches": 2,
     "searchFailures": 0,
-    "discovered": 0,
+    "discovered": 1,
     "pagesChecked": 10,
     "pageFailures": 2,
-    "verified": 1,
+    "verified": 2,
     "directoriesChecked": 1,
     "modelStatus": "completed",
     "discoveryFingerprint": "469404ab43bd470a06012d23222d209533604aaf8d4a87f4d944743f78434b54",
@@ -713,10 +713,10 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "discoveredAt": "2026-12-03",
       "pendingReason": "官方页面发生变化或需重新确认",
-      "checkNote": "奖励或门槛缺少官方原文证据"
+      "checkNote": "截止日期与原文不一致"
     },
     {
       "id": "discovered-177258f603d5",
@@ -998,6 +998,31 @@
       "pendingReason": "新发现，尚未完成官方身份与活动细则核验"
     },
     {
+      "id": "discovered-495a3b68a079",
+      "title": "原点杯 12 月赛季：我这一年，热气腾腾｜模因AIGC",
+      "discoverySummary": "页面介绍 AI 视频、音乐和图片三个赛道，征集至 12 月 28 日，列出总奖池及参赛规则。",
+      "discoveryEngine": "codex-web",
+      "organizer": "待核实",
+      "type": "新活动线索",
+      "url": "",
+      "sourceUrl": "https://www.memeaigc.cn/race/dec",
+      "rewardTypes": [],
+      "reward": "奖励细则待核实",
+      "requirements": "参与门槛待核实",
+      "deadline": null,
+      "deadlineKind": "unknown",
+      "deadlineText": "截止时间待核实",
+      "fitStage": "apply",
+      "fit": "需核对是否适合起步阶段的AI内容创作",
+      "minFollowers": null,
+      "priority": 50,
+      "verification": "pending",
+      "verifiedAt": null,
+      "checkedAt": null,
+      "discoveredAt": "2026-12-05",
+      "pendingReason": "新发现，尚未完成官方身份与活动细则核验"
+    },
+    {
       "id": "discovered-4cfd2fc7e1ef",
       "title": "AIGC 国际大赛 2026",
       "organizer": "待核实",
@@ -1041,7 +1066,7 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "discoveredAt": "2026-11-19",
       "pendingReason": "官方页面发生变化或需重新确认",
       "checkNote": "奖励或门槛缺少官方原文证据"
@@ -1194,7 +1219,7 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "discoveredAt": "2026-11-17",
       "pendingReason": "本次未能读取官方细则，待重新核实",
       "checkNote": "本次未读到完整官方页面，保留上次核验日期"
@@ -1220,7 +1245,7 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "discoveredAt": "2026-11-19",
       "pendingReason": "官方页面发生变化或需重新确认",
       "checkNote": "金额或门槛数字不受对应原文支持"
@@ -1838,10 +1863,10 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-05",
       "discoveredAt": "2026-12-03",
       "pendingReason": "官方页面发生变化或需重新确认",
-      "checkNote": "奖励或门槛缺少官方原文证据"
+      "checkNote": "金额或门槛数字不受对应原文支持"
     },
     {
       "id": "discovered-c8bfbccf34ac",
@@ -2209,8 +2234,8 @@
       "minFollowers": null,
       "priority": 58,
       "verification": "official",
-      "verifiedAt": "2026-12-03",
-      "checkedAt": "2026-12-03",
+      "verifiedAt": "2026-12-05",
+      "checkedAt": "2026-12-05",
       "sourceHash": "9253b5129b0b0cfa15acf9754aa0020477c6364684428d35278eaee844760dfd"
     },
     {
@@ -2234,7 +2259,7 @@
       "priority": 60,
       "verification": "pending",
       "verifiedAt": "2026-10-30",
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-05",
       "sourceHash": "1a1292c791e1b3070335ddb9c7ce5c252dc4b4d41f8733c7ad038d57178ec3dd",
       "checkNote": "官方页面需重新核对，未据可访问状态更新核验日期",
       "pendingReason": "官方页面发生变化或需重新确认"
@@ -2285,8 +2310,8 @@
       "minFollowers": null,
       "priority": 82,
       "verification": "official",
-      "verifiedAt": "2026-12-03",
-      "checkedAt": "2026-12-03",
+      "verifiedAt": "2026-12-05",
+      "checkedAt": "2026-12-05",
       "discoveredAt": "2026-11-22",
       "sourceHash": "b2a4cae9247c796b5365425ff89cbe740a8c8a5f766f2e35ffe235d235c0b6c3"
     }
