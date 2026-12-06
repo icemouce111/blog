@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "collection": {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "searches": 2,
     "searchFailures": 0,
-    "discovered": 1,
+    "discovered": 2,
     "pagesChecked": 10,
     "pageFailures": 2,
-    "verified": 2,
+    "verified": 1,
     "directoriesChecked": 1,
     "modelStatus": "completed",
     "discoveryFingerprint": "469404ab43bd470a06012d23222d209533604aaf8d4a87f4d944743f78434b54",
@@ -713,10 +713,10 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2026-12-05",
+      "checkedAt": "2026-12-06",
       "discoveredAt": "2026-12-03",
       "pendingReason": "官方页面发生变化或需重新确认",
-      "checkNote": "截止日期与原文不一致"
+      "checkNote": "金额或门槛数字不受对应原文支持"
     },
     {
       "id": "discovered-177258f603d5",
@@ -1066,7 +1066,7 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2026-12-05",
+      "checkedAt": "2026-12-06",
       "discoveredAt": "2026-11-19",
       "pendingReason": "官方页面发生变化或需重新确认",
       "checkNote": "奖励或门槛缺少官方原文证据"
@@ -1095,6 +1095,32 @@
       "checkedAt": null,
       "discoveredAt": "2026-11-28",
       "pendingReason": "新发现，尚未完成官方身份与活动细则核验"
+    },
+    {
+      "id": "discovered-5e95f4cc7355",
+      "title": "AI创作活动",
+      "discoverySummary": "",
+      "discoveryEngine": "",
+      "organizer": "待核实",
+      "type": "新活动线索",
+      "url": "https://www.liblib.tv/activity/77",
+      "sourceUrl": "https://www.liblib.tv/activity/77",
+      "rewardTypes": [],
+      "reward": "奖励细则待核实",
+      "requirements": "参与门槛待核实",
+      "deadline": null,
+      "deadlineKind": "unknown",
+      "deadlineText": "截止时间待核实",
+      "fitStage": "apply",
+      "fit": "需核对是否适合起步阶段的AI内容创作",
+      "minFollowers": null,
+      "priority": 50,
+      "verification": "pending",
+      "verifiedAt": null,
+      "checkedAt": "2026-12-06",
+      "discoveredAt": "2026-12-06",
+      "pendingReason": "官方页面发生变化或需重新确认",
+      "checkNote": "金额或门槛数字不受对应原文支持"
     },
     {
       "id": "discovered-6028044c7aa1",
@@ -1219,7 +1245,7 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2026-12-05",
+      "checkedAt": "2026-12-06",
       "discoveredAt": "2026-11-17",
       "pendingReason": "本次未能读取官方细则，待重新核实",
       "checkNote": "本次未读到完整官方页面，保留上次核验日期"
@@ -1346,7 +1372,7 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-06",
       "discoveredAt": "2026-11-17",
       "pendingReason": "官方页面发生变化或需重新确认",
       "checkNote": "金额或门槛数字不受对应原文支持"
@@ -1572,7 +1598,7 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-06",
       "discoveredAt": "2026-11-17",
       "pendingReason": "官方页面发生变化或需重新确认",
       "checkNote": "奖励或门槛缺少官方原文证据"
@@ -1992,6 +2018,31 @@
       "pendingReason": "新发现，尚未完成官方身份与活动细则核验"
     },
     {
+      "id": "discovered-e085da8964cf",
+      "title": "WaytoAGI×秒哒“未来创作者”联合激励计划",
+      "discoverySummary": "招募产品体验官和内容共创者，页面介绍多平台内容曝光与创作方向。",
+      "discoveryEngine": "codex-web",
+      "organizer": "待核实",
+      "type": "新活动线索",
+      "url": "",
+      "sourceUrl": "https://www.waytoagi.com/kb/ai-agents/waytoagi-miaoda-creator-incentive",
+      "rewardTypes": [],
+      "reward": "奖励细则待核实",
+      "requirements": "参与门槛待核实",
+      "deadline": null,
+      "deadlineKind": "unknown",
+      "deadlineText": "截止时间待核实",
+      "fitStage": "apply",
+      "fit": "需核对是否适合起步阶段的AI内容创作",
+      "minFollowers": null,
+      "priority": 50,
+      "verification": "pending",
+      "verifiedAt": null,
+      "checkedAt": null,
+      "discoveredAt": "2026-12-06",
+      "pendingReason": "新发现，尚未完成官方身份与活动细则核验"
+    },
+    {
       "id": "discovered-e1799b49c71c",
       "title": "Flova 精选作者团招募计划",
       "discoverySummary": "页面介绍面向 AI 工具和视频等方向的作者招募；资格、奖励及开放状态需核实。",
@@ -2035,10 +2086,10 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-06",
       "discoveredAt": "2026-11-17",
       "pendingReason": "官方页面发生变化或需重新确认",
-      "checkNote": "奖励或门槛缺少官方原文证据"
+      "checkNote": "金额或门槛数字不受对应原文支持"
     },
     {
       "id": "discovered-e4919953229e",
@@ -2284,8 +2335,8 @@
       "minFollowers": null,
       "priority": 72,
       "verification": "official",
-      "verifiedAt": "2026-12-04",
-      "checkedAt": "2026-12-04",
+      "verifiedAt": "2026-12-06",
+      "checkedAt": "2026-12-06",
       "sourceHash": "0f6568e355a9dd9d41ec0ef3373b8eb0366994e5a7c72629d431b98d750110dd"
     },
     {

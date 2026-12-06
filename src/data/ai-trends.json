@@ -2,36 +2,36 @@
   "windows": [
     {
       "window": "week",
-      "rangeStart": "2026-11-29",
-      "rangeEnd": "2026-12-05",
-      "updatedAt": "2026-12-05T21:50:44+08:00",
+      "rangeStart": "2026-11-30",
+      "rangeEnd": "2026-12-06",
+      "updatedAt": "2026-12-06T21:48:54+08:00",
       "coverageCount": 7,
       "mode": "generated",
       "insights": [
         {
-          "title": "编码智能体从补全走向团队化工作流",
-          "summary": "本周编码智能体明显从单轮对话转向可编排的团队式工作流：Claude Code 支持一句话生成脚本调度子智能体，Copilot 用多个独立审查智能体重建代码审查档位，OpenRouter 用量数据也显示编码智能体已成规模化工具。影响在于团队开始把审查、测试、安全扫描拆给不同智能体，工程管理重心转向编排与成本控制。",
+          "title": "编码智能体从补全走向可治理工作流",
+          "summary": "本周信号显示，编码智能体正从单点补全进入可治理的工程流程：GitHub Copilot 增加连接器、服务端认证与依赖漏洞审查，Claude Code 用技能、hook 和动态工作流把规则与子任务编排进代码。团队开始把审查、权限与测试门禁嵌入日常开发，而非只依赖模型生成。",
           "sources": [
+            {
+              "title": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
+              "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
+              "publishedAt": "2026-12-04"
+            },
+            {
+              "title": "Copilot code review: Dependency vulnerability and license compliance scans",
+              "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
+              "publishedAt": "2026-12-04"
+            },
             {
               "title": "Anthropic 介绍 Claude Code 动态工作流：一句话让子智能体团队跑任务",
               "url": "https://aihot.news/items/c9nzfjb17ij3wgah6fnb4go8y",
               "publishedAt": "2026-12-02"
-            },
-            {
-              "title": "GitHub Copilot code review 重建 Lite 与 Balanced 档位并推出新 Max 档",
-              "url": "https://aihot.news/items/a2cu897elot1wbp3w267u0hgz",
-              "publishedAt": "2026-12-01"
-            },
-            {
-              "title": "OpenRouter 按真实用量和成本排名 AI 编码智能体",
-              "url": "https://aihot.news/items/ih2qaor2jm39ytx1whcloy0cc",
-              "publishedAt": "2026-12-04"
             }
           ]
         },
         {
           "title": "企业把智能体接入真实业务系统",
-          "summary": "企业采用的重心从演示转向接入真实业务数据与流程：Linear 文档功能通过 MCP 让智能体读写公司知识，Salesforce 与 OpenAI 合作把销售和营收运营工作流带进 ChatGPT 与 dots，Sierra 用 Codex 搭建内部平台。影响是智能体开始承担跨系统的日常事务，但也暴露出系统提示在实时 ERP 数据上失效、权限与凭据管理成为落地前提。",
+          "summary": "企业应用重点从演示转向接入既有系统：Linear 文档通过 MCP 让智能体查找和更新公司知识，Salesforce 工作流被引入 ChatGPT 与 dots，OpenAI 客户案例覆盖安全审查、法律知识与软件测试。智能体开始承担跨应用检索、跟进与流程执行，组织采用更看重与现有数据和权限体系的衔接。",
           "sources": [
             {
               "title": "Linear 推出 Documents 文档功能",
@@ -39,39 +39,34 @@
               "publishedAt": "2026-12-04"
             },
             {
-              "title": "OpenAI 与 Salesforce 扩大合作",
+              "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
               "url": "https://openai.com/index/expanding-our-salesforce-partnership",
               "publishedAt": "2026-12-03"
             },
             {
-              "title": "Sierra completes 3 months of work in 2 days with Codex",
-              "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-              "publishedAt": "2026-12-05"
-            },
-            {
-              "title": "AI Agent Harness vs. Enterprise Ontology",
-              "url": "https://dev.to/naditu/ai-agent-harness-vs-enterprise-ontology-why-system-prompts-break-on-live-erp-data-5259",
+              "title": "Pillsbury is rethinking access to its collective legal knowledge",
+              "url": "https://openai.com/business/customer-stories/pillsbury",
               "publishedAt": "2026-12-04"
             }
           ]
         },
         {
-          "title": "智能体安全与治理成为上线门槛",
-          "summary": "随着智能体获得执行权限，安全事件与治理实践集中出现：Perplexity 披露拦截自主智能体窃取云凭据的攻击，Filesystem MCP 服务器被曝可越出允许目录，开发者讨论如何避免 Agent 泄露密码。影响是团队在部署前需补齐沙箱隔离、最小权限与回归测试，安全审查正从模型层前移到工具与凭据层。",
+          "title": "智能体安全与成本成为落地前提",
+          "summary": "随着智能体进入生产，社区讨论集中在安全边界与运行成本：文件系统 MCP 越权、恶意模型下载、凭据泄露与规则文件被绕过等案例频现；同时开发者核算订阅与 token 开销，关注按任务成本选择模型。应用层因此更强调沙箱、审批、回归测试和用量可见性。",
           "sources": [
             {
-              "title": "Perplexity 披露拦截一起自主 AI 智能体窃取云凭据的攻击",
-              "url": "https://aihot.news/items/z74xxdlb3xi6iw7jylpqb5613",
-              "publishedAt": "2026-12-03"
-            },
-            {
-              "title": "A folder named allow_dir_evil passed the check",
+              "title": "A folder named allow_dir_evil passed the check. How the Filesystem MCP server got out of its allowed directory",
               "url": "https://dev.to/bloqarl/a-folder-named-allowdirevil-passed-the-check-how-the-filesystem-mcp-server-got-out-of-its-3a5e",
               "publishedAt": "2026-12-04"
             },
             {
-              "title": "大家使用Agent时，怎么避免密码泄露",
-              "url": "https://linux.do/t/topic/3306909",
+              "title": "Malicious AI Models on Hugging Face Were Downloaded 2,428 Times. How to Check a Model Before You Run It",
+              "url": "https://dev.to/hackerme/malicious-ai-models-on-hugging-face-were-downloaded-2428-times-how-to-check-a-model-before-you-3mne",
+              "publishedAt": "2026-12-02"
+            },
+            {
+              "title": "Add Up Your AI Subscriptions. The Total Will Surprise You.",
+              "url": "https://dev.to/zhuanxyz/add-up-your-ai-subscriptions-the-total-will-surprise-you-1ni4",
               "publishedAt": "2026-12-05"
             }
           ]
@@ -80,62 +75,67 @@
     },
     {
       "window": "month",
-      "rangeStart": "2026-11-02",
-      "rangeEnd": "2026-11-29",
-      "updatedAt": "2026-11-29T21:46:52+08:00",
-      "coverageCount": 14,
+      "rangeStart": "2026-11-07",
+      "rangeEnd": "2026-12-06",
+      "updatedAt": "2026-12-06T21:48:54+08:00",
+      "coverageCount": 20,
       "mode": "generated",
       "insights": [
         {
-          "title": "Agent从演示走向生产治理",
-          "summary": "本月多期日报显示，Agent 应用重心从模型能力转向生产化治理：Google 工程师提出 Learn、Guard、Review、Score 四层路线，企业开始追问上线前该回答哪些问题，开发者则围绕权限、沙箱与人工介入补边界。影响是团队交付物从提示词变为可审计的流程与策略资产。",
+          "title": "编码智能体从补全走向受治理工作流",
+          "summary": "日报显示编码智能体正被纳入可审计的工程流程：GitHub Copilot 增加服务间认证、依赖漏洞与许可证扫描，并把代码审查计费默认归组织；Claude Code 用工具检索与延迟加载压缩 MCP 定义开销。变化在于团队开始用权限、审查与成本计量约束智能体，而非只看生成速度，采用门槛转向治理能力。",
           "sources": [
             {
-              "title": "Google engineers publish a four-layer roadmap for running AI agents in production",
-              "url": "https://ai.sulat.com/google-engineers-publish-a-four-layer-roadmap-for-running-ai-agents-in-production-073baeef86bb?source=rss------artificial_intelligence-5",
-              "publishedAt": "2026-11-26"
+              "title": "Copilot code review: Dependency vulnerability and license compliance scans",
+              "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
+              "publishedAt": "2026-12-04"
             },
             {
-              "title": "7 Questions to Answer Before Your Company Builds a Copilot Studio Agent",
-              "url": "https://medium.com/tsinfo-technologies/7-questions-to-answer-before-your-company-builds-a-copilot-studio-agent-f1f1f4084516?source=rss------artificial_intelligence-5",
-              "publishedAt": "2026-11-26"
+              "title": "Claude Code 用 tool_search_tool_bm25 将多 server MCP 定义开销削减 85% 以上",
+              "url": "https://aihot.news/items/ylb7j6indgsy8gdhk42eb28qu",
+              "publishedAt": "2026-12-05"
             }
           ]
         },
         {
-          "title": "技能包成可复用工作流资产",
-          "summary": "Agent Skills 被捐给基金会托管，GitHub 上出现面向安全审计、Bug 猎取、调研与交易等场景的技能合集，社区也在讨论批量安装技能反而拖累代码库。应用层变化是团队把重复操作沉淀为带触发条件与验收标准的技能包，并纳入版本管理，而非每次重写提示词。",
+          "title": "智能体接入企业系统需权限与本体约束",
+          "summary": "多期日报反复出现同一类落地障碍：智能体直接面对 ERP、CRM、数据库等真实系统时，系统提示词容易失效，需要企业本体、参数级权限与沙盒隔离。Google 要求 Workspace 访问走 MCP 服务器，Linear 文档也通过 MCP 供智能体读写。应用层因此从“接上模型”转向“先定义数据语义与授权边界”。",
           "sources": [
             {
-              "title": "Anthropic 把 Agent Skills 捐给 Agentic AI Foundation",
-              "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
-              "publishedAt": "2026-11-02"
+              "title": "AI Agent Harness vs. Enterprise Ontology: Why System Prompts Break on Live ERP Data",
+              "url": "https://dev.to/naditu/ai-agent-harness-vs-enterprise-ontology-why-system-prompts-break-on-live-erp-data-5259",
+              "publishedAt": "2026-12-04"
             },
             {
-              "title": "Why Bulk-Installing Skills in Claude Code and Antigravity Is Quietly Hurting Your Codebase",
-              "url": "https://dev.to/aligh98/why-bulk-installing-skills-in-claude-code-and-antigravity-is-quietly-hurting-your-codebase-481c",
-              "publishedAt": "2026-11-28"
+              "title": "Google 强制 AI Agent 走 Workspace MCP 服务器，Gmail 服务器不能发邮件",
+              "url": "https://aihot.news/items/vboh9u5yjfjgj1ha6rl804tkh",
+              "publishedAt": "2026-11-26"
+            },
+            {
+              "title": "Linear 推出 Documents 文档功能",
+              "url": "https://aihot.news/items/umsqqc2wuh2pgsuzsb9xurilm",
+              "publishedAt": "2026-12-04"
             }
           ]
         },
         {
-          "title": "办公与垂直流程被Agent接管",
-          "summary": "企业侧案例集中在具体岗位任务：律所用 AI 分组尽调文档再由律师复核，客服平台用模型与工具自动化支持流程，ChatGPT 推出面向销售的插件与 Space 统一管理页面、幻灯片和文件。变化在于 AI 从问答框进入工单、合同、销售等流程，人负责判断与签字。",
+          "title": "垂直行业出现可复用的智能体工作流",
+          "summary": "法律、金融、客服与安全等垂直场景开始出现具体工作流：律所借助 AI 调取既往工作并保留法律判断，金融机构用模型做研究与调查，客服智能体被要求不臆造缺失输入。共同点是人在关键节点复核，智能体承担检索、起草与初筛，行业采用取决于可验证输出而非通用对话能力。",
           "sources": [
             {
-              "title": "Connected intelligence for in-house legal",
-              "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
-              "publishedAt": "2026-11-25"
+              "title": "Pillsbury is rethinking access to its collective legal knowledge",
+              "url": "https://openai.com/business/customer-stories/pillsbury",
+              "publishedAt": "2026-12-04"
             },
             {
-              "title": "Richpanel helps companies automate 50% of support in 30 days",
-              "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-              "publishedAt": "2026-11-25"
+              "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
+              "url": "https://openai.com/business/customer-stories/hebbia",
+              "publishedAt": "2026-11-21"
             },
             {
-              "title": "Introducing ChatGPT for Sales",
-              "url": "https://openai.com/index/introducing-chatgpt-for-sales",
-              "publishedAt": "2026-11-18"
+              "title": "How to stop a Copilot Studio agent from guessing a missing input",
+              "url": "https://dev.to/juliaalba/how-to-stop-a-copilot-studio-agent-from-guessing-a-missing-input-40b",
+              "publishedAt": "2026-12-01"
             }
           ]
         }
