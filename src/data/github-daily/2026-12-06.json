@@ -1,0 +1,199 @@
+{
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06 21:33",
+  "mode": "analyzed",
+  "intro": "今日榜单由 Agent 工程基础设施主导：技能化工作流、本地模型推理、生成式 UI 与浏览器调试 MCP 集中上榜，本地化与可治理成为关键词。",
+  "repos": [
+    {
+      "rank": 1,
+      "fullName": "RinDig/icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "language": "Python",
+      "stars": 6705,
+      "starsToday": 2810,
+      "forks": 575,
+      "topics": [],
+      "what": "这是一个遵循 Agent Skills 开放格式的「技能包」，核心思路是用文件夹结构替代编排代码：编号文件夹表示执行顺序，层级表示上下文范围，纯 Markdown 文件保存状态，入口文件是 AGENTS.md。它提供 Build（从你的描述中提取阶段与检查点，搭出最小工作区）和 Restructure（审计已有目录，把文件分类为目录/契约/工厂/产物/废弃，给出迁移方案再执行）两种模式，并用 Pipeline、Record library、Knowledge bundle、Context map、System map 等可嵌套形态组合出工作流。",
+      "help": "适合想把混乱的项目文件夹、笔记库或仓库整理成 Agent 可读结构的人，也适合不想写多智能体编排代码、希望人也能直接打开文件夹看懂状态的团队；每一步都有检查点，错误不会在下一步被放大。",
+      "how": "把仓库文件夹保持命名为 icm-architect，复制到 ~/.agents/skills/（Codex、Gemini CLI 通用）或 ~/.claude/skills/（Claude Code），然后在对话里说「ICM this」或「build me a workspace for X」，让它先为一个小流程生成工作区。"
+    },
+    {
+      "rank": 2,
+      "fullName": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "language": "C++",
+      "stars": 52794,
+      "starsToday": 1171,
+      "forks": 6088,
+      "topics": [],
+      "what": "一个跨平台的本地大模型推理引擎与桌面客户端，用 C++ 实现，支持 Intel、AMD、NVIDIA 显卡与 Apple 芯片，Windows/Linux/Mac 均有一键安装包。它把模型按显存档位打包成 Compact/Balanced/Ultra 等不同量化版本（如 12GB、24GB、32GB 显卡对应不同包），首次启动时自动下载匹配你显卡的引擎，终端版则通过 strata launch 引导下载并启动模型。",
+      "help": "适合想在个人电脑上离线跑大模型、又不想折腾编译和量化参数的人；README 明确给出按显存选模型的对照表，最低 6GB 显存或 16GB 内存的 Mac 即可起步。",
+      "how": "直接到 Releases 下载对应系统的安装包（如 Strata-0.2.28-windows-x64-setup.exe 或 macOS 的 .dmg），安装后选一个模型开始对话；喜欢命令行的可执行 curl 安装脚本后运行 strata launch。"
+    },
+    {
+      "rank": 3,
+      "fullName": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars": 18793,
+      "starsToday": 1055,
+      "forks": 1367,
+      "topics": [],
+      "what": "一个生成式 UI（Generative UI）全栈框架，核心是自研的 OpenUI Lang——一种为流式输出设计的紧凑语言，官方称比 JSON 少用最多 67% 的 token。工作链路是：你定义组件库 → 由组件库自动生成系统提示词 → 模型输出 OpenUI Lang 流 → 渲染器边接收边渲染；核心解析层与框架无关，React、Vue、Svelte、Angular 各有运行时，React 还附带现成聊天界面与组件库。",
+      "help": "适合要做 AI 助手、Copilot 或对话式产品、希望模型输出不只是文字而是图表/表单/表格等真实界面的前端与全栈开发者；也提供 LangChain/LangGraph 的流式适配包。",
+      "how": "运行 npx @openuidev/cli@latest create --name genui-chat-app 生成一个带流式渲染和内置组件库的示例应用，或先去官网 Playground 用默认组件库现场生成一次 UI 感受效果。"
+    },
+    {
+      "rank": 4,
+      "fullName": "debpalash/VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "language": "Python",
+      "stars": 123918,
+      "starsToday": 756,
+      "forks": 13897,
+      "topics": [],
+      "what": "一个完全本地运行的 AI 语音工作室，定位为开源的 ElevenLabs 替代品，覆盖声音克隆、声音设计、视频配音、听写、转写和有声书制作，宣称支持 646 种语言，可跑在笔记本、台式机、服务器甚至手机平板上。项目提供桌面应用下载，也有 Pro 与云端版本，采用 AGPL-3.0 许可。",
+      "help": "适合需要处理敏感音频、不想把声音素材上传到第三方云服务的内容创作者、播客与有声书制作者，以及需要多语言配音的团队。",
+      "how": "从 GitHub Releases 下载对应平台的安装包并打开，先用一段自己的短录音试一次声音克隆，再拿一段文本生成配音，确认本地推理速度是否满足你的需求。"
+    },
+    {
+      "rank": 5,
+      "fullName": "Infisical/infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "language": "TypeScript",
+      "stars": 32311,
+      "starsToday": 702,
+      "forks": 2743,
+      "topics": [],
+      "what": "一个开源的安全基础设施平台，用 TypeScript 实现，把密钥管理、证书管理、特权访问和 AI Agent 访问统一到一处。密钥侧支持多环境集中管理、版本回滚、自动轮换、动态临时密钥、向 GitHub/Vercel/AWS 同步、Kubernetes Operator 与无需改代码的 Agent 注入，还有蜜罐令牌；此外提供仓库与本地密钥扫描（可装 pre-commit 钩子拦截提交）、内部/外部 CA 的 X.509 证书签发与续期。",
+      "help": "适合被 .env 文件散落各处、密钥误提交到 Git、证书到期无人管等问题困扰的研发与运维团队，也适合要给 AI Agent 单独发放受限凭证的场景。",
+      "how": "先在本地跑一次密钥扫描：安装 Infisical CLI 后对当前仓库执行扫描命令，看历史提交里有没有泄露的密钥；确认有价值后再按文档自托管或接入云端，把第一个项目的环境变量迁进去。"
+    },
+    {
+      "rank": 6,
+      "fullName": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "stars": 81458,
+      "starsToday": 476,
+      "forks": 7691,
+      "topics": [],
+      "what": "一个本地运行与训练大模型的桌面应用，底层是 Unsloth 的加速训练与推理方案，支持 GGUF、MLX、NVFP4、FP8 等格式，覆盖文本、视觉、扩散、语音、嵌入等模型类型，兼容 NVIDIA、AMD、Intel 显卡、CPU 与 Vulkan 后端。除聊天外还提供工具调用、浏览器与电脑操作、沙箱限制文件访问、私有联网搜索与 RAG，并能以 OpenAI 兼容 API 对外提供模型；训练侧支持 LoRA、QLoRA、全参微调、RL/GRPO/DPO，宣称 2 倍速训练、显存占用少 70%。",
+      "help": "适合想在本地跑模型并接进 Claude Code、Codex 等编码 Agent 的开发者，以及想用自己的数据微调小模型但显卡有限的个人和小团队。",
+      "how": "下载对应系统的 Unsloth Desktop 安装包（或 brew install --cask unsloth），启动后先跑通一个 GGUF 模型对话；随后执行 unsloth start claude --model unsloth/Qwen4-35B-A3B-GGUF:UD-IQ4_XS，把本地模型接到编码 Agent 上试一次。"
+    },
+    {
+      "rank": 7,
+      "fullName": "andrewyng/openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "description": "",
+      "language": "Python",
+      "stars": 21087,
+      "starsToday": 423,
+      "forks": 3057,
+      "topics": [],
+      "what": "一个桌面端 AI 同事应用，同时提供 Harness SDK（TypeScript 版可从 npm 安装，也可嵌入 Rust 引擎）供你自建 Agent 应用。应用可接云端模型或本地 Ollama，能读写工作文件夹、连接 GitHub/Slack/邮件/日历，通过 MCP 扩展工具，支持从 Slack 里 @ 它派活、定时生成晨报周报。其治理设计是核心：危险操作设有人工硬底线，审批可从一次性升级为常驻规则再到配置白名单，自动批准模式下由审查模型放行常规操作，所有工具调用都记录审批来源，命令可跑在 NVIDIA OpenShell 沙箱里。",
+      "help": "适合想把研究整理、代码审查、安全风险扫描、跨工具信息汇总等重复工作交给 Agent，但又必须保留审批与审计痕迹的知识工作者和团队；开发者可用 SDK 直接复用它的 Agent 循环与会话能力。",
+      "how": "下载桌面应用（macOS 已签名，Windows 暂未签名会有 SmartScreen 提示），在设置里填入模型密钥或指向 Ollama，然后选一个放会议记录的文件夹，让它「读这些笔记，生成一页含关键决策、待解问题和下一步的 brief.md，写之前先问我」。"
+    },
+    {
+      "rank": 8,
+      "fullName": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "language": "TypeScript",
+      "stars": 61189,
+      "starsToday": 405,
+      "forks": 5058,
+      "topics": [],
+      "what": "把 Chrome DevTools 能力封装成 MCP（模型上下文协议）服务器和命令行工具，让 Claude、Cursor、Copilot 等编码 Agent 能控制并检查真实浏览器。底层用 puppeteer 做自动化并自动等待操作结果，可录制性能 trace 提取优化建议、分析网络请求、截图、读取带 source map 的 console 报错；包内还附带若干技能文件，教 Agent 做无障碍审计、Cookie 调试、LCP 优化和内存泄漏排查。",
+      "help": "适合要让 AI 帮忙调试前端页面、定位性能瓶颈或写可靠浏览器自动化脚本的前端工程师；注意它会把浏览器内容暴露给 MCP 客户端，不要在有敏感信息的页面上使用。",
+      "how": "在 MCP 客户端配置里加入 chrome-devtools 服务器（command 为 npx，args 为 -y 和 chrome-devtools-mcp@latest），然后在对话里输入「Check the performance of https://developers.chrome.com」，看到浏览器自动打开并录制 trace 即配置成功。"
+    },
+    {
+      "rank": 9,
+      "fullName": "ArnasDon/wacrm",
+      "url": "https://github.com/ArnasDon/wacrm",
+      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "language": "TypeScript",
+      "stars": 3422,
+      "starsToday": 357,
+      "forks": 7393,
+      "topics": [],
+      "what": "一个可自托管的 WhatsApp CRM 模板，MIT 许可，技术栈刻意选得朴素：Next.js + Supabase + Tailwind。开箱包含共享收件箱（多人共用一个 WhatsApp 官方 Business API 号码）、联系人标签与自定义字段、看板式销售管道、基于 Meta 审核模板的群发与送达/已读追踪、可视化无代码自动化（关键词、新联系人、定时触发，带条件分支与 webhook），以及可自带 OpenAI/Anthropic 密钥的 AI 回复助手和知识库检索；还提供 REST API 与只读默认的 MCP 服务器。",
+      "help": "适合想拥有自己客户数据、不愿按坐席付费的中小团队和独立开发者，尤其是需要把 WhatsApp 客服与销售流程打通、并愿意自己部署维护的人。",
+      "how": "先在 GitHub 上 Fork 仓库，克隆到本地后执行 npm install、复制 .env.local.example 为 .env.local 并填入 Supabase 与 Meta 凭证，再 npm run dev 打开 localhost:3000，先跑通登录和收件箱界面。"
+    },
+    {
+      "rank": 10,
+      "fullName": "jundot/omlx",
+      "url": "https://github.com/jundot/omlx",
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "language": "Python",
+      "stars": 24621,
+      "starsToday": 307,
+      "forks": 2371,
+      "topics": [],
+      "what": "一个面向 Apple Silicon 的本地大模型推理服务器，用 Python 实现，可从 macOS 菜单栏管理。它的关键设计是 KV 缓存分层：热数据留在内存、冷数据落到 SSD，即使对话中途上下文变化，历史上下文仍可复用，从而让本地模型胜任 Claude Code 这类真实编码工作；同时支持连续批处理，自动发现目录下的 LLM、视觉模型、OCR、嵌入与重排模型，并对外提供 OpenAI 兼容接口和内置聊天页。",
+      "help": "适合用 M 系列 Mac 做开发、希望本地模型常驻并稳定服务编码 Agent 的开发者；也适合需要在内网多台设备间共享一个本地模型服务的人。",
+      "how": "从 Releases 下载 .dmg 拖进应用程序，启动后按欢迎页三步走（选模型目录、启动服务、下载第一个模型），然后访问 http://localhost:8000/v1 或内置聊天页验证；命令行用户可 brew tap 后 brew install 再 omlx start。"
+    },
+    {
+      "rank": 11,
+      "fullName": "bitcoin/bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "language": "C++",
+      "stars": 91460,
+      "starsToday": 276,
+      "forks": 39677,
+      "topics": [],
+      "what": "比特币的参考实现 Bitcoin Core，用 C++ 编写，连接比特币点对点网络，下载并完整校验区块与交易，内置钱包和可选的图形界面。仓库是集成/暂存树，master 分支持续构建测试但不保证稳定，正式版本通过发布分支打标签；测试体系包括 C++ 单元测试（ctest）和用 Python 写的回归与集成测试（test_runner.py），CI 在 Windows、Linux、macOS 三平台跑每个 PR，翻译通过 Transifex 流转而非直接收 PR。",
+      "help": "适合想研究区块链底层实现、参与安全关键开源项目代码审查与测试的开发者；README 明确说明测试与代码审查是开发瓶颈，欢迎帮忙测试他人的 PR。",
+      "how": "先不要急着编译，去 doc 目录读构建说明（doc/build-*.md），按你的系统装好依赖后编译，再运行 ctest 跑单元测试，熟悉流程后到 GitHub 上挑一个待审 PR 做人工测试并留下测试报告。"
+    }
+  ],
+  "highlights": [
+    {
+      "repo": "RinDig/icm-architect",
+      "title": "用文件夹结构替代多智能体编排代码",
+      "why": "它把一套有论文支撑的方法论（Interpretable Context Methodology）做成了跨 Agent 通用的技能包，今天单日涨星 2810，说明「结构化上下文」正在成为 Agent 工程的主流共识，而不是继续堆编排框架。",
+      "value": "你能得到一套可复用的工作流设计语言：顺序、货架、目录三种原语组合出流水线、知识包、上下文地图等形态，每一步都有检查点，并且用「无记忆 Agent 走查测试」验证结构是否自解释——这正好是可靠工作流教程的绝佳素材。",
+      "how": "把 icm-architect 文件夹放进 ~/.agents/skills/，挑你手头一个真实小流程（比如「每周竞品调研」），让 Agent 执行 Build 模式生成工作区，再打开生成的 AGENTS.md 逐条检查它是否真的能自解释。"
+    },
+    {
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "title": "让编码 Agent 真正会用浏览器调试",
+      "why": "由 Chrome DevTools 官方团队维护，同时提供 MCP 服务器、CLI 和成套技能文件（无障碍、Cookie、LCP、内存泄漏），是 MCP 生态里少见的「官方出品 + 开箱即用」组合。",
+      "value": "前端调试从「人肉看 DevTools」变成「Agent 录 trace 给结论」，而且技能文件本身就是很好的 Agent Skills 写法范例，可以直接拆解学习如何给 Agent 写领域知识。",
+      "how": "在 MCP 客户端配置里加上 npx -y chrome-devtools-mcp@latest，然后让你常用的 Agent 检查一个自己项目的首页性能，看它能否给出可执行的 LCP 优化建议。"
+    },
+    {
+      "repo": "andrewyng/openworker",
+      "title": "把「审批与审计」做进架构的桌面 AI 同事",
+      "why": "大多数 Agent 产品的权限控制是事后补丁，而它把硬底线、逐级授予的自主权、带审批来源的审计日志和 OpenShell 沙箱作为四层架构写进仓库，还同时开放 Harness SDK，处于开放测试阶段、迭代活跃。",
+      "value": "这是研究「可信 Agent」落地形态的一手样本：审批如何从一次性升级为常驻规则、审查模型如何被熔断机制约束，都能直接转化为你教程里的治理章节。",
+      "how": "下载桌面应用并接上模型，用 README 里的会议纪要示例跑第一单任务，重点观察它在写文件前的审批弹窗和事后的操作记录，把整个审批链路截图存档。"
+    },
+    {
+      "repo": "thesysdev/openui",
+      "title": "生成式 UI 的开放语言与多框架运行时",
+      "why": "它没有停留在「让模型吐 JSON 再渲染」的层面，而是自研了流式优先的紧凑语言并给出 token 节省数据，核心层与框架解耦、React/Vue/Svelte/Angular 都有运行时，还打通了 LangChain 流式链路。",
+      "value": "对做 AI 全栈产品的人，这是一条从「聊天框」升级到「模型直接生成可用界面」的现成路径，组件库驱动提示词生成的思路也很适合写进教程讲清楚约束式生成。",
+      "how": "执行 npx @openuidev/cli@latest create --name genui-chat-app 生成示例应用，跑起来后修改组件库里的一个组件，观察系统提示词和模型输出如何随之变化。"
+    },
+    {
+      "repo": "jundot/omlx",
+      "title": "Apple Silicon 上的分层 KV 缓存推理服务",
+      "why": "它解决的是本地编码 Agent 的真实痛点：上下文一变缓存就失效、模型反复重载。把 KV 缓存分成内存热层与 SSD 冷层并跨请求复用，配合连续批处理，是很有工程含金量的设计。",
+      "value": "Mac 开发者可以用一个常驻服务同时喂给 Claude Code、Codex 等多个 Agent，还能通过 OpenAI 兼容接口接入现有工具链，是本地模型服务化教程的优质案例。",
+      "how": "下载 .dmg 安装并完成欢迎页三步，然后用 omlx serve 启动服务，把一个编码 Agent 的 base URL 指向 http://localhost:8000/v1，跑一次多轮对话观察缓存复用带来的首字延迟变化。"
+    }
+  ]
+}
