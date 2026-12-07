@@ -2,72 +2,87 @@
   "windows": [
     {
       "window": "week",
-      "rangeStart": "2026-11-30",
-      "rangeEnd": "2026-12-06",
-      "updatedAt": "2026-12-06T21:48:54+08:00",
+      "rangeStart": "2026-12-01",
+      "rangeEnd": "2026-12-07",
+      "updatedAt": "2026-12-07T21:47:17+08:00",
       "coverageCount": 7,
       "mode": "generated",
       "insights": [
         {
-          "title": "编码智能体从补全走向可治理工作流",
-          "summary": "本周信号显示，编码智能体正从单点补全进入可治理的工程流程：GitHub Copilot 增加连接器、服务端认证与依赖漏洞审查，Claude Code 用技能、hook 和动态工作流把规则与子任务编排进代码。团队开始把审查、权限与测试门禁嵌入日常开发，而非只依赖模型生成。",
+          "title": "编码智能体转向工程化治理",
+          "summary": "本周开发者讨论从“模型谁更强”转向智能体落地后的工程约束：编辑-测试循环不再等待CI、用技能搭建单元测试漏掉的检查门、只读规则文件仍被绕过、以及CI用工作负载身份替代模型密钥。这说明编码智能体正被纳入可审计、可回滚的团队工作流，而非单点试用。",
           "sources": [
             {
-              "title": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
-              "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
-              "publishedAt": "2026-12-04"
+              "title": "Why a coding agent's edit-test loop should not wait on CI",
+              "url": "https://dev.to/sandscale/why-a-coding-agents-edit-test-loop-should-not-wait-on-ci-53p7",
+              "publishedAt": "2026-12-01"
             },
             {
-              "title": "Copilot code review: Dependency vulnerability and license compliance scans",
-              "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
-              "publishedAt": "2026-12-04"
+              "title": "I writes code fast, so I use skills to build the gates that catch the bugs unit tests miss",
+              "url": "https://dev.to/pinguxx/i-writes-code-fast-so-i-use-skills-to-build-the-gates-that-catch-the-bugs-unit-tests-miss-1eog",
+              "publishedAt": "2026-12-01"
             },
             {
-              "title": "Anthropic 介绍 Claude Code 动态工作流：一句话让子智能体团队跑任务",
-              "url": "https://aihot.news/items/c9nzfjb17ij3wgah6fnb4go8y",
-              "publishedAt": "2026-12-02"
+              "title": "I Made My AI Agent Rule Files Read-Only. 5 of 8 Edits Still Bypassed It",
+              "url": "https://dev.to/seanjhkwon/i-made-my-ai-agent-rule-files-read-only-5-of-8-edits-still-bypassed-it-and-the-real-fix-broke-git-41mj",
+              "publishedAt": "2026-12-01"
+            },
+            {
+              "title": "Your CI Doesn't Need a Model API Key Anymore (Mostly)",
+              "url": "https://dev.to/redlex/your-ci-doesnt-need-a-model-api-key-anymore-mostly-4lii",
+              "publishedAt": "2026-12-05"
             }
           ]
         },
         {
-          "title": "企业把智能体接入真实业务系统",
-          "summary": "企业应用重点从演示转向接入既有系统：Linear 文档通过 MCP 让智能体查找和更新公司知识，Salesforce 工作流被引入 ChatGPT 与 dots，OpenAI 客户案例覆盖安全审查、法律知识与软件测试。智能体开始承担跨应用检索、跟进与流程执行，组织采用更看重与现有数据和权限体系的衔接。",
+          "title": "企业级智能体接入真实业务数据",
+          "summary": "企业侧信号集中在让智能体读懂业务语义而非堆数据：语义层与治理指标被视为可靠企业AI的基础，系统提示在实时ERP数据上失效，Linear文档通过MCP供智能体查找与更新。同时Intuit、GoDaddy等客户案例显示智能体已进入安全调查、代码审查与漏洞分诊等具体流程。",
           "sources": [
+            {
+              "title": "Your AI Doesn't Need More Data. It Needs to Understand What the Data Means.",
+              "url": "https://medium.datadriveninvestor.com/your-ai-doesnt-need-more-data-it-needs-to-understand-what-the-data-means-8495a125dd35?source=rss------artificial_intelligence-5",
+              "publishedAt": "2026-12-06"
+            },
+            {
+              "title": "AI Agent Harness vs. Enterprise Ontology: Why System Prompts Break on Live ERP Data",
+              "url": "https://dev.to/naditu/ai-agent-harness-vs-enterprise-ontology-why-system-prompts-break-on-live-erp-data-5259",
+              "publishedAt": "2026-12-04"
+            },
             {
               "title": "Linear 推出 Documents 文档功能",
               "url": "https://aihot.news/items/umsqqc2wuh2pgsuzsb9xurilm",
               "publishedAt": "2026-12-04"
             },
             {
-              "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-              "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-              "publishedAt": "2026-12-03"
-            },
-            {
-              "title": "Pillsbury is rethinking access to its collective legal knowledge",
-              "url": "https://openai.com/business/customer-stories/pillsbury",
+              "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+              "url": "https://openai.com/business/customer-stories/godaddy",
               "publishedAt": "2026-12-04"
             }
           ]
         },
         {
-          "title": "智能体安全与成本成为落地前提",
-          "summary": "随着智能体进入生产，社区讨论集中在安全边界与运行成本：文件系统 MCP 越权、恶意模型下载、凭据泄露与规则文件被绕过等案例频现；同时开发者核算订阅与 token 开销，关注按任务成本选择模型。应用层因此更强调沙箱、审批、回归测试和用量可见性。",
+          "title": "本地与端侧推理走向可用",
+          "summary": "开源侧本周密集出现消费级硬件运行大模型的方案：Qwen4-35B-A3B经动态GGUF量化可在18GB内存本地运行，Strata支持多厂商硬件一键安装，omlx为Apple Silicon提供带批处理与SSD缓存的推理服务。这使隐私敏感与离线场景的智能体部署门槛下降，本地与云端按需混用成为实践选择。",
           "sources": [
             {
-              "title": "A folder named allow_dir_evil passed the check. How the Filesystem MCP server got out of its allowed directory",
-              "url": "https://dev.to/bloqarl/a-folder-named-allowdirevil-passed-the-check-how-the-filesystem-mcp-server-got-out-of-its-3a5e",
+              "title": "Unsloth 发布 Qwen4-35B-A3B 动态 GGUF 量化，18GB 内存即可本地运行",
+              "url": "https://aihot.news/items/r5lkdmfkd21ij28hz1grhotyu",
               "publishedAt": "2026-12-04"
             },
             {
-              "title": "Malicious AI Models on Hugging Face Were Downloaded 2,428 Times. How to Check a Model Before You Run It",
-              "url": "https://dev.to/hackerme/malicious-ai-models-on-hugging-face-were-downloaded-2428-times-how-to-check-a-model-before-you-3mne",
-              "publishedAt": "2026-12-02"
+              "title": "Niko1221/Strata",
+              "url": "https://github.com/Niko1221/Strata",
+              "publishedAt": "2026-12-07"
             },
             {
-              "title": "Add Up Your AI Subscriptions. The Total Will Surprise You.",
-              "url": "https://dev.to/zhuanxyz/add-up-your-ai-subscriptions-the-total-will-surprise-you-1ni4",
-              "publishedAt": "2026-12-05"
+              "title": "jundot/omlx",
+              "url": "https://github.com/jundot/omlx",
+              "publishedAt": "2026-12-07"
+            },
+            {
+              "title": "Local AI vs Cloud AI: What Should Developers Choose in 2027?",
+              "url": "https://levelup.gitconnected.com/local-ai-vs-cloud-ai-what-should-developers-choose-in-2027-fe89ef27a021?source=rss------artificial_intelligence-5",
+              "publishedAt": "2026-12-07"
             }
           ]
         }
