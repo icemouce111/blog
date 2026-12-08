@@ -2,50 +2,66 @@
   "windows": [
     {
       "window": "week",
-      "rangeStart": "2026-12-01",
-      "rangeEnd": "2026-12-07",
-      "updatedAt": "2026-12-07T21:47:17+08:00",
+      "rangeStart": "2026-12-02",
+      "rangeEnd": "2026-12-08",
+      "updatedAt": "2026-12-08T21:48:04+08:00",
       "coverageCount": 7,
       "mode": "generated",
       "insights": [
         {
-          "title": "编码智能体转向工程化治理",
-          "summary": "本周开发者讨论从“模型谁更强”转向智能体落地后的工程约束：编辑-测试循环不再等待CI、用技能搭建单元测试漏掉的检查门、只读规则文件仍被绕过、以及CI用工作负载身份替代模型密钥。这说明编码智能体正被纳入可审计、可回滚的团队工作流，而非单点试用。",
+          "title": "编码智能体转向成本与工作流治理",
+          "summary": "本周编码智能体竞争从模型能力转向成本与流程治理：Copilot Fusion 以更低单任务成本登顶编码榜单，OpenRouter 实测显示换模型比换智能体更省钱；同时 Claude Code 通过技能预跑 shell、动态子智能体工作流和 MCP 工具检索压缩上下文，团队开始把 Agent 当作可配置、可审计的工程流水线而非单点工具。",
           "sources": [
             {
-              "title": "Why a coding agent's edit-test loop should not wait on CI",
-              "url": "https://dev.to/sandscale/why-a-coding-agents-edit-test-loop-should-not-wait-on-ci-53p7",
-              "publishedAt": "2026-12-01"
+              "title": "GitHub Copilot Fusion 正式发布，编码智能体榜单登顶且成本约为 Claude Code 三分之一",
+              "url": "https://aihot.news/items/hn1zhutmbcpt8d4me3s1155nh",
+              "publishedAt": "2026-12-08"
             },
             {
-              "title": "I writes code fast, so I use skills to build the gates that catch the bugs unit tests miss",
-              "url": "https://dev.to/pinguxx/i-writes-code-fast-so-i-use-skills-to-build-the-gates-that-catch-the-bugs-unit-tests-miss-1eog",
-              "publishedAt": "2026-12-01"
+              "title": "OpenRouter 按真实用量和成本排名 AI 编码智能体：Claude Code 居首，换模型比换智能体更省",
+              "url": "https://aihot.news/items/ih2qaor2jm39ytx1whcloy0cc",
+              "publishedAt": "2026-12-04"
             },
             {
-              "title": "I Made My AI Agent Rule Files Read-Only. 5 of 8 Edits Still Bypassed It",
-              "url": "https://dev.to/seanjhkwon/i-made-my-ai-agent-rule-files-read-only-5-of-8-edits-still-bypassed-it-and-the-real-fix-broke-git-41mj",
-              "publishedAt": "2026-12-01"
+              "title": "Claude Code 技能技巧：用 !`gh pr diff` 让技能加载时先跑 shell 命令",
+              "url": "https://aihot.news/items/qd7mnkuakqnuyvjawt4rmk183",
+              "publishedAt": "2026-12-03"
+            }
+          ]
+        },
+        {
+          "title": "Agent 可靠性成企业落地核心议题",
+          "summary": "企业侧讨论从“能不能做”转向“出错怎么办”：Agent 能力拆成 Skill 后按条独立熔断，故障爆炸半径从整个 Agent 缩到单个技能；轻量化 Harness 通过删减工具与提示词反而更准更省；另有实测指出 AI 重构支付模块时测试全绿却造成重复扣款，说明行为级验证与回归测试正成为 Agent 进入生产流程的前置条件。",
+          "sources": [
+            {
+              "title": "独立熔断三态状态机落地复盘：从“整体可用”到“逐能力可用”",
+              "url": "https://www.cnblogs.com/wanyouAI/p/23905860",
+              "publishedAt": "2026-12-08"
             },
             {
-              "title": "Your CI Doesn't Need a Model API Key Anymore (Mostly)",
-              "url": "https://dev.to/redlex/your-ci-doesnt-need-a-model-api-key-anymore-mostly-4lii",
+              "title": "删掉几十个工具和上千字提示词，Agent 反而更准更省？拆解微软 Freehand 的轻量化 Harness 设计",
+              "url": "https://www.cnblogs.com/Qiniu-developer/p/23906157",
+              "publishedAt": "2026-12-08"
+            },
+            {
+              "title": "I Let an AI Agent Refactor Our Payments Module. Here Is What the Tests Missed",
+              "url": "https://medium.com/engineering-playbook/reviewing-ai-refactor-payments-code-behavior-change-tests-4bb6eb32cfd8?source=rss------artificial_intelligence-5",
               "publishedAt": "2026-12-05"
             }
           ]
         },
         {
-          "title": "企业级智能体接入真实业务数据",
-          "summary": "企业侧信号集中在让智能体读懂业务语义而非堆数据：语义层与治理指标被视为可靠企业AI的基础，系统提示在实时ERP数据上失效，Linear文档通过MCP供智能体查找与更新。同时Intuit、GoDaddy等客户案例显示智能体已进入安全调查、代码审查与漏洞分诊等具体流程。",
+          "title": "垂直行业与创作者场景加速采用",
+          "summary": "应用层向具体业务纵深：电信场景用 AI 外呼做套餐升级与流失挽留，法律团队借助 AI 复用所内既有知识并保留律师判断，Linear 文档通过 MCP 让智能体读写公司知识；创作者侧，AKOOL 以电影挑战赛和合作伙伴计划把 AI 视频生产纳入可结算的创作流程，YouTube 则停止为纯 AI 生成曲目支付订阅分成，收益分配规则开始向真人创作者倾斜。",
           "sources": [
             {
-              "title": "Your AI Doesn't Need More Data. It Needs to Understand What the Data Means.",
-              "url": "https://medium.datadriveninvestor.com/your-ai-doesnt-need-more-data-it-needs-to-understand-what-the-data-means-8495a125dd35?source=rss------artificial_intelligence-5",
-              "publishedAt": "2026-12-06"
+              "title": "Troika Tech’s AI Agents Company: Better Telecom Plan Upgrades and Churn Prevention",
+              "url": "https://aiagentscosmeticspersonalcare.medium.com/troika-techs-ai-agents-company-better-telecom-plan-upgrades-and-churn-prevention-18f37746ff4e?source=rss------artificial_intelligence-5",
+              "publishedAt": "2026-12-07"
             },
             {
-              "title": "AI Agent Harness vs. Enterprise Ontology: Why System Prompts Break on Live ERP Data",
-              "url": "https://dev.to/naditu/ai-agent-harness-vs-enterprise-ontology-why-system-prompts-break-on-live-erp-data-5259",
+              "title": "Pillsbury is rethinking access to its collective legal knowledge",
+              "url": "https://openai.com/business/customer-stories/pillsbury",
               "publishedAt": "2026-12-04"
             },
             {
@@ -54,34 +70,8 @@
               "publishedAt": "2026-12-04"
             },
             {
-              "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-              "url": "https://openai.com/business/customer-stories/godaddy",
-              "publishedAt": "2026-12-04"
-            }
-          ]
-        },
-        {
-          "title": "本地与端侧推理走向可用",
-          "summary": "开源侧本周密集出现消费级硬件运行大模型的方案：Qwen4-35B-A3B经动态GGUF量化可在18GB内存本地运行，Strata支持多厂商硬件一键安装，omlx为Apple Silicon提供带批处理与SSD缓存的推理服务。这使隐私敏感与离线场景的智能体部署门槛下降，本地与云端按需混用成为实践选择。",
-          "sources": [
-            {
-              "title": "Unsloth 发布 Qwen4-35B-A3B 动态 GGUF 量化，18GB 内存即可本地运行",
-              "url": "https://aihot.news/items/r5lkdmfkd21ij28hz1grhotyu",
-              "publishedAt": "2026-12-04"
-            },
-            {
-              "title": "Niko1221/Strata",
-              "url": "https://github.com/Niko1221/Strata",
-              "publishedAt": "2026-12-07"
-            },
-            {
-              "title": "jundot/omlx",
-              "url": "https://github.com/jundot/omlx",
-              "publishedAt": "2026-12-07"
-            },
-            {
-              "title": "Local AI vs Cloud AI: What Should Developers Choose in 2027?",
-              "url": "https://levelup.gitconnected.com/local-ai-vs-cloud-ai-what-should-developers-choose-in-2027-fe89ef27a021?source=rss------artificial_intelligence-5",
+              "title": "YouTube 宣布不再为纯 AI 生成曲目支付音乐订阅分成",
+              "url": "https://aihot.news/items/t8i5y93eswhnsvizx4fpohrm6",
               "publishedAt": "2026-12-07"
             }
           ]
