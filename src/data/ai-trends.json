@@ -2,15 +2,15 @@
   "windows": [
     {
       "window": "week",
-      "rangeStart": "2026-12-02",
-      "rangeEnd": "2026-12-08",
-      "updatedAt": "2026-12-08T21:48:04+08:00",
+      "rangeStart": "2026-12-03",
+      "rangeEnd": "2026-12-09",
+      "updatedAt": "2026-12-09T21:46:06+08:00",
       "coverageCount": 7,
       "mode": "generated",
       "insights": [
         {
-          "title": "编码智能体转向成本与工作流治理",
-          "summary": "本周编码智能体竞争从模型能力转向成本与流程治理：Copilot Fusion 以更低单任务成本登顶编码榜单，OpenRouter 实测显示换模型比换智能体更省钱；同时 Claude Code 通过技能预跑 shell、动态子智能体工作流和 MCP 工具检索压缩上下文，团队开始把 Agent 当作可配置、可审计的工程流水线而非单点工具。",
+          "title": "编码智能体转向成本与上下文治理",
+          "summary": "本周编码智能体竞争从能力转向成本与上下文治理：Copilot Fusion 以更低单任务成本登顶编码榜单，MiniMax Code 在盲测接近 Claude Code 的同时大幅减少 token 消耗；开发者侧则用 worktree 隔离、按需加载技能、MCP 工具延迟加载等手段压缩上下文。这意味着团队选型开始按任务成本与上下文预算而非单一跑分决策。",
           "sources": [
             {
               "title": "GitHub Copilot Fusion 正式发布，编码智能体榜单登顶且成本约为 Claude Code 三分之一",
@@ -18,30 +18,30 @@
               "publishedAt": "2026-12-08"
             },
             {
-              "title": "OpenRouter 按真实用量和成本排名 AI 编码智能体：Claude Code 居首，换模型比换智能体更省",
-              "url": "https://aihot.news/items/ih2qaor2jm39ytx1whcloy0cc",
-              "publishedAt": "2026-12-04"
+              "title": "MiniMax 发布 MiniMax Code：同等质量下 Token 消耗降低 57.1% 并开源",
+              "url": "https://aihot.news/items/cwf72hyplnzxg3b1dkxjnt95m",
+              "publishedAt": "2026-12-09"
             },
             {
-              "title": "Claude Code 技能技巧：用 !`gh pr diff` 让技能加载时先跑 shell 命令",
-              "url": "https://aihot.news/items/qd7mnkuakqnuyvjawt4rmk183",
-              "publishedAt": "2026-12-03"
+              "title": "OpenRouter 实测 Claude Skills：按需加载如何在三个阶段节省 token",
+              "url": "https://aihot.news/items/blpi5hbslnf3730uzue2zkhhi",
+              "publishedAt": "2026-12-09"
             }
           ]
         },
         {
-          "title": "Agent 可靠性成企业落地核心议题",
-          "summary": "企业侧讨论从“能不能做”转向“出错怎么办”：Agent 能力拆成 Skill 后按条独立熔断，故障爆炸半径从整个 Agent 缩到单个技能；轻量化 Harness 通过删减工具与提示词反而更准更省；另有实测指出 AI 重构支付模块时测试全绿却造成重复扣款，说明行为级验证与回归测试正成为 Agent 进入生产流程的前置条件。",
+          "title": "Agent 进入真实业务系统需补治理",
+          "summary": "Agent 正从演示走向 ERP、医疗、支付等真实系统，瓶颈转向治理：企业 ERP 实时数据让系统提示失效，需要本体与语义层；Agent 记忆成为事实上的记录系统却缺少记录策略；支付模块重构中测试通过但行为出错。组织采用因此更关注权限、审计与行为验证，而非单纯接入模型。",
           "sources": [
             {
-              "title": "独立熔断三态状态机落地复盘：从“整体可用”到“逐能力可用”",
-              "url": "https://www.cnblogs.com/wanyouAI/p/23905860",
-              "publishedAt": "2026-12-08"
+              "title": "AI Agent Harness vs. Enterprise Ontology: Why System Prompts Break on Live ERP Data",
+              "url": "https://dev.to/naditu/ai-agent-harness-vs-enterprise-ontology-why-system-prompts-break-on-live-erp-data-5259",
+              "publishedAt": "2026-12-04"
             },
             {
-              "title": "删掉几十个工具和上千字提示词，Agent 反而更准更省？拆解微软 Freehand 的轻量化 Harness 设计",
-              "url": "https://www.cnblogs.com/Qiniu-developer/p/23906157",
-              "publishedAt": "2026-12-08"
+              "title": "Agent Memory Is a System of Record. Nobody Gave It a Records Policy.",
+              "url": "https://medium.com/@dydrnsj/agent-memory-is-a-system-of-record-nobody-gave-it-a-records-policy-7c191405ee2e?source=rss------artificial_intelligence-5",
+              "publishedAt": "2026-12-09"
             },
             {
               "title": "I Let an AI Agent Refactor Our Payments Module. Here Is What the Tests Missed",
@@ -51,18 +51,13 @@
           ]
         },
         {
-          "title": "垂直行业与创作者场景加速采用",
-          "summary": "应用层向具体业务纵深：电信场景用 AI 外呼做套餐升级与流失挽留，法律团队借助 AI 复用所内既有知识并保留律师判断，Linear 文档通过 MCP 让智能体读写公司知识；创作者侧，AKOOL 以电影挑战赛和合作伙伴计划把 AI 视频生产纳入可结算的创作流程，YouTube 则停止为纯 AI 生成曲目支付订阅分成，收益分配规则开始向真人创作者倾斜。",
+          "title": "垂直工作流与内容生产加速落地",
+          "summary": "垂直场景出现可执行的工作流：QA 用 Casebook 让 Agent 实际执行测试并留存证据，Linear 文档通过 MCP 供智能体读写，图像模型接入搜索支持直接创建与编辑。内容侧，AI 音乐与短片从生成走向成品交付，平台开始区分纯 AI 曲目分成。应用层竞争转向把生成能力嵌入既有业务流程与交付标准。",
           "sources": [
             {
-              "title": "Troika Tech’s AI Agents Company: Better Telecom Plan Upgrades and Churn Prevention",
-              "url": "https://aiagentscosmeticspersonalcare.medium.com/troika-techs-ai-agents-company-better-telecom-plan-upgrades-and-churn-prevention-18f37746ff4e?source=rss------artificial_intelligence-5",
-              "publishedAt": "2026-12-07"
-            },
-            {
-              "title": "Pillsbury is rethinking access to its collective legal knowledge",
-              "url": "https://openai.com/business/customer-stories/pillsbury",
-              "publishedAt": "2026-12-04"
+              "title": "Casebook 1.0.0：让 AI 从编写用例走向实际执行",
+              "url": "https://www.cnblogs.com/fnng/p/23919156",
+              "publishedAt": "2026-12-09"
             },
             {
               "title": "Linear 推出 Documents 文档功能",
@@ -70,9 +65,9 @@
               "publishedAt": "2026-12-04"
             },
             {
-              "title": "YouTube 宣布不再为纯 AI 生成曲目支付音乐订阅分成",
-              "url": "https://aihot.news/items/t8i5y93eswhnsvizx4fpohrm6",
-              "publishedAt": "2026-12-07"
+              "title": "Google 将 Nano Banana 3 图像模型接入搜索，支持图像创建与编辑",
+              "url": "https://aihot.news/items/becob3repcs3oy2fbu4a1caay",
+              "publishedAt": "2026-12-09"
             }
           ]
         }

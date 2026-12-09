@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-09",
   "collection": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "searches": 2,
     "searchFailures": 0,
-    "discovered": 1,
+    "discovered": 0,
     "pagesChecked": 10,
-    "pageFailures": 3,
-    "verified": 1,
+    "pageFailures": 0,
+    "verified": 2,
     "directoriesChecked": 1,
     "modelStatus": "completed",
     "discoveryFingerprint": "469404ab43bd470a06012d23222d209533604aaf8d4a87f4d944743f78434b54",
@@ -713,10 +713,10 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2026-12-08",
+      "checkedAt": "2026-12-09",
       "discoveredAt": "2026-12-03",
       "pendingReason": "官方页面发生变化或需重新确认",
-      "checkNote": "奖励或门槛缺少官方原文证据"
+      "checkNote": "截止日期与原文不一致"
     },
     {
       "id": "discovered-177258f603d5",
@@ -1091,7 +1091,7 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2026-12-08",
+      "checkedAt": "2026-12-09",
       "discoveredAt": "2026-11-19",
       "pendingReason": "官方页面发生变化或需重新确认",
       "checkNote": "奖励或门槛缺少官方原文证据"
@@ -1142,10 +1142,10 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2026-12-08",
+      "checkedAt": "2026-12-09",
       "discoveredAt": "2026-12-06",
       "pendingReason": "官方页面发生变化或需重新确认",
-      "checkNote": "奖励或门槛缺少官方原文证据"
+      "checkNote": "金额或门槛数字不受对应原文支持"
     },
     {
       "id": "discovered-6028044c7aa1",
@@ -1296,7 +1296,7 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2026-12-07",
+      "checkedAt": "2026-12-09",
       "discoveredAt": "2026-11-19",
       "pendingReason": "官方页面发生变化或需重新确认",
       "checkNote": "金额或门槛数字不受对应原文支持"
@@ -1939,7 +1939,7 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2026-12-07",
+      "checkedAt": "2026-12-09",
       "discoveredAt": "2026-12-03",
       "pendingReason": "官方页面发生变化或需重新确认",
       "checkNote": "金额或门槛数字不受对应原文支持"
@@ -2335,8 +2335,8 @@
       "minFollowers": null,
       "priority": 58,
       "verification": "official",
-      "verifiedAt": "2026-12-07",
-      "checkedAt": "2026-12-07",
+      "verifiedAt": "2026-12-09",
+      "checkedAt": "2026-12-09",
       "sourceHash": "9253b5129b0b0cfa15acf9754aa0020477c6364684428d35278eaee844760dfd"
     },
     {
@@ -2360,7 +2360,7 @@
       "priority": 60,
       "verification": "pending",
       "verifiedAt": "2026-10-30",
-      "checkedAt": "2026-12-07",
+      "checkedAt": "2026-12-09",
       "sourceHash": "1a1292c791e1b3070335ddb9c7ce5c252dc4b4d41f8733c7ad038d57178ec3dd",
       "checkNote": "官方页面需重新核对，未据可访问状态更新核验日期",
       "pendingReason": "官方页面发生变化或需重新确认"
@@ -2411,8 +2411,8 @@
       "minFollowers": null,
       "priority": 82,
       "verification": "official",
-      "verifiedAt": "2026-12-07",
-      "checkedAt": "2026-12-07",
+      "verifiedAt": "2026-12-09",
+      "checkedAt": "2026-12-09",
       "discoveredAt": "2026-11-22",
       "sourceHash": "b2a4cae9247c796b5365425ff89cbe740a8c8a5f766f2e35ffe235d235c0b6c3"
     }
