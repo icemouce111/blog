@@ -2,21 +2,16 @@
   "windows": [
     {
       "window": "week",
-      "rangeStart": "2026-12-03",
-      "rangeEnd": "2026-12-09",
-      "updatedAt": "2026-12-09T21:46:06+08:00",
+      "rangeStart": "2026-12-04",
+      "rangeEnd": "2026-12-10",
+      "updatedAt": "2026-12-10T21:43:56+08:00",
       "coverageCount": 7,
       "mode": "generated",
       "insights": [
         {
           "title": "编码智能体转向成本与上下文治理",
-          "summary": "本周编码智能体竞争从能力转向成本与上下文治理：Copilot Fusion 以更低单任务成本登顶编码榜单，MiniMax Code 在盲测接近 Claude Code 的同时大幅减少 token 消耗；开发者侧则用 worktree 隔离、按需加载技能、MCP 工具延迟加载等手段压缩上下文。这意味着团队选型开始按任务成本与上下文预算而非单一跑分决策。",
+          "summary": "本周编码智能体的竞争焦点从模型能力转向工程效率：MiniMax Code 在盲测中与头部 Harness 得分无显著差异，却大幅降低单任务 Token 与加权成本；Claude Skills 按需加载、MCP 工具延迟加载与 worktree 隔离等做法，把上下文与分支管理变成日常配置。团队开始按任务成本而非榜单选型，编码工作流进入精细化运营阶段。",
           "sources": [
-            {
-              "title": "GitHub Copilot Fusion 正式发布，编码智能体榜单登顶且成本约为 Claude Code 三分之一",
-              "url": "https://aihot.news/items/hn1zhutmbcpt8d4me3s1155nh",
-              "publishedAt": "2026-12-08"
-            },
             {
               "title": "MiniMax 发布 MiniMax Code：同等质量下 Token 消耗降低 57.1% 并开源",
               "url": "https://aihot.news/items/cwf72hyplnzxg3b1dkxjnt95m",
@@ -26,17 +21,38 @@
               "title": "OpenRouter 实测 Claude Skills：按需加载如何在三个阶段节省 token",
               "url": "https://aihot.news/items/blpi5hbslnf3730uzue2zkhhi",
               "publishedAt": "2026-12-09"
+            },
+            {
+              "title": "Claude Code 实用技巧：用 worktree 让会话和 subagent 各自隔离文件夹与分支",
+              "url": "https://aihot.news/items/ewswcipwwavjx1t28xetg0tae",
+              "publishedAt": "2026-12-09"
             }
           ]
         },
         {
-          "title": "Agent 进入真实业务系统需补治理",
-          "summary": "Agent 正从演示走向 ERP、医疗、支付等真实系统，瓶颈转向治理：企业 ERP 实时数据让系统提示失效，需要本体与语义层；Agent 记忆成为事实上的记录系统却缺少记录策略；支付模块重构中测试通过但行为出错。组织采用因此更关注权限、审计与行为验证，而非单纯接入模型。",
+          "title": "办公套件成为智能体新入口",
+          "summary": "智能体正从聊天窗口进入文档与表格等日常办公载体：GitHub Copilot 应用可直接创建和编辑 Word、Excel、PowerPoint 文件，Claude 推出电子表格编辑 Beta，公式保留在单元格并高亮改动、支持单独撤销。办公产出因此变得可核查、可回退，普通知识工作者的采用门槛下降，但也要求组织重新界定审阅与责任边界。",
           "sources": [
             {
-              "title": "AI Agent Harness vs. Enterprise Ontology: Why System Prompts Break on Live ERP Data",
-              "url": "https://dev.to/naditu/ai-agent-harness-vs-enterprise-ontology-why-system-prompts-break-on-live-erp-data-5259",
-              "publishedAt": "2026-12-04"
+              "title": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
+              "url": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/",
+              "publishedAt": "2026-12-10"
+            },
+            {
+              "title": "Anthropic 推出 Claude 电子表格编辑 Beta 功能，支持 250+ 函数",
+              "url": "https://aihot.news/items/f0cqclcxeaqzrww0s0sucjdc6",
+              "publishedAt": "2026-12-10"
+            }
+          ]
+        },
+        {
+          "title": "企业级智能体落地暴露治理缺口",
+          "summary": "Gemini agent for business 全球推出、Copilot 接入更多连接器，说明通用智能体正被嵌入企业系统；与此同时，开发者讨论集中在 Agent 记忆缺少记录策略、规则文件成为 CI 后门、MCP 文件系统越界等风险。企业采用的重心从“能否跑通”转向权限、审计与故障隔离，智能体治理开始成为上线前置条件。",
+          "sources": [
+            {
+              "title": "Google 宣布 Gemini agent for business 今日起全球推出",
+              "url": "https://aihot.news/items/c7mjld28rsiewm5w08u7v9nss",
+              "publishedAt": "2026-12-10"
             },
             {
               "title": "Agent Memory Is a System of Record. Nobody Gave It a Records Policy.",
@@ -44,30 +60,9 @@
               "publishedAt": "2026-12-09"
             },
             {
-              "title": "I Let an AI Agent Refactor Our Payments Module. Here Is What the Tests Missed",
-              "url": "https://medium.com/engineering-playbook/reviewing-ai-refactor-payments-code-behavior-change-tests-4bb6eb32cfd8?source=rss------artificial_intelligence-5",
-              "publishedAt": "2026-12-05"
-            }
-          ]
-        },
-        {
-          "title": "垂直工作流与内容生产加速落地",
-          "summary": "垂直场景出现可执行的工作流：QA 用 Casebook 让 Agent 实际执行测试并留存证据，Linear 文档通过 MCP 供智能体读写，图像模型接入搜索支持直接创建与编辑。内容侧，AI 音乐与短片从生成走向成品交付，平台开始区分纯 AI 曲目分成。应用层竞争转向把生成能力嵌入既有业务流程与交付标准。",
-          "sources": [
-            {
-              "title": "Casebook 1.0.0：让 AI 从编写用例走向实际执行",
-              "url": "https://www.cnblogs.com/fnng/p/23919156",
-              "publishedAt": "2026-12-09"
-            },
-            {
-              "title": "Linear 推出 Documents 文档功能",
-              "url": "https://aihot.news/items/umsqqc2wuh2pgsuzsb9xurilm",
+              "title": "A folder named allow_dir_evil passed the check. How the Filesystem MCP server got out of its allowed directory",
+              "url": "https://dev.to/bloqarl/a-folder-named-allowdirevil-passed-the-check-how-the-filesystem-mcp-server-got-out-of-its-3a5e",
               "publishedAt": "2026-12-04"
-            },
-            {
-              "title": "Google 将 Nano Banana 3 图像模型接入搜索，支持图像创建与编辑",
-              "url": "https://aihot.news/items/becob3repcs3oy2fbu4a1caay",
-              "publishedAt": "2026-12-09"
             }
           ]
         }
