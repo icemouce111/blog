@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-10",
   "collection": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "searches": 2,
     "searchFailures": 0,
-    "discovered": 0,
+    "discovered": 1,
     "pagesChecked": 10,
-    "pageFailures": 0,
-    "verified": 2,
+    "pageFailures": 2,
+    "verified": 1,
     "directoriesChecked": 1,
     "modelStatus": "completed",
     "discoveryFingerprint": "469404ab43bd470a06012d23222d209533604aaf8d4a87f4d944743f78434b54",
@@ -713,10 +713,10 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2026-12-09",
+      "checkedAt": "2026-12-10",
       "discoveredAt": "2026-12-03",
       "pendingReason": "官方页面发生变化或需重新确认",
-      "checkNote": "截止日期与原文不一致"
+      "checkNote": "奖励或门槛缺少官方原文证据"
     },
     {
       "id": "discovered-177258f603d5",
@@ -1091,7 +1091,7 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2026-12-09",
+      "checkedAt": "2026-12-10",
       "discoveredAt": "2026-11-19",
       "pendingReason": "官方页面发生变化或需重新确认",
       "checkNote": "奖励或门槛缺少官方原文证据"
@@ -1142,10 +1142,10 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2026-12-09",
+      "checkedAt": "2026-12-10",
       "discoveredAt": "2026-12-06",
       "pendingReason": "官方页面发生变化或需重新确认",
-      "checkNote": "金额或门槛数字不受对应原文支持"
+      "checkNote": "奖励或门槛缺少官方原文证据"
     },
     {
       "id": "discovered-6028044c7aa1",
@@ -1270,7 +1270,7 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2026-12-08",
+      "checkedAt": "2026-12-10",
       "discoveredAt": "2026-11-17",
       "pendingReason": "本次未能读取官方细则，待重新核实",
       "checkNote": "本次未读到完整官方页面，保留上次核验日期"
@@ -1397,10 +1397,10 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2026-12-08",
+      "checkedAt": "2026-12-10",
       "discoveredAt": "2026-11-17",
       "pendingReason": "官方页面发生变化或需重新确认",
-      "checkNote": "金额或门槛数字不受对应原文支持"
+      "checkNote": "截止日期与原文不一致"
     },
     {
       "id": "discovered-7c5a53567b35",
@@ -1623,7 +1623,7 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2026-12-08",
+      "checkedAt": "2026-12-10",
       "discoveredAt": "2026-11-17",
       "pendingReason": "官方页面发生变化或需重新确认",
       "checkNote": "奖励或门槛缺少官方原文证据"
@@ -2043,6 +2043,31 @@
       "pendingReason": "新发现，尚未完成官方身份与活动细则核验"
     },
     {
+      "id": "discovered-d504e66e2273",
+      "title": "Canvas UGC job: All-in-one AI workspace app (€15 per video)",
+      "discoverySummary": "第三方平台介绍 AI 应用短视频合作，申请资格与具体交易条件需核实。",
+      "discoveryEngine": "codex-web",
+      "organizer": "待核实",
+      "type": "新活动线索",
+      "url": "",
+      "sourceUrl": "https://viral.app/creators/ugc-jobs/job/all-in-one-ai-workspace-app-canvas-ugc-0b073f",
+      "rewardTypes": [],
+      "reward": "奖励细则待核实",
+      "requirements": "参与门槛待核实",
+      "deadline": null,
+      "deadlineKind": "unknown",
+      "deadlineText": "截止时间待核实",
+      "fitStage": "apply",
+      "fit": "需核对是否适合起步阶段的AI内容创作",
+      "minFollowers": null,
+      "priority": 50,
+      "verification": "pending",
+      "verifiedAt": null,
+      "checkedAt": null,
+      "discoveredAt": "2026-12-10",
+      "pendingReason": "新发现，尚未完成官方身份与活动细则核验"
+    },
+    {
       "id": "discovered-d56eabf4f208",
       "title": "寻求AI短视频制作团队或个人创作者（长期合作） - 英鸟网|ybirds",
       "discoverySummary": "信息发布者寻求制作商品宣传用途 AI 短视频的团队或个人长期合作；对方身份、报酬与合作条件需核实。",
@@ -2136,10 +2161,10 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2026-12-08",
+      "checkedAt": "2026-12-10",
       "discoveredAt": "2026-11-17",
       "pendingReason": "官方页面发生变化或需重新确认",
-      "checkNote": "金额或门槛数字不受对应原文支持"
+      "checkNote": "截止日期与原文不一致"
     },
     {
       "id": "discovered-e4919953229e",
@@ -2385,8 +2410,8 @@
       "minFollowers": null,
       "priority": 72,
       "verification": "official",
-      "verifiedAt": "2026-12-08",
-      "checkedAt": "2026-12-08",
+      "verifiedAt": "2026-12-10",
+      "checkedAt": "2026-12-10",
       "sourceHash": "0f6568e355a9dd9d41ec0ef3373b8eb0366994e5a7c72629d431b98d750110dd"
     },
     {
