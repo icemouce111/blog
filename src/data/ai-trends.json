@@ -2,15 +2,15 @@
   "windows": [
     {
       "window": "week",
-      "rangeStart": "2026-12-04",
-      "rangeEnd": "2026-12-10",
-      "updatedAt": "2026-12-10T21:43:56+08:00",
-      "coverageCount": 7,
+      "rangeStart": "2026-12-06",
+      "rangeEnd": "2026-12-12",
+      "updatedAt": "2026-12-12T20:08:43+08:00",
+      "coverageCount": 6,
       "mode": "generated",
       "insights": [
         {
           "title": "编码智能体转向成本与上下文治理",
-          "summary": "本周编码智能体的竞争焦点从模型能力转向工程效率：MiniMax Code 在盲测中与头部 Harness 得分无显著差异，却大幅降低单任务 Token 与加权成本；Claude Skills 按需加载、MCP 工具延迟加载与 worktree 隔离等做法，把上下文与分支管理变成日常配置。团队开始按任务成本而非榜单选型，编码工作流进入精细化运营阶段。",
+          "summary": "本周编码智能体竞争从模型能力转向工程效率：MiniMax Code 在同等质量下大幅降低单任务 Token 与成本，Claude Skills 按需加载显著压缩输入 Token，开发者讨论用 worktree 隔离会话与子代理、用插件把工具输出移出上下文窗口。这意味着团队采用 Agent 的门槛正从“能不能做”转为“单位任务成本与上下文可控性”，工作流设计比换模型更影响落地效果。",
           "sources": [
             {
               "title": "MiniMax 发布 MiniMax Code：同等质量下 Token 消耗降低 57.1% 并开源",
@@ -30,39 +30,44 @@
           ]
         },
         {
-          "title": "办公套件成为智能体新入口",
-          "summary": "智能体正从聊天窗口进入文档与表格等日常办公载体：GitHub Copilot 应用可直接创建和编辑 Word、Excel、PowerPoint 文件，Claude 推出电子表格编辑 Beta，公式保留在单元格并高亮改动、支持单独撤销。办公产出因此变得可核查、可回退，普通知识工作者的采用门槛下降，但也要求组织重新界定审阅与责任边界。",
+          "title": "办公与专业软件成为Agent新入口",
+          "summary": "Agent 正从聊天窗口进入表格、文档与设计工具：Claude 推出电子表格编辑 Beta，公式保留在单元格并可逐项核查与撤销；GitHub Copilot 应用可直接创建编辑 Word、Excel、PowerPoint；Mazda 用 Astra 做汽车设计仿真。应用层变化在于 AI 开始嵌入既有专业工作流并保留可审计痕迹，组织采用时更关注结果可核查而非仅生成速度。",
           "sources": [
+            {
+              "title": "Anthropic 推出 Claude 电子表格编辑 Beta 功能，支持 250+ 函数",
+              "url": "https://aihot.news/items/f0cqclcxeaqzrww0s0sucjdc6",
+              "publishedAt": "2026-12-10"
+            },
             {
               "title": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
               "url": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/",
               "publishedAt": "2026-12-10"
             },
             {
-              "title": "Anthropic 推出 Claude 电子表格编辑 Beta 功能，支持 250+ 函数",
-              "url": "https://aihot.news/items/f0cqclcxeaqzrww0s0sucjdc6",
+              "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+              "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
               "publishedAt": "2026-12-10"
             }
           ]
         },
         {
-          "title": "企业级智能体落地暴露治理缺口",
-          "summary": "Gemini agent for business 全球推出、Copilot 接入更多连接器，说明通用智能体正被嵌入企业系统；与此同时，开发者讨论集中在 Agent 记忆缺少记录策略、规则文件成为 CI 后门、MCP 文件系统越界等风险。企业采用的重心从“能否跑通”转向权限、审计与故障隔离，智能体治理开始成为上线前置条件。",
+          "title": "Agent可靠性工程进入生产讨论",
+          "summary": "开发者社区本周集中讨论 Agent 从演示走向生产所需的工程约束：用 Saga 模式做状态回滚、为每条 Skill 设独立熔断、把规则文件视为 CI 安全边界，并指出演示成功不等于集成就绪。应用层影响是团队开始为 Agent 补上失败恢复、权限与审计机制，垂直行业如电信外呼、医疗 EHR 集成也在讨论 Agent 接入的流程与成本。",
           "sources": [
             {
-              "title": "Google 宣布 Gemini agent for business 今日起全球推出",
-              "url": "https://aihot.news/items/c7mjld28rsiewm5w08u7v9nss",
-              "publishedAt": "2026-12-10"
+              "title": "Implementing the Saga Pattern for State Rollbacks in AI Agents",
+              "url": "https://dev.to/rahuldubey391/implementing-the-saga-pattern-for-state-rollbacks-in-ai-agents-4ghf",
+              "publishedAt": "2026-12-12"
             },
             {
-              "title": "Agent Memory Is a System of Record. Nobody Gave It a Records Policy.",
-              "url": "https://medium.com/@dydrnsj/agent-memory-is-a-system-of-record-nobody-gave-it-a-records-policy-7c191405ee2e?source=rss------artificial_intelligence-5",
+              "title": "独立熔断三态状态机落地复盘：从\"整体可用\"到\"逐能力可用\"",
+              "url": "https://www.cnblogs.com/wanyouAI/p/23905860",
+              "publishedAt": "2026-12-08"
+            },
+            {
+              "title": "Your MCP Image Demo Worked. That Doesn't Mean the Integration Is Ready.",
+              "url": "https://dev.to/germey/your-mcp-image-demo-worked-that-doesnt-mean-the-integration-is-ready-2192",
               "publishedAt": "2026-12-09"
-            },
-            {
-              "title": "A folder named allow_dir_evil passed the check. How the Filesystem MCP server got out of its allowed directory",
-              "url": "https://dev.to/bloqarl/a-folder-named-allowdirevil-passed-the-check-how-the-filesystem-mcp-server-got-out-of-its-3a5e",
-              "publishedAt": "2026-12-04"
             }
           ]
         }

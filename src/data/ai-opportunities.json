@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-12",
   "collection": {
-    "date": "2026-12-10",
+    "date": "2026-12-12",
     "searches": 2,
     "searchFailures": 0,
     "discovered": 1,
     "pagesChecked": 10,
-    "pageFailures": 2,
-    "verified": 1,
+    "pageFailures": 7,
+    "verified": 2,
     "directoriesChecked": 1,
     "modelStatus": "completed",
     "discoveryFingerprint": "469404ab43bd470a06012d23222d209533604aaf8d4a87f4d944743f78434b54",
@@ -713,10 +713,10 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2026-12-10",
+      "checkedAt": "2026-12-12",
       "discoveredAt": "2026-12-03",
-      "pendingReason": "官方页面发生变化或需重新确认",
-      "checkNote": "奖励或门槛缺少官方原文证据"
+      "pendingReason": "本次未能读取官方细则，待重新核实",
+      "checkNote": "本次未读到完整官方页面，保留上次核验日期"
     },
     {
       "id": "discovered-177258f603d5",
@@ -1091,10 +1091,10 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2026-12-10",
+      "checkedAt": "2026-12-12",
       "discoveredAt": "2026-11-19",
-      "pendingReason": "官方页面发生变化或需重新确认",
-      "checkNote": "奖励或门槛缺少官方原文证据"
+      "pendingReason": "本次未能读取官方细则，待重新核实",
+      "checkNote": "本次未读到完整官方页面，保留上次核验日期"
     },
     {
       "id": "discovered-593e318f22b0",
@@ -1142,10 +1142,10 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2026-12-10",
+      "checkedAt": "2026-12-12",
       "discoveredAt": "2026-12-06",
-      "pendingReason": "官方页面发生变化或需重新确认",
-      "checkNote": "奖励或门槛缺少官方原文证据"
+      "pendingReason": "本次未能读取官方细则，待重新核实",
+      "checkNote": "本次未读到完整官方页面，保留上次核验日期"
     },
     {
       "id": "discovered-6028044c7aa1",
@@ -1296,10 +1296,10 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2026-12-09",
+      "checkedAt": "2026-12-12",
       "discoveredAt": "2026-11-19",
-      "pendingReason": "官方页面发生变化或需重新确认",
-      "checkNote": "金额或门槛数字不受对应原文支持"
+      "pendingReason": "本次未能读取官方细则，待重新核实",
+      "checkNote": "本次未读到完整官方页面，保留上次核验日期"
     },
     {
       "id": "discovered-70b1875100f6",
@@ -1501,6 +1501,31 @@
       "pendingReason": "须核验发布账号身份、当前官方细则和实际资格；站内帖子不等于官方活动",
       "discoveryPlatform": "douyin",
       "reviewMode": "manual"
+    },
+    {
+      "id": "discovered-82c14ca7bbe7",
+      "title": "千问AI创造大赛",
+      "discoverySummary": "页面介绍 AIGC 创作赛道、投稿话题及现金和流量奖励，比赛评审为12月16日至23日。",
+      "discoveryEngine": "codex-web",
+      "organizer": "待核实",
+      "type": "新活动线索",
+      "url": "",
+      "sourceUrl": "https://b.qianwen.com/apps/KinRJzhzq/routes/contest?tab=aigc",
+      "rewardTypes": [],
+      "reward": "奖励细则待核实",
+      "requirements": "参与门槛待核实",
+      "deadline": null,
+      "deadlineKind": "unknown",
+      "deadlineText": "截止时间待核实",
+      "fitStage": "apply",
+      "fit": "需核对是否适合起步阶段的AI内容创作",
+      "minFollowers": null,
+      "priority": 50,
+      "verification": "pending",
+      "verifiedAt": null,
+      "checkedAt": null,
+      "discoveredAt": "2026-12-12",
+      "pendingReason": "新发现，尚未完成官方身份与活动细则核验"
     },
     {
       "id": "discovered-8853ed214cff",
@@ -1939,10 +1964,10 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2026-12-09",
+      "checkedAt": "2026-12-12",
       "discoveredAt": "2026-12-03",
-      "pendingReason": "官方页面发生变化或需重新确认",
-      "checkNote": "金额或门槛数字不受对应原文支持"
+      "pendingReason": "本次未能读取官方细则，待重新核实",
+      "checkNote": "本次未读到完整官方页面，保留上次核验日期"
     },
     {
       "id": "discovered-c8bfbccf34ac",
@@ -2360,8 +2385,8 @@
       "minFollowers": null,
       "priority": 58,
       "verification": "official",
-      "verifiedAt": "2026-12-09",
-      "checkedAt": "2026-12-09",
+      "verifiedAt": "2026-12-12",
+      "checkedAt": "2026-12-12",
       "sourceHash": "9253b5129b0b0cfa15acf9754aa0020477c6364684428d35278eaee844760dfd"
     },
     {
@@ -2385,9 +2410,9 @@
       "priority": 60,
       "verification": "pending",
       "verifiedAt": "2026-10-30",
-      "checkedAt": "2026-12-09",
+      "checkedAt": "2026-12-12",
       "sourceHash": "1a1292c791e1b3070335ddb9c7ce5c252dc4b4d41f8733c7ad038d57178ec3dd",
-      "checkNote": "官方页面需重新核对，未据可访问状态更新核验日期",
+      "checkNote": "奖励类型不明确",
       "pendingReason": "官方页面发生变化或需重新确认"
     },
     {
@@ -2420,26 +2445,26 @@
       "discoverySummary": "AI 影片挑战赛页面展示参赛类别与创作者奖励，活动状态和规则需核实。",
       "discoveryEngine": "codex-web",
       "organizer": "AKOOL",
-      "type": "AI短片/电影预告片创作赛",
+      "type": "AI短片比赛",
       "url": "https://akool.com/zh/aifilmchallenge",
       "sourceUrl": "https://akool.com/zh/aifilmchallenge",
       "rewardTypes": [
         "cash_prize"
       ],
-      "reward": "总奖池50万美元创作者奖励；特等奖5万美元、第二名2.5万美元、第三名1.5万美元、10个入围奖各2500美元；每份合格作品100美元创作者奖金，属现金奖励，须符合资格与规则。",
-      "requirements": "须使用AKOOL核心应用完成最终作品，可结合其他工具；作品须公开发布并标记@AKOOL、加指定话题，再提交作品并说明AKOOL使用方式；粉丝数未说明；须符合资格要求、入围标准、项目限制及官方规则。",
+      "reward": "总奖池50万美元创作者奖励；特等奖5万美元、第二名2.5万美元、第三名1.5万美元、10个入围奖各2500美元；每份合格作品100美元创作者奖金，须符合资格且限符合条件的AKOOL高级会员账户，付费创作者不具备领取资格。",
+      "requirements": "从三个类别中任选其一，提交30到90秒原创电影预告片或原创AI短片；最终作品须包含AKOOL核心应用，可结合其他工具；公开发布并标记@AKOOL及话题标签，再提交作品并说明如何使用AKOOL；粉丝门槛未说明；须符合资格要求、入围标准、项目限制及官方规则。",
       "deadline": "2026-12-20",
       "deadlineKind": "dated",
-      "deadlineText": "提交截止2026年12月20日（页面未标注时区）；获奖公布2027年1月15日",
+      "deadlineText": "提交截止2026年12月20日；获奖者2027年1月15日公布",
       "fitStage": "apply",
-      "fit": "AI短片与制作拆解主线可直接对应，30—90秒预告片或短片体量适合每周5—10小时推进；需实际使用AKOOL并公开投稿，适合作为工具测评与作品展示素材。",
+      "fit": "与AI短视频、制作拆解和个人IP主线高度契合，可用30到90秒短片参赛并做过程拆解内容；但需在AKOOL中实质性创作、公开发布并提交，每周5—10小时能否完成取决于选题与制作复杂度，不保证完成。",
       "minFollowers": null,
-      "priority": 82,
+      "priority": 85,
       "verification": "official",
-      "verifiedAt": "2026-12-09",
-      "checkedAt": "2026-12-09",
+      "verifiedAt": "2026-12-12",
+      "checkedAt": "2026-12-12",
       "discoveredAt": "2026-11-22",
-      "sourceHash": "b2a4cae9247c796b5365425ff89cbe740a8c8a5f766f2e35ffe235d235c0b6c3"
+      "sourceHash": "17ac20c2dd67dac8c5f1e93d09c3ea19463a68223bd064fd2fe2827c7dfabdb0"
     }
   ]
 }

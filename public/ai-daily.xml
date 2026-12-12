@@ -6,7 +6,25 @@
     <description>Daily AI industry news and trends, automatically generated</description>
     <language>zh-CN</language>
     <atom:link href="https://blog.icemouce.cc/ai-daily.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 10 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <item>
+        <title><![CDATA[AI 行动情报站 - 2026年12月12日]]></title>
+        <link>https://blog.icemouce.cc/ai-daily/2026-12-12</link>
+        <description><![CDATA[# AI 行动情报站 - 2026年12月12日
+
+> 只保留能帮助你理解变化、开始实践或积累作品的 AI 信号。信息来自产品官方、开源社区、开发者讨论、官方活动页与明确归因的聚合摘要。
+> 编辑重点：Agent 工程与工作流、普通人的 AI 办公、AI 编程与开源实践、产品及创作者机会。
+
+---
+
+## 01 📡 今日来源速览
+
+### GitHub Trending
+- **mksglu/context-mode**：Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Cla… [来源](https://github.com/mksglu/context-mode)
+- **langbot-app/LangBot**：AI agents that work in your chats - 让 AI 在对话里干活 / Wor]]></description>
+        <pubDate>Sat, 12 Dec 2026 00:00:00 +0800</pubDate>
+        <guid>https://blog.icemouce.cc/ai-daily/2026-12-12</guid>
+    </item>
     <item>
         <title><![CDATA[AI 行动情报站 - 2026年12月10日]]></title>
         <link>https://blog.icemouce.cc/ai-daily/2026-12-10</link>
@@ -539,27 +557,6 @@ https://github.blog/changelog/2026-10-28-route-and-orchestrate-models-with-githu
 - **TauricResearch/TradingAgents**：TradingAgents: M]]></description>
         <pubDate>Mon, 26 Oct 2026 00:00:00 +0800</pubDate>
         <guid>https://blog.icemouce.cc/ai-daily/2026-10-26</guid>
-    </item>
-    <item>
-        <title><![CDATA[AI 行动情报站 - 2026年10月25日]]></title>
-        <link>https://blog.icemouce.cc/ai-daily/2026-10-25</link>
-        <description><![CDATA[# AI 行动情报站 - 2026年10月25日
-
-> 只保留能帮助你理解变化、开始实践或积累作品的 AI 信号。信息来自产品官方、开源社区、开发者讨论与官方活动页。
-> 编辑重点：Agent 工程与工作流、普通人的 AI 办公、AI 编程与开源实践、产品及创作者机会。
-
----
-
-## 01 📡 今日来源速览
-
-### Hacker News
-- **A practical guide to AI image generation, from diffusion to agents** [来源](https://danielball.com/notes/ai_image_generation.html)
-- **Kimi K3.1 Pro and K3.1 Pro Highspeed** [来源](https://www.kimi.ai/blog/kimi-k3-1-pro)
-
-### GitHub Trending
-- **makecindy/cindy**：Consider it done. The open-source AI agent that works out of]]></description>
-        <pubDate>Sun, 25 Oct 2026 00:00:00 +0800</pubDate>
-        <guid>https://blog.icemouce.cc/ai-daily/2026-10-25</guid>
     </item>
 </channel>
 </rss>
