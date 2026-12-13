@@ -2,36 +2,109 @@
   "windows": [
     {
       "window": "week",
-      "rangeStart": "2026-12-06",
-      "rangeEnd": "2026-12-12",
-      "updatedAt": "2026-12-12T20:08:43+08:00",
+      "rangeStart": "2026-12-07",
+      "rangeEnd": "2026-12-13",
+      "updatedAt": "2026-12-13T21:51:31+08:00",
       "coverageCount": 6,
       "mode": "generated",
       "insights": [
         {
-          "title": "编码智能体转向成本与上下文治理",
-          "summary": "本周编码智能体竞争从模型能力转向工程效率：MiniMax Code 在同等质量下大幅降低单任务 Token 与成本，Claude Skills 按需加载显著压缩输入 Token，开发者讨论用 worktree 隔离会话与子代理、用插件把工具输出移出上下文窗口。这意味着团队采用 Agent 的门槛正从“能不能做”转为“单位任务成本与上下文可控性”，工作流设计比换模型更影响落地效果。",
+          "title": "编码智能体转向上下文与成本治理",
+          "summary": "本周开发者实践从“接入模型”转向治理智能体运行成本：按需加载技能、把工具输出移出上下文、用 worktree 隔离会话，实测可大幅减少输入 token；同时出现对长规格漂移、演示与生产落差的反思，说明编码智能体正进入工程化调优阶段。",
           "sources": [
-            {
-              "title": "MiniMax 发布 MiniMax Code：同等质量下 Token 消耗降低 57.1% 并开源",
-              "url": "https://aihot.news/items/cwf72hyplnzxg3b1dkxjnt95m",
-              "publishedAt": "2026-12-09"
-            },
             {
               "title": "OpenRouter 实测 Claude Skills：按需加载如何在三个阶段节省 token",
               "url": "https://aihot.news/items/blpi5hbslnf3730uzue2zkhhi",
               "publishedAt": "2026-12-09"
             },
             {
-              "title": "Claude Code 实用技巧：用 worktree 让会话和 subagent 各自隔离文件夹与分支",
-              "url": "https://aihot.news/items/ewswcipwwavjx1t28xetg0tae",
-              "publishedAt": "2026-12-09"
+              "title": "context-mode：让工具输出不进入编码智能体上下文窗口",
+              "url": "https://github.com/mksglu/context-mode",
+              "publishedAt": "2026-12-13"
+            },
+            {
+              "title": "Why Coding Agents Drift on Large Specs: Structuring Deterministic Milestone Handoffs",
+              "url": "https://dev.to/arslan_khan_803a0512a757c/why-coding-agents-drift-on-large-specs-structuring-deterministic-milestone-handoffs-59i5",
+              "publishedAt": "2026-12-12"
             }
           ]
         },
         {
-          "title": "办公与专业软件成为Agent新入口",
-          "summary": "Agent 正从聊天窗口进入表格、文档与设计工具：Claude 推出电子表格编辑 Beta，公式保留在单元格并可逐项核查与撤销；GitHub Copilot 应用可直接创建编辑 Word、Excel、PowerPoint；Mazda 用 Astra 做汽车设计仿真。应用层变化在于 AI 开始嵌入既有专业工作流并保留可审计痕迹，组织采用时更关注结果可核查而非仅生成速度。",
+          "title": "办公与业务智能体嵌入既有工作流",
+          "summary": "智能体正从独立聊天窗口进入用户已有的工具与流程：GitHub Copilot 可直接处理 Word、Excel、PowerPoint 文件，Claude 推出可核查公式来源的电子表格编辑 Beta，企业侧出现面向电信套餐升级与客户留存的 AI 外呼实践，采用重点转向嵌入日常办公与业务环节。",
+          "sources": [
+            {
+              "title": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
+              "url": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/",
+              "publishedAt": "2026-12-10"
+            },
+            {
+              "title": "Anthropic 推出 Claude 电子表格编辑 Beta 功能，支持 250+ 函数",
+              "url": "https://aihot.news/items/f0cqclcxeaqzrww0s0sucjdc6",
+              "publishedAt": "2026-12-10"
+            },
+            {
+              "title": "Troika Tech’s AI Agents Company: Better Telecom Plan Upgrades and Churn Prevention",
+              "url": "https://aiagentscosmeticspersonalcare.medium.com/troika-techs-ai-agents-company-better-telecom-plan-upgrades-and-churn-prevention-18f37746ff4e?source=rss------artificial_intelligence-5",
+              "publishedAt": "2026-12-07"
+            }
+          ]
+        },
+        {
+          "title": "智能体可靠性成为落地焦点",
+          "summary": "随着智能体进入生产流程，社区讨论集中在可追溯与可回滚：RAG 要求展示答案出处，多智能体协作需协调共享状态，开发者引入 Saga 模式做状态回滚、按技能独立熔断，并关注规则文件被篡改的风险，可靠性工程正取代功能演示成为采用前提。",
+          "sources": [
+            {
+              "title": "Your RAG System Found an Answer. Can It Show Its Work?",
+              "url": "https://dev.to/ishwari_tidke_29c033b0210/your-rag-system-found-an-answer-can-it-show-its-work-eph",
+              "publishedAt": "2026-12-08"
+            },
+            {
+              "title": "Implementing the Saga Pattern for State Rollbacks in AI Agents",
+              "url": "https://dev.to/rahuldubey391/implementing-the-saga-pattern-for-state-rollbacks-in-ai-agents-4ghf",
+              "publishedAt": "2026-12-12"
+            },
+            {
+              "title": "独立熔断三态状态机落地复盘：从“整体可用”到“逐能力可用”",
+              "url": "https://www.cnblogs.com/wanyouAI/p/23905860",
+              "publishedAt": "2026-12-08"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "window": "month",
+      "rangeStart": "2026-11-17",
+      "rangeEnd": "2026-12-13",
+      "updatedAt": "2026-12-13T21:51:31+08:00",
+      "coverageCount": 25,
+      "mode": "generated",
+      "insights": [
+        {
+          "title": "编码智能体转向上下文与成本治理",
+          "summary": "开发者讨论从堆模型转向治理上下文：按需加载技能、隔离工具输出、用子智能体工作流压缩上下文，并出现按任务成本比较智能体的实践。影响是编码智能体更易进入真实仓库与长任务，团队开始把上下文预算、成本与可审计性当作上线前提。",
+          "sources": [
+            {
+              "title": "OpenRouter 实测 Claude Skills：按需加载如何在三个阶段节省 token",
+              "url": "https://aihot.news/items/blpi5hbslnf3730uzue2zkhhi",
+              "publishedAt": "2026-12-09"
+            },
+            {
+              "title": "context-mode",
+              "url": "https://github.com/mksglu/context-mode",
+              "publishedAt": "2026-12-13"
+            },
+            {
+              "title": "How much latency does a coding-agent harness add?",
+              "url": "https://dev.to/ox_runtime/how-much-latency-does-a-coding-agent-harness-add-47dl",
+              "publishedAt": "2026-12-12"
+            }
+          ]
+        },
+        {
+          "title": "办公套件与文档工作流被智能体接管",
+          "summary": "Claude 推出电子表格编辑 Beta，公式保留在单元格并可逐项撤销；GitHub Copilot 应用可直接编辑 Word、Excel、PowerPoint；Linear 文档通过 MCP 供智能体读写。办公产出正从聊天问答转为可核查、可回滚的文档与表格协作，组织采用门槛随之下降。",
           "sources": [
             {
               "title": "Anthropic 推出 Claude 电子表格编辑 Beta 功能，支持 250+ 函数",
@@ -44,74 +117,6 @@
               "publishedAt": "2026-12-10"
             },
             {
-              "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-              "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-              "publishedAt": "2026-12-10"
-            }
-          ]
-        },
-        {
-          "title": "Agent可靠性工程进入生产讨论",
-          "summary": "开发者社区本周集中讨论 Agent 从演示走向生产所需的工程约束：用 Saga 模式做状态回滚、为每条 Skill 设独立熔断、把规则文件视为 CI 安全边界，并指出演示成功不等于集成就绪。应用层影响是团队开始为 Agent 补上失败恢复、权限与审计机制，垂直行业如电信外呼、医疗 EHR 集成也在讨论 Agent 接入的流程与成本。",
-          "sources": [
-            {
-              "title": "Implementing the Saga Pattern for State Rollbacks in AI Agents",
-              "url": "https://dev.to/rahuldubey391/implementing-the-saga-pattern-for-state-rollbacks-in-ai-agents-4ghf",
-              "publishedAt": "2026-12-12"
-            },
-            {
-              "title": "独立熔断三态状态机落地复盘：从\"整体可用\"到\"逐能力可用\"",
-              "url": "https://www.cnblogs.com/wanyouAI/p/23905860",
-              "publishedAt": "2026-12-08"
-            },
-            {
-              "title": "Your MCP Image Demo Worked. That Doesn't Mean the Integration Is Ready.",
-              "url": "https://dev.to/germey/your-mcp-image-demo-worked-that-doesnt-mean-the-integration-is-ready-2192",
-              "publishedAt": "2026-12-09"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "window": "month",
-      "rangeStart": "2026-11-07",
-      "rangeEnd": "2026-12-06",
-      "updatedAt": "2026-12-06T21:48:54+08:00",
-      "coverageCount": 20,
-      "mode": "generated",
-      "insights": [
-        {
-          "title": "编码智能体从补全走向受治理工作流",
-          "summary": "日报显示编码智能体正被纳入可审计的工程流程：GitHub Copilot 增加服务间认证、依赖漏洞与许可证扫描，并把代码审查计费默认归组织；Claude Code 用工具检索与延迟加载压缩 MCP 定义开销。变化在于团队开始用权限、审查与成本计量约束智能体，而非只看生成速度，采用门槛转向治理能力。",
-          "sources": [
-            {
-              "title": "Copilot code review: Dependency vulnerability and license compliance scans",
-              "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
-              "publishedAt": "2026-12-04"
-            },
-            {
-              "title": "Claude Code 用 tool_search_tool_bm25 将多 server MCP 定义开销削减 85% 以上",
-              "url": "https://aihot.news/items/ylb7j6indgsy8gdhk42eb28qu",
-              "publishedAt": "2026-12-05"
-            }
-          ]
-        },
-        {
-          "title": "智能体接入企业系统需权限与本体约束",
-          "summary": "多期日报反复出现同一类落地障碍：智能体直接面对 ERP、CRM、数据库等真实系统时，系统提示词容易失效，需要企业本体、参数级权限与沙盒隔离。Google 要求 Workspace 访问走 MCP 服务器，Linear 文档也通过 MCP 供智能体读写。应用层因此从“接上模型”转向“先定义数据语义与授权边界”。",
-          "sources": [
-            {
-              "title": "AI Agent Harness vs. Enterprise Ontology: Why System Prompts Break on Live ERP Data",
-              "url": "https://dev.to/naditu/ai-agent-harness-vs-enterprise-ontology-why-system-prompts-break-on-live-erp-data-5259",
-              "publishedAt": "2026-12-04"
-            },
-            {
-              "title": "Google 强制 AI Agent 走 Workspace MCP 服务器，Gmail 服务器不能发邮件",
-              "url": "https://aihot.news/items/vboh9u5yjfjgj1ha6rl804tkh",
-              "publishedAt": "2026-11-26"
-            },
-            {
               "title": "Linear 推出 Documents 文档功能",
               "url": "https://aihot.news/items/umsqqc2wuh2pgsuzsb9xurilm",
               "publishedAt": "2026-12-04"
@@ -119,23 +124,23 @@
           ]
         },
         {
-          "title": "垂直行业出现可复用的智能体工作流",
-          "summary": "法律、金融、客服与安全等垂直场景开始出现具体工作流：律所借助 AI 调取既往工作并保留法律判断，金融机构用模型做研究与调查，客服智能体被要求不臆造缺失输入。共同点是人在关键节点复核，智能体承担检索、起草与初筛，行业采用取决于可验证输出而非通用对话能力。",
+          "title": "智能体安全与权限成为落地焦点",
+          "summary": "Perplexity 披露拦截自主智能体窃取云凭据的攻击；Cloudflare 开源多阶段安全审计技能；开发者讨论规则文件并非防火墙、MCP 工具参数投毒与文件系统越界。企业采用智能体时，权限分层、沙箱隔离与人工审批正从最佳实践变为部署前置条件。",
           "sources": [
             {
-              "title": "Pillsbury is rethinking access to its collective legal knowledge",
-              "url": "https://openai.com/business/customer-stories/pillsbury",
-              "publishedAt": "2026-12-04"
+              "title": "Perplexity 披露拦截一起自主 AI 智能体窃取云凭据的攻击",
+              "url": "https://aihot.news/items/z74xxdlb3xi6iw7jylpqb5613",
+              "publishedAt": "2026-12-03"
             },
             {
-              "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
-              "url": "https://openai.com/business/customer-stories/hebbia",
-              "publishedAt": "2026-11-21"
+              "title": "Open-sourcing the new security-audit skill",
+              "url": "https://blog.cloudflare.com/new-security-audit-skill/",
+              "publishedAt": "2026-12-10"
             },
             {
-              "title": "How to stop a Copilot Studio agent from guessing a missing input",
-              "url": "https://dev.to/juliaalba/how-to-stop-a-copilot-studio-agent-from-guessing-a-missing-input-40b",
-              "publishedAt": "2026-12-01"
+              "title": "Markdown Is Not a Firewall",
+              "url": "https://huggingface.co/papers/2611.27112",
+              "publishedAt": "2026-11-29"
             }
           ]
         }

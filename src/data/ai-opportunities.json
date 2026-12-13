@@ -1,13 +1,13 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-13",
   "collection": {
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "searches": 2,
     "searchFailures": 0,
-    "discovered": 1,
+    "discovered": 2,
     "pagesChecked": 10,
-    "pageFailures": 7,
+    "pageFailures": 6,
     "verified": 2,
     "directoriesChecked": 1,
     "modelStatus": "completed",
@@ -377,6 +377,33 @@
       "sourceHash": "8a024f94e0289c76291fe613095c8a03bf3a8765736190934c60f0324835435e"
     },
     {
+      "id": "discovered-18807f9676d0",
+      "title": "AKOOL AI 电影挑战赛",
+      "discoverySummary": "页面介绍 AI 电影比赛、奖励及12月20日截稿，具体参与资格受官方规则限制。",
+      "discoveryEngine": "codex-web",
+      "organizer": "AKOOL",
+      "type": "contest",
+      "url": "https://www.akool.com/zh/aifilmchallenge",
+      "sourceUrl": "https://www.akool.com/zh/aifilmchallenge",
+      "rewardTypes": [
+        "cash_prize"
+      ],
+      "reward": "总奖池50万美元创作者奖励；特等奖5万美元、第二名2.5万美元、第三名1.5万美元、10个入围奖各2500美元；每份合格作品100美元创作者奖金（仅限符合条件的AKOOL高级会员账户，付费创作者不具备领取资格）。",
+      "requirements": "需从三个类别中任选其一，提交30—90秒原创电影预告片或原创AI短片等；最终作品必须包含AKOOL核心应用，可结合其他工具；需公开发布并标记@AKOOL及话题标签，再提交作品并说明如何使用AKOOL；粉丝数未说明；须符合资格要求、入围标准、项目限制及官方规则。",
+      "deadline": "2026-12-20",
+      "deadlineKind": "dated",
+      "deadlineText": "提交截止2026年12月20日；获奖者公布2027年1月15日（页面未标注时区）",
+      "fitStage": "later",
+      "fit": "赛事要求完整AI短片或预告片并含AKOOL核心应用，属于长片/复杂工程，与每周5—10小时的短视频、图文教程主线偏离较大；且创作者奖金仅限符合条件的AKOOL高级会员账户，付费创作者不具备领取资格，不适合当前阶段投入。",
+      "minFollowers": null,
+      "priority": 30,
+      "verification": "official",
+      "verifiedAt": "2026-12-13",
+      "checkedAt": "2026-12-13",
+      "discoveredAt": "2026-12-13",
+      "sourceHash": "17ac20c2dd67dac8c5f1e93d09c3ea19463a68223bd064fd2fe2827c7dfabdb0"
+    },
+    {
       "id": "xhs-pgy",
       "title": "小红书蒲公英品牌合作",
       "organizer": "小红书",
@@ -713,7 +740,7 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2026-12-12",
+      "checkedAt": "2026-12-13",
       "discoveredAt": "2026-12-03",
       "pendingReason": "本次未能读取官方细则，待重新核实",
       "checkNote": "本次未读到完整官方页面，保留上次核验日期"
@@ -1091,7 +1118,7 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2026-12-12",
+      "checkedAt": "2026-12-13",
       "discoveredAt": "2026-11-19",
       "pendingReason": "本次未能读取官方细则，待重新核实",
       "checkNote": "本次未读到完整官方页面，保留上次核验日期"
@@ -1270,7 +1297,7 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2026-12-10",
+      "checkedAt": "2026-12-13",
       "discoveredAt": "2026-11-17",
       "pendingReason": "本次未能读取官方细则，待重新核实",
       "checkNote": "本次未读到完整官方页面，保留上次核验日期"
@@ -1397,10 +1424,10 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2026-12-10",
+      "checkedAt": "2026-12-13",
       "discoveredAt": "2026-11-17",
-      "pendingReason": "官方页面发生变化或需重新确认",
-      "checkNote": "截止日期与原文不一致"
+      "pendingReason": "本次未能读取官方细则，待重新核实",
+      "checkNote": "本次未读到完整官方页面，保留上次核验日期"
     },
     {
       "id": "discovered-7c5a53567b35",
@@ -1648,10 +1675,10 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2026-12-10",
+      "checkedAt": "2026-12-13",
       "discoveredAt": "2026-11-17",
-      "pendingReason": "官方页面发生变化或需重新确认",
-      "checkNote": "奖励或门槛缺少官方原文证据"
+      "pendingReason": "本次未能读取官方细则，待重新核实",
+      "checkNote": "本次未读到完整官方页面，保留上次核验日期"
     },
     {
       "id": "discovered-98a2d18a004e",
@@ -2118,6 +2145,31 @@
       "pendingReason": "新发现，尚未完成官方身份与活动细则核验"
     },
     {
+      "id": "discovered-d5fa8e732eca",
+      "title": "2026—2027紫金奖・AIGC创意大赛开启征集 - 设计赛网",
+      "discoverySummary": "第三方介绍 AIGC 创意大赛及联合主办方，官方规则与报名条件需核实。",
+      "discoveryEngine": "codex-web",
+      "organizer": "待核实",
+      "type": "新活动线索",
+      "url": "",
+      "sourceUrl": "https://zjideas.com/zjds/gycp/wcsj/34407.html",
+      "rewardTypes": [],
+      "reward": "奖励细则待核实",
+      "requirements": "参与门槛待核实",
+      "deadline": null,
+      "deadlineKind": "unknown",
+      "deadlineText": "截止时间待核实",
+      "fitStage": "apply",
+      "fit": "需核对是否适合起步阶段的AI内容创作",
+      "minFollowers": null,
+      "priority": 50,
+      "verification": "pending",
+      "verifiedAt": null,
+      "checkedAt": null,
+      "discoveredAt": "2026-12-13",
+      "pendingReason": "新发现，尚未完成官方身份与活动细则核验"
+    },
+    {
       "id": "discovered-e085da8964cf",
       "title": "WaytoAGI×秒哒“未来创作者”联合激励计划",
       "discoverySummary": "招募产品体验官和内容共创者，页面介绍多平台内容曝光与创作方向。",
@@ -2186,10 +2238,10 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2026-12-10",
+      "checkedAt": "2026-12-13",
       "discoveredAt": "2026-11-17",
-      "pendingReason": "官方页面发生变化或需重新确认",
-      "checkNote": "截止日期与原文不一致"
+      "pendingReason": "本次未能读取官方细则，待重新核实",
+      "checkNote": "本次未读到完整官方页面，保留上次核验日期"
     },
     {
       "id": "discovered-e4919953229e",
@@ -2417,27 +2469,27 @@
     },
     {
       "id": "akool-creator-partner",
-      "title": "AKOOL AI Creator Partner Program（创作者合作伙伴计划）",
+      "title": "AKOOL AI Creator Partner Program",
       "organizer": "AKOOL",
-      "type": "creator_partner_program",
+      "type": "creator_program",
       "url": "https://akool.com/creator-partner-program",
       "rewardTypes": [
         "credits",
         "traffic"
       ],
-      "reward": "非现金：免费AKOOL套餐+每月积分，另有创作者曝光、早期功能访问等机会；页面明确“不承诺每条帖子固定报酬”，付费合作可能受邀但非保底。",
-      "requirements": "任何做AI内容的人可申请，页面称“Every audience size welcome”，未说明粉丝门槛；需提交社交主页链接、总受众规模、近期作品样本，并说明创作兴趣与AKOOL使用方式；需定期用AKOOL创作、发布原创内容、提供反馈并参与社区；申请逐份人工审核，滚动评审，邮件通知结果；不要求独家。",
+      "reward": "非现金：提供免费AKOOL套餐与每月积分、新功能抢先体验、创作者社区、直接对接团队，以及被展示于官网、社媒、邮件等渠道的机会；付费合作可能受邀但未承诺每帖固定报酬。",
+      "requirements": "任何创作AI内容的人均可申请，未说明粉丝门槛；需提交社交主页链接、总受众规模及近期作品样本，说明创作兴趣及将如何使用AKOOL；申请按滚动方式逐一审核，结果邮件通知；需定期使用AKOOL创作、分享原创内容、提供产品反馈并参与社区；不要求独家。",
       "deadline": null,
       "deadlineKind": "rolling",
-      "deadlineText": "滚动评审，未列具体截止日期",
+      "deadlineText": "申请按滚动方式逐一审核，未列具体截止日期",
       "fitStage": "apply",
-      "fit": "主线AI短视频、工具测评、制作拆解与个人IP均可用AKOOL产出原创内容，受众规模不限、不要求独家，适合当前阶段申请；但回报以积分和曝光为主，无现金保底，且需持续活跃参与，每周5—10小时能否兼顾需自行评估。",
+      "fit": "项目明确欢迎各受众规模创作者，不要求粉丝门槛与独家，与AI短视频、工具测评、制作拆解及个人IP主线契合；每月积分与展示机会可支撑每周5—10小时的创作节奏，适合现在提交作品样本申请。",
       "minFollowers": null,
-      "priority": 72,
+      "priority": 70,
       "verification": "official",
-      "verifiedAt": "2026-12-10",
-      "checkedAt": "2026-12-10",
-      "sourceHash": "0f6568e355a9dd9d41ec0ef3373b8eb0366994e5a7c72629d431b98d750110dd"
+      "verifiedAt": "2026-12-13",
+      "checkedAt": "2026-12-13",
+      "sourceHash": "ac792a40243dc33d774bff0d33d8a232e0a4df666c405b3bc424aba034b9d2f9"
     },
     {
       "id": "discovered-88439037f561",
