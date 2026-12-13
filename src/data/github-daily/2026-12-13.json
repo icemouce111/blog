@@ -1,0 +1,213 @@
+{
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13 21:35",
+  "mode": "analyzed",
+  "intro": "今日榜单由 Agent 技能与上下文工程主导：省 token、安全审计、自我进化、离线私有化四线并进，另有硬件选型与垂直工具补位。",
+  "repos": [
+    {
+      "rank": 1,
+      "fullName": "twobirdsfly/Hentai-Park",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "language": "TypeScript",
+      "stars": 10844,
+      "starsToday": 1651,
+      "forks": 1352,
+      "topics": [],
+      "what": "一个用 TypeScript 写的跨平台成人内容聚合客户端，把图集、视频、音声、小说和网页游戏收进同一个界面：它不托管内容，而是通过站点适配层去抓第三方站点的数据，再统一做阅读器（漫画滚动/翻页/双页）、播放器（选集、倍速、续播）、订阅追更、离线下载与 CBZ/PDF 导出，还带应用锁、无痕浏览、封面模糊等隐私开关。",
+      "help": "适合需要在一个 App 里跨站搜索、追更并离线保存成人内容的成年用户；README 明确说目前只有 Android 手机版经过真机打磨，平板和其他端仍是原型，且部分站点需要登录或代理才能访问。",
+      "how": "到 releases 页面下载最新 Android APK（多数设备选 arm64-v8a，需 Android 7.0+）安装，打开后先在「发现」里选分类浏览或直接搜索，再到「我的 → 站点」和「我的 → 网络」配置需要登录或代理的站点。"
+    },
+    {
+      "rank": 2,
+      "fullName": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "language": "JavaScript",
+      "stars": 211327,
+      "starsToday": 1323,
+      "forks": 12641,
+      "topics": [],
+      "what": "一套装进 AI 编码 Agent 的「技能」提示词与命令集，核心思路是让 Agent 像最懒的资深工程师那样先看仓库里已有什么、只写任务真正需要的那几行，同时不许砍掉校验、错误处理、安全和可访问性；它提供 /ponytail-review（读改动波及的代码做审查）、/ponytail-audit（全仓审计并排优先级）和 /ponytail-task-to-pr（在独立 worktree 里从任务做到带评审的 PR）等斜杠命令。",
+      "help": "适合用 Claude Code 等 Agent 写代码、但苦于生成代码臃肿、token 与费用高、风险逻辑缺测试的开发者；README 的基准显示同任务下代码量降约 53%、token 降 45%，且高风险逻辑带测试比例从 68% 升到 98%。",
+      "how": "在 Claude Code 里安装该技能后，先在一个小仓库跑一次 /ponytail-review 看它给出的「这段代码做什么、会怎么坏、怎么修」四段式结论，再拿一个真实小需求试 /ponytail-task-to-pr 走完从计划确认到 PR 的闭环。"
+    },
+    {
+      "rank": 3,
+      "fullName": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript",
+      "stars": 38484,
+      "starsToday": 1067,
+      "forks": 2751,
+      "topics": [],
+      "what": "一个本地运行的 Agent 插件（npm 包与命令名都是 context-mode），把 Agent 读文件、跑命令、抓网页产生的完整输出留在本机 SQLite 索引里（每个项目一个 context.db，位于 ~/.context-mode），只把 Agent 真正要的那部分回填进上下文窗口；还提供 Code Mode，让 Agent 写一小段脚本去查询数据、只把脚本打印结果送进上下文，并支持 Claude Code、Codex、Gemini CLI、Copilot CLI 等 11 种 Agent。",
+      "help": "适合长会话里被工具输出撑爆上下文、想降 token 成本又不想把代码数据传到云端的开发者；README 称在原始输出超过 10KB 的基准行上中位回复体积缩小 99.4%，且零遥测、装完可离线用。",
+      "how": "先确认 Node 24.15.0+，以 Claude Code 为例执行 claude plugin marketplace add mksglu/context-mode 和 claude plugin install context-mode@context-mode，然后在一个项目里让 Agent 跑一条会产生大输出的命令，对比开启前后的上下文占用。"
+    },
+    {
+      "rank": 4,
+      "fullName": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "language": "JavaScript",
+      "stars": 86679,
+      "starsToday": 835,
+      "forks": 6269,
+      "topics": [],
+      "what": "Cloudflare 开源的一个编码 Agent 技能，把 Agent 变成安全审计员：它按文件单元切分仓库、并行派只读审查 Agent，每条发现都要经过第二个独立 Agent 复核，产出 FINAL-REPORT.md、findings.json、SARIF 和 baseline.json；除全量审计外还有针对单次改动的 diff 审查（可进 CI）和带沙箱复现的六阶段深度审计。",
+      "help": "适合想把安全审查从一年一次渗透测试变成每次提交都能跑的团队，以及想学多 Agent 编排与「发现需独立验证」工程范式的开发者；README 提醒默认审计只读代码不执行，结论是强线索而非证据，中型仓库约 1–2.5 小时、17–51 美元。",
+      "how": "git clone 仓库后把 skills/security-audit 目录复制（用 cp -rL 解引用软链，别直接软链）到你所用 Agent 的技能目录，如 Claude Code 的 ~/.claude/skills/，新开一个会话确认技能列表里有 security-audit，然后在一个小仓库里说「security audit this codebase」。"
+    },
+    {
+      "rank": 5,
+      "fullName": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "language": "TypeScript",
+      "stars": 93842,
+      "starsToday": 606,
+      "forks": 14844,
+      "topics": [],
+      "what": "一个 TypeScript 写的实时全球情报仪表盘，把新闻聚合、地缘冲突、航运咽喉、市场行情、军事飞行、网络与气候等信号汇到同一界面，用 globe.gl 三维地球加 deck.gl 平面地图双引擎渲染，并做跨流关联（军事、经济、灾害、升级信号的收敛）与国家不稳定指数；同一套数据还以 REST API、MCP server 和多语言 SDK 的形式对外提供。",
+      "help": "适合关注地缘风险、宏观与供应链的分析师、研究者和想给自己的 Agent 接一份现成全球情报数据源的开发者；不想写代码也能用网页版、Tauri 桌面端或终端面板直接看。",
+      "how": "最快一步是在终端直接跑 npx worldmonitor 打开同款实时终端仪表盘（无需 API key），需要程序化接入时再 pip install worldmonitor-sdk 或 npm install worldmonitor，或把 https://worldmonitor.app/mcp 挂到你的 MCP 客户端。"
+    },
+    {
+      "rank": 6,
+      "fullName": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "stars": 271410,
+      "starsToday": 579,
+      "forks": 62268,
+      "topics": [],
+      "what": "Nous Research 用 Python 写的自我进化 Agent：内置学习闭环，会在复杂任务后自动创建技能、在使用中改进技能、定期提醒自己沉淀记忆，并用 SQLite FTS5 检索历史会话配合 LLM 摘要实现跨会话回忆；单个网关进程同时接 Telegram、Discord、Slack、WhatsApp、Signal 和 CLI，内置 cron 定时任务、可派生子 Agent 并行，还能跑在本地、Docker、SSH、Modal、Daytona、Vercel Sandbox 六种终端后端上。",
+      "help": "适合想要一个 7×24 常驻、能通过聊天软件远程指挥、可换任意模型（Nous Portal、OpenRouter、OpenAI 或自建端点）且不被厂商锁定的个人或小团队；README 强调它能在 5 美元 VPS 或空闲几乎不花钱的 serverless 上跑。",
+      "how": "Linux/macOS/WSL2 执行 curl -fsSL https://hermes-agent.nousresearch.com/install.sh | bash（Windows 用 PowerShell 的 iex (irm .../install.ps1)），重载 shell 后运行 hermes 开始对话，再用 hermes model 切换到你自己的模型端点。"
+    },
+    {
+      "rank": 7,
+      "fullName": "AlexsJones/llmfit",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "language": "Rust",
+      "stars": 40008,
+      "starsToday": 193,
+      "forks": 2661,
+      "topics": [],
+      "what": "一个 Rust 写的命令行工具，自动探测你的 CPU 核数、内存、独显/核显、显存与统一内存架构（NVIDIA CUDA、Apple Silicon、AMD ROCm、Intel OneAPI），再按模型参数量、上下文长度和量化格式（GGUF、AWQ、GPTQ、EXL2）估算显存占用与每秒 token 数，从质量、速度、契合度、上下文四个维度打分，告诉你哪些开源模型能在这台机器上跑得舒服；带交互式 TUI、Web 面板和 REST API。",
+      "help": "适合想本地跑大模型但不确定该下哪个模型、哪个量化档位的开发者；也支持多卡、MoE 架构和 Kubernetes/Ray 集群模式，用来规划 vLLM 张量并行部署能服务多大的模型。",
+      "how": "macOS/Linux 执行 brew install AlexsJones/llmfit/llmfit（Windows 用 winget install --exact --id AlexsJones.llmfit），直接运行 llmfit 进 TUI 看本机推荐列表，再按提示挑一个模型下载并用 Ollama 或 llama.cpp 起服务。"
+    },
+    {
+      "rank": 8,
+      "fullName": "abhinavxd/libredesk",
+      "url": "https://github.com/abhinavxd/libredesk",
+      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "language": "Go",
+      "stars": 3864,
+      "starsToday": 169,
+      "forks": 439,
+      "topics": [],
+      "what": "一个 Go 写的开源自托管客服工单系统，以单个二进制分发：共享收件箱统一处理邮件、网站实时聊天组件和经 Meta Cloud API 接入的 WhatsApp，配有多语言知识库、基于知识库回答实时聊天的 AI 助手和帮坐席起草回复/总结会话的 copilot，以及自动化规则、宏、按坐席负载自动分配、SLA 预警、CSAT 评分、细粒度权限与 OIDC 单点登录。",
+      "help": "适合想替代 Intercom、Zendesk、Chatwoot 又在意数据自主的中小团队；前端是 Vue 3 加 Shadcn UI，后端 Go，部署只需 Postgres 和 Redis。",
+      "how": "最快是 Railway 一键部署；本地则下载 docker-compose.yml 和 config.sample.toml、复制成 config.toml 后 docker compose up -d，再执行 docker exec -it libredesk_app ./libredesk --set-system-user-password 设密码，访问 http://localhost:9000 用 System 账号登录。"
+    },
+    {
+      "rank": 9,
+      "fullName": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "language": "TypeScript",
+      "stars": 53141,
+      "starsToday": 78,
+      "forks": 6313,
+      "topics": [],
+      "what": "Keygraph 开源的自主 AI 渗透测试 Agent（TypeScript），先读你的 Web 应用与 API 源码找出攻击路径，再用浏览器自动化和命令行工具对运行中的应用发起真实利用，只有拿到可复现 PoC 的漏洞才写进报告，原则是「无利用不报告」；支持 GitHub Actions 集成与 SARIF 输出，并可用自带密钥接不同模型。",
+      "help": "适合用 Claude Code、Cursor 高速迭代、但渗透测试一年才做一次的团队，把安全测试变成每次构建都能按需跑的一环；README 明确说它不替代人类渗透测试专家，而是配合使用。",
+      "how": "在项目目录直接运行 npx @keygraph/shannon@latest，交互式启动器会带你完成环境配置并跑第一次渗透测试；建议先在一个测试环境的小型 Web 应用上试，看清它计划扫哪些范围再放行。"
+    },
+    {
+      "rank": 10,
+      "fullName": "shiyu-coder/Kronos",
+      "url": "https://github.com/shiyu-coder/Kronos",
+      "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "language": "Python",
+      "stars": 48909,
+      "starsToday": 65,
+      "forks": 8108,
+      "topics": [],
+      "what": "首个面向金融 K 线（蜡烛图）的开源基础模型家族，用来自 45 个以上全球交易所的数据预训练；架构是两阶段：先用专用 tokenizer 把连续的多维 OHLCV 数据量化成分层离散 token，再用自回归 Transformer 在这些 token 上预训练，从而把预测、分类等量化任务统一到一套模型上，已中稿 AAAI 2026。",
+      "help": "适合做量化研究、想把 K 线序列建模从零训练换成用预训练底座微调的开发者；模型从 4.1M 参数的 Kronos-mini 到 102.3M 的 Kronos-base 都在 Hugging Face 开放，官方还放了 BTC/USDT 未来 24 小时预测的在线 demo。",
+      "how": "装 Python 3.10+ 后 pip install -r requirements.txt，用 KronosTokenizer.from_pretrained(\"NeoQuasar/Kronos-Tokenizer-base\") 和 Kronos.from_pretrained(\"NeoQuasar/Kronos-small\") 加载模型，构造含 open/high/low/close 列的 pandas DataFrame 和历史/未来时间戳，交给 KronosPredictor（max_context=512）跑出第一份预测。"
+    },
+    {
+      "rank": 11,
+      "fullName": "antoniaci/blackbird",
+      "url": "https://github.com/antoniaci/blackbird",
+      "description": "An OSINT tool to search for accounts by username and email in social networks.",
+      "language": "Python",
+      "stars": 10593,
+      "starsToday": 61,
+      "forks": 1578,
+      "topics": [],
+      "what": "一个 Python 写的 OSINT（公开情报）命令行工具，基于社区项目 WhatsMyName 的站点清单，在 600 多个平台上按用户名或邮箱做反向账号搜索，靠站点特征降低误报；还能调用内置的免费 AI 引擎，仅上传命中的站点名（不含敏感数据）就生成用户的行为与技术画像，结果可导出为 PDF/CSV。",
+      "help": "适合做公开信息核查、品牌保护、安全评估的研究人员与渗透测试者；README 明确声明仅供教育用途，须在获得授权的前提下使用。",
+      "how": "git clone 仓库并 cd 进去后 pip install -r requirements.txt，先跑 python blackbird.py --username 某个测试用户名 看命中结果，再执行 python blackbird.py --setup-ai 生成 API key，加上 --ai 和 --pdf 得到带 AI 画像的 PDF 报告。"
+    },
+    {
+      "rank": 12,
+      "fullName": "MervinPraison/PraisonAI",
+      "url": "https://github.com/MervinPraison/PraisonAI",
+      "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+      "language": "Python",
+      "stars": 10171,
+      "starsToday": 27,
+      "forks": 1805,
+      "topics": [],
+      "what": "一个 Python Agent 框架，主打完全跑在自己电脑上甚至离线：核心包 praisonaiagents 提供 Agent、团队、工作流、记忆与工具，外层拆成 Bot（接 Telegram、Discord、Slack、WhatsApp 的常驻网关）、Code（终端里读写代码的 Agent）、MCP（把工具接进 Cursor、Claude Desktop）、Train（在自己的 GPU 上微调开源模型）等独立包；模型可走 OpenAI，也可通过 Ollama、vLLM、LM Studio 指向本地服务。",
+      "help": "适合金融、保险、医疗等强监管团队，或任何希望提示词和回答不离开本机的人；README 还提到面向企业的「私有 AI」早期访问，按任务逐个通过测试才切到自有模型并留审计记录。",
+      "how": "pip install praisonai 后，先 ollama pull llama3.2 并启动 Ollama，然后写三行代码：from praisonai import Agent 创建 Agent(instructions=..., model=\"ollama/llama3.2\") 并调用 agent.start(\"为什么天是蓝的？\")，全程不需要任何 API key。"
+    }
+  ],
+  "highlights": [
+    {
+      "repo": "mksglu/context-mode",
+      "title": "把工具输出挡在上下文窗口之外",
+      "why": "它已经积累了 38K star、110 万 npm 下载，上过 Hacker News 首页，且覆盖 11 种编码 Agent，说明「上下文瘦身」已从技巧变成基础设施级需求；README 还给出了可复现的基准方法和逐条网络调用清单，工程透明度高。",
+      "value": "能直接降低长会话的 token 成本与失焦风险，同时数据全留在本机 SQLite、零遥测，是理解「Agent 上下文工程」最具体的样本，也适合写成一篇从小白到进阶的教程。",
+      "how": "装好 Node 24.15.0+ 后执行 claude plugin marketplace add mksglu/context-mode 与 claude plugin install context-mode@context-mode，在一个项目里跑一条大输出命令，记录开启前后的上下文字节数对比。"
+    },
+    {
+      "repo": "cloudflare/security-audit-skill",
+      "title": "多 Agent 安全审计的可复用范式",
+      "why": "它是 Cloudflare 自家漏洞发现流水线的单仓库起点，把「按单元并行审查 → 每条发现独立复核 → 跨单元串联」固化成技能文件与脚本，还给出了不同 Agent 框架下的实测耗时与成本，属于少见的工业级 Agent 工作流公开样本。",
+      "value": "既能当安全工具用，也能当作学习多 Agent 编排、发现契约与 SARIF 输出的教材；对做「可靠工作流」积累的人来说，它的复核机制和权限确认设计值得逐条拆解。",
+      "how": "clone 后把 skills/security-audit 用 cp -rL 复制到 ~/.claude/skills/，新开会话确认技能已加载，然后在一个小仓库里说「security audit this codebase」，先看它给出的计划与成本预估再批准执行。"
+    },
+    {
+      "repo": "NousResearch/hermes-agent",
+      "title": "带学习闭环的自我进化 Agent",
+      "why": "大多数 Agent 每次会话都从零开始，而它内置技能自动创建与自我改进、FTS5 会话检索加 LLM 摘要的跨会话回忆、Honcho 用户建模，还兼容 agentskills.io 开放标准；单网关多平台常驻加六种终端后端的组合，成熟度明显高于玩具项目。",
+      "value": "是研究「Agent 记忆与技能沉淀」的最佳实操场，也能直接变成个人 7×24 助理；对做教程的人来说，从安装到第一次自动生成技能的全过程就是一条完整内容线。",
+      "how": "用官方一行脚本安装后运行 hermes 完成首次对话，再给它一个稍复杂的多步任务，观察它是否在任务结束后自动沉淀出技能文件，并用 hermes model 切一次模型验证无锁定。"
+    },
+    {
+      "repo": "KeygraphHQ/shannon",
+      "title": "无利用不报告的 AI 渗透测试",
+      "why": "它把源码分析与真实利用串起来，只报告拿到 PoC 的漏洞，这个「证据优先」的约束正好对应 Agent 可靠性里最难的幻觉抑制问题；同时提供 GitHub Actions 与 SARIF，已经具备进 CI 的形态。",
+      "value": "适合作为「AI 辅助全栈」里安全一环的实践入口，也适合写成小白教程：从一次本地扫描看懂攻击路径、影响与修复建议的完整链路。",
+      "how": "在测试项目目录运行 npx @keygraph/shannon@latest，跟着交互式启动器完成配置，先对一个本地跑起来的小型 Web 应用执行首次扫描，重点读报告里的攻击路径与 PoC 复现步骤。"
+    },
+    {
+      "repo": "AlexsJones/llmfit",
+      "title": "一条命令搞清本机能跑什么模型",
+      "why": "本地模型选型的痛点在于显存、量化与上下文三者互相牵制，它把硬件探测、内存估算与四维打分做成 TUI，还新增了集群模式来规划 vLLM 张量并行能服务多大模型，并支持把实测 tok/s 回传成 PR。",
+      "value": "对任何想搭本地 Agent 或私有化推理的人都省掉大量试错，也是很好的教程素材：从硬件探测到量化选择再到实测基准，一条完整的本地部署认知路径。",
+      "how": "brew install AlexsJones/llmfit/llmfit（Windows 用 winget）后直接运行 llmfit，在 TUI 里按显存筛出推荐模型，挑一个用 Ollama 拉下来，再用它的基准功能测一次真实 tok/s。"
+    }
+  ]
+}
