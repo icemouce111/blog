@@ -2,72 +2,72 @@
   "windows": [
     {
       "window": "week",
-      "rangeStart": "2026-12-07",
-      "rangeEnd": "2026-12-13",
-      "updatedAt": "2026-12-13T21:51:31+08:00",
+      "rangeStart": "2026-12-08",
+      "rangeEnd": "2026-12-14",
+      "updatedAt": "2026-12-14T21:50:17+08:00",
       "coverageCount": 6,
       "mode": "generated",
       "insights": [
         {
-          "title": "编码智能体转向上下文与成本治理",
-          "summary": "本周开发者实践从“接入模型”转向治理智能体运行成本：按需加载技能、把工具输出移出上下文、用 worktree 隔离会话，实测可大幅减少输入 token；同时出现对长规格漂移、演示与生产落差的反思，说明编码智能体正进入工程化调优阶段。",
+          "title": "编码智能体从演示走向可治理的生产工作流",
+          "summary": "本周编码智能体不再只比模型分数，而是围绕上下文、工具调用、权限与审计补齐工程化能力：GitHub Copilot 开放程序化工具调用、问题附件与用量统计修正，Cloudflare 开源多阶段安全审计技能，开发者讨论用 worktree 隔离会话、用轻量 harness 减少规则堆叠。影响是团队开始把 Agent 当作需治理的生产组件，而非一次性演示。",
           "sources": [
             {
-              "title": "OpenRouter 实测 Claude Skills：按需加载如何在三个阶段节省 token",
-              "url": "https://aihot.news/items/blpi5hbslnf3730uzue2zkhhi",
-              "publishedAt": "2026-12-09"
-            },
-            {
-              "title": "context-mode：让工具输出不进入编码智能体上下文窗口",
-              "url": "https://github.com/mksglu/context-mode",
-              "publishedAt": "2026-12-13"
-            },
-            {
-              "title": "Why Coding Agents Drift on Large Specs: Structuring Deterministic Milestone Handoffs",
-              "url": "https://dev.to/arslan_khan_803a0512a757c/why-coding-agents-drift-on-large-specs-structuring-deterministic-milestone-handoffs-59i5",
+              "title": "Programmatic tool calling in GitHub Copilot",
+              "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
               "publishedAt": "2026-12-12"
+            },
+            {
+              "title": "Open-sourcing the new security-audit skill",
+              "url": "https://blog.cloudflare.com/new-security-audit-skill/",
+              "publishedAt": "2026-12-10"
+            },
+            {
+              "title": "Thin harness vs thick harness",
+              "url": "https://medium.com/@jimmygodwin371/thin-harness-vs-thick-harness-how-many-rules-does-your-ai-agent-really-need-3de6d852f019?source=rss------artificial_intelligence-5",
+              "publishedAt": "2026-12-14"
             }
           ]
         },
         {
-          "title": "办公与业务智能体嵌入既有工作流",
-          "summary": "智能体正从独立聊天窗口进入用户已有的工具与流程：GitHub Copilot 可直接处理 Word、Excel、PowerPoint 文件，Claude 推出可核查公式来源的电子表格编辑 Beta，企业侧出现面向电信套餐升级与客户留存的 AI 外呼实践，采用重点转向嵌入日常办公与业务环节。",
+          "title": "办公与业务文档进入可核查的 Agent 交付",
+          "summary": "Claude 电子表格编辑 Beta 保留公式并高亮每次改动、支持单独撤销，Claude API 的 Agent Skills 可直接返回真实 .pptx，GitHub Copilot 应用也能编辑 Word、Excel、PowerPoint。与此同时，CRM 对话摘要 API 的选型讨论强调按会话长度与渠道取舍。影响是办公自动化从生成文本转向可追溯、可回滚的文档交付，企业更关注核查与集成成本。",
           "sources": [
             {
-              "title": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
-              "url": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/",
-              "publishedAt": "2026-12-10"
-            },
-            {
-              "title": "Anthropic 推出 Claude 电子表格编辑 Beta 功能，支持 250+ 函数",
+              "title": "Claude 电子表格编辑 Beta 功能",
               "url": "https://aihot.news/items/f0cqclcxeaqzrww0s0sucjdc6",
               "publishedAt": "2026-12-10"
             },
             {
-              "title": "Troika Tech’s AI Agents Company: Better Telecom Plan Upgrades and Churn Prevention",
-              "url": "https://aiagentscosmeticspersonalcare.medium.com/troika-techs-ai-agents-company-better-telecom-plan-upgrades-and-churn-prevention-18f37746ff4e?source=rss------artificial_intelligence-5",
-              "publishedAt": "2026-12-07"
+              "title": "Advent of Claude 2026 Day 13：Agent Skills 生成 .pptx",
+              "url": "https://aihot.news/items/ow10kqsgafqdww9560hrxw1dj",
+              "publishedAt": "2026-12-14"
+            },
+            {
+              "title": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
+              "url": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/",
+              "publishedAt": "2026-12-10"
             }
           ]
         },
         {
-          "title": "智能体可靠性成为落地焦点",
-          "summary": "随着智能体进入生产流程，社区讨论集中在可追溯与可回滚：RAG 要求展示答案出处，多智能体协作需协调共享状态，开发者引入 Saga 模式做状态回滚、按技能独立熔断，并关注规则文件被篡改的风险，可靠性工程正取代功能演示成为采用前提。",
+          "title": "垂直行业采用聚焦交接自动化与人工判断边界",
+          "summary": "汽车设计场景用 Agent 做碰撞部件与空气动力学仿真，财务收据场景把 WhatsApp 收据自动送入 Xero 但科目判断仍留给人，医疗 EHR 集成讨论则指出 API 免费而落地医院才是难点。共同信号是垂直行业先自动化信息交接与初筛，把高风险判断保留给专业人员，并围绕集成、权限与责任设计流程。",
           "sources": [
             {
-              "title": "Your RAG System Found an Answer. Can It Show Its Work?",
-              "url": "https://dev.to/ishwari_tidke_29c033b0210/your-rag-system-found-an-answer-can-it-show-its-work-eph",
-              "publishedAt": "2026-12-08"
+              "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+              "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+              "publishedAt": "2026-12-10"
             },
             {
-              "title": "Implementing the Saga Pattern for State Rollbacks in AI Agents",
-              "url": "https://dev.to/rahuldubey391/implementing-the-saga-pattern-for-state-rollbacks-in-ai-agents-4ghf",
-              "publishedAt": "2026-12-12"
+              "title": "Receiptor AI Automates the Handoff, Not the Judgment",
+              "url": "https://medium.com/@calrill/receiptor-ai-automates-the-handoff-not-the-judgment-9e059aa87e4c?source=rss------artificial_intelligence-5",
+              "publishedAt": "2026-12-13"
             },
             {
-              "title": "独立熔断三态状态机落地复盘：从“整体可用”到“逐能力可用”",
-              "url": "https://www.cnblogs.com/wanyouAI/p/23905860",
-              "publishedAt": "2026-12-08"
+              "title": "Epic EHR Integration in 2027",
+              "url": "https://medium.com/@bitcot.insider/epic-ehr-integration-in-2027-how-ai-agents-change-the-rules-apis-costs-timelines-111963cf67a7?source=rss------artificial_intelligence-5",
+              "publishedAt": "2026-12-09"
             }
           ]
         }
