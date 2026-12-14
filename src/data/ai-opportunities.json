@@ -1,16 +1,16 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-14",
   "collection": {
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "searches": 2,
     "searchFailures": 0,
-    "discovered": 2,
+    "discovered": 1,
     "pagesChecked": 10,
-    "pageFailures": 6,
+    "pageFailures": 7,
     "verified": 2,
     "directoriesChecked": 1,
-    "modelStatus": "completed",
+    "modelStatus": "no-verified-results",
     "discoveryFingerprint": "469404ab43bd470a06012d23222d209533604aaf8d4a87f4d944743f78434b54",
     "channels": {},
     "reviewQueue": [
@@ -740,7 +740,7 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2026-12-13",
+      "checkedAt": "2026-12-14",
       "discoveredAt": "2026-12-03",
       "pendingReason": "本次未能读取官方细则，待重新核实",
       "checkNote": "本次未读到完整官方页面，保留上次核验日期"
@@ -1118,7 +1118,7 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2026-12-13",
+      "checkedAt": "2026-12-14",
       "discoveredAt": "2026-11-19",
       "pendingReason": "本次未能读取官方细则，待重新核实",
       "checkNote": "本次未读到完整官方页面，保留上次核验日期"
@@ -1169,7 +1169,7 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2026-12-12",
+      "checkedAt": "2026-12-14",
       "discoveredAt": "2026-12-06",
       "pendingReason": "本次未能读取官方细则，待重新核实",
       "checkNote": "本次未读到完整官方页面，保留上次核验日期"
@@ -1225,6 +1225,31 @@
       "pendingReason": "须核验发布账号身份、当前官方细则和实际资格；站内帖子不等于官方活动",
       "discoveryPlatform": "wechat",
       "reviewMode": "manual"
+    },
+    {
+      "id": "discovered-64379ea2f541",
+      "title": "SceneSim Creator Program — Get Paid to Post Your AI and 3D Work",
+      "discoverySummary": "页面介绍 AI、3D 或影视创作者计划、免费方案及推荐佣金，具体资格需核实。",
+      "discoveryEngine": "codex-web",
+      "organizer": "待核实",
+      "type": "新活动线索",
+      "url": "",
+      "sourceUrl": "https://scenesim.ai/creator-program",
+      "rewardTypes": [],
+      "reward": "奖励细则待核实",
+      "requirements": "参与门槛待核实",
+      "deadline": null,
+      "deadlineKind": "unknown",
+      "deadlineText": "截止时间待核实",
+      "fitStage": "apply",
+      "fit": "需核对是否适合起步阶段的AI内容创作",
+      "minFollowers": null,
+      "priority": 50,
+      "verification": "pending",
+      "verifiedAt": null,
+      "checkedAt": null,
+      "discoveredAt": "2026-12-14",
+      "pendingReason": "新发现，尚未完成官方身份与活动细则核验"
     },
     {
       "id": "discovered-6655e6027478",
@@ -1323,7 +1348,7 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2026-12-12",
+      "checkedAt": "2026-12-14",
       "discoveredAt": "2026-11-19",
       "pendingReason": "本次未能读取官方细则，待重新核实",
       "checkNote": "本次未读到完整官方页面，保留上次核验日期"
@@ -1898,29 +1923,6 @@
       "reviewMode": "manual"
     },
     {
-      "id": "discovered-bee6ecfa56ea",
-      "title": "2026「未来生命」PlusX 全球科学×AI×艺术共创计划",
-      "organizer": "待核实",
-      "type": "新活动线索",
-      "url": "",
-      "sourceUrl": "https://aimedal.cn/detail.html?id=plusx-future-life-2026",
-      "rewardTypes": [],
-      "reward": "奖励细则待核实",
-      "requirements": "参与门槛待核实",
-      "deadline": null,
-      "deadlineKind": "unknown",
-      "deadlineText": "截止时间待核实",
-      "fitStage": "apply",
-      "fit": "需核对是否适合起步阶段的AI内容创作",
-      "minFollowers": null,
-      "priority": 50,
-      "verification": "pending",
-      "verifiedAt": null,
-      "checkedAt": null,
-      "discoveredAt": "2026-11-07",
-      "pendingReason": "新发现，尚未完成官方身份与活动细则核验"
-    },
-    {
       "id": "discovered-bf7a9448051f",
       "title": "AI Creator Program: Get Paid to Post AI Videos | KreatorFlow",
       "discoverySummary": "页面介绍创作者视频合作及积分奖励，也提及合格推荐佣金；奖金性质、申请条件和地区限制需核验。",
@@ -1991,7 +1993,7 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2026-12-12",
+      "checkedAt": "2026-12-14",
       "discoveredAt": "2026-12-03",
       "pendingReason": "本次未能读取官方细则，待重新核实",
       "checkNote": "本次未读到完整官方页面，保留上次核验日期"
@@ -2437,8 +2439,8 @@
       "minFollowers": null,
       "priority": 58,
       "verification": "official",
-      "verifiedAt": "2026-12-12",
-      "checkedAt": "2026-12-12",
+      "verifiedAt": "2026-12-14",
+      "checkedAt": "2026-12-14",
       "sourceHash": "9253b5129b0b0cfa15acf9754aa0020477c6364684428d35278eaee844760dfd"
     },
     {
@@ -2462,9 +2464,9 @@
       "priority": 60,
       "verification": "pending",
       "verifiedAt": "2026-10-30",
-      "checkedAt": "2026-12-12",
+      "checkedAt": "2026-12-14",
       "sourceHash": "1a1292c791e1b3070335ddb9c7ce5c252dc4b4d41f8733c7ad038d57178ec3dd",
-      "checkNote": "奖励类型不明确",
+      "checkNote": "官方页面需重新核对，未据可访问状态更新核验日期",
       "pendingReason": "官方页面发生变化或需重新确认"
     },
     {
@@ -2513,8 +2515,8 @@
       "minFollowers": null,
       "priority": 85,
       "verification": "official",
-      "verifiedAt": "2026-12-12",
-      "checkedAt": "2026-12-12",
+      "verifiedAt": "2026-12-14",
+      "checkedAt": "2026-12-14",
       "discoveredAt": "2026-11-22",
       "sourceHash": "17ac20c2dd67dac8c5f1e93d09c3ea19463a68223bd064fd2fe2827c7dfabdb0"
     }
