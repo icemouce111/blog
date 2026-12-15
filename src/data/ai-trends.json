@@ -2,46 +2,46 @@
   "windows": [
     {
       "window": "week",
-      "rangeStart": "2026-12-08",
-      "rangeEnd": "2026-12-14",
-      "updatedAt": "2026-12-14T21:50:17+08:00",
+      "rangeStart": "2026-12-09",
+      "rangeEnd": "2026-12-15",
+      "updatedAt": "2026-12-15T21:43:06+08:00",
       "coverageCount": 6,
       "mode": "generated",
       "insights": [
         {
-          "title": "编码智能体从演示走向可治理的生产工作流",
-          "summary": "本周编码智能体不再只比模型分数，而是围绕上下文、工具调用、权限与审计补齐工程化能力：GitHub Copilot 开放程序化工具调用、问题附件与用量统计修正，Cloudflare 开源多阶段安全审计技能，开发者讨论用 worktree 隔离会话、用轻量 harness 减少规则堆叠。影响是团队开始把 Agent 当作需治理的生产组件，而非一次性演示。",
+          "title": "Agent 从演示走向可治理的生产工作流",
+          "summary": "本周信号显示，Agent 正从单次演示转向可审计、可回滚的生产流程：GitHub 将 Agent 产物挂到 Issue，Copilot 支持程序化工具调用与决策模型；开发者讨论用 Saga 回滚、worktree 隔离和上下文压缩控制长任务漂移。影响是团队开始把权限、状态与证据链纳入 Agent 设计，而非只比较模型分数。",
           "sources": [
+            {
+              "title": "Issue artifacts are now generally available",
+              "url": "https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/",
+              "publishedAt": "2026-12-12"
+            },
             {
               "title": "Programmatic tool calling in GitHub Copilot",
               "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
               "publishedAt": "2026-12-12"
             },
             {
-              "title": "Open-sourcing the new security-audit skill",
-              "url": "https://blog.cloudflare.com/new-security-audit-skill/",
-              "publishedAt": "2026-12-10"
-            },
-            {
-              "title": "Thin harness vs thick harness",
-              "url": "https://medium.com/@jimmygodwin371/thin-harness-vs-thick-harness-how-many-rules-does-your-ai-agent-really-need-3de6d852f019?source=rss------artificial_intelligence-5",
-              "publishedAt": "2026-12-14"
+              "title": "Implementing the Saga Pattern for State Rollbacks in AI Agents",
+              "url": "https://dev.to/rahuldubey391/implementing-the-saga-pattern-for-state-rollbacks-in-ai-agents-4ghf",
+              "publishedAt": "2026-12-12"
             }
           ]
         },
         {
-          "title": "办公与业务文档进入可核查的 Agent 交付",
-          "summary": "Claude 电子表格编辑 Beta 保留公式并高亮每次改动、支持单独撤销，Claude API 的 Agent Skills 可直接返回真实 .pptx，GitHub Copilot 应用也能编辑 Word、Excel、PowerPoint。与此同时，CRM 对话摘要 API 的选型讨论强调按会话长度与渠道取舍。影响是办公自动化从生成文本转向可追溯、可回滚的文档交付，企业更关注核查与集成成本。",
+          "title": "办公与知识工作被 Agent 直接接管",
+          "summary": "Gemini 在 Gemini Live 中免费开放多语言智能体能力，可把摄像头或屏幕内容转为 Docs、Sheets，并支持持续会话与多任务委派；Claude 推出电子表格编辑 Beta，保留公式并支持逐项撤销；GitHub Copilot 也能直接处理 Word、Excel、PowerPoint。办公入口正从聊天框扩展到文档、表格和跨应用任务。",
           "sources": [
             {
-              "title": "Claude 电子表格编辑 Beta 功能",
-              "url": "https://aihot.news/items/f0cqclcxeaqzrww0s0sucjdc6",
-              "publishedAt": "2026-12-10"
+              "title": "Google 在 Gemini Live 推出免费智能体能力，覆盖 70+ 语言",
+              "url": "https://aihot.news/items/plh9wc09o6hvzwp09jqr0ga9h",
+              "publishedAt": "2026-12-15"
             },
             {
-              "title": "Advent of Claude 2026 Day 13：Agent Skills 生成 .pptx",
-              "url": "https://aihot.news/items/ow10kqsgafqdww9560hrxw1dj",
-              "publishedAt": "2026-12-14"
+              "title": "Anthropic 推出 Claude 电子表格编辑 Beta 功能，支持 250+ 函数",
+              "url": "https://aihot.news/items/f0cqclcxeaqzrww0s0sucjdc6",
+              "publishedAt": "2026-12-10"
             },
             {
               "title": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
@@ -51,23 +51,23 @@
           ]
         },
         {
-          "title": "垂直行业采用聚焦交接自动化与人工判断边界",
-          "summary": "汽车设计场景用 Agent 做碰撞部件与空气动力学仿真，财务收据场景把 WhatsApp 收据自动送入 Xero 但科目判断仍留给人，医疗 EHR 集成讨论则指出 API 免费而落地医院才是难点。共同信号是垂直行业先自动化信息交接与初筛，把高风险判断保留给专业人员，并围绕集成、权限与责任设计流程。",
+          "title": "垂直行业采用转向集成与验证",
+          "summary": "医疗、汽车与保险场景的讨论集中在模型之外的环节：医疗 AI 需要数据质量、系统集成与临床验证；Mazda 用 Astra 做汽车设计仿真；Ollive AI 用 Decisions API 标记违规并用 Codex 测试修复。行业采用正从“买模型”转向把 Agent 嵌入既有系统，并补齐验证、责任与人工判断。",
           "sources": [
+            {
+              "title": "Why Healthcare AI Needs More Than a Powerful AI Model",
+              "url": "https://medium.com/@hello_3495/why-healthcare-ai-needs-more-than-a-powerful-ai-model-7336af9d32df?source=rss------artificial_intelligence-5",
+              "publishedAt": "2026-12-15"
+            },
             {
               "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
               "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
               "publishedAt": "2026-12-10"
             },
             {
-              "title": "Receiptor AI Automates the Handoff, Not the Judgment",
-              "url": "https://medium.com/@calrill/receiptor-ai-automates-the-handoff-not-the-judgment-9e059aa87e4c?source=rss------artificial_intelligence-5",
-              "publishedAt": "2026-12-13"
-            },
-            {
-              "title": "Epic EHR Integration in 2027",
-              "url": "https://medium.com/@bitcot.insider/epic-ehr-integration-in-2027-how-ai-agents-change-the-rules-apis-costs-timelines-111963cf67a7?source=rss------artificial_intelligence-5",
-              "publishedAt": "2026-12-09"
+              "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+              "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+              "publishedAt": "2026-12-15"
             }
           ]
         }
