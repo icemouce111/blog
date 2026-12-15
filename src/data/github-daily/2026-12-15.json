@@ -1,0 +1,199 @@
+{
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15 21:32",
+  "mode": "analyzed",
+  "intro": "今日榜单由 Agent 技能与上下文工程主导：视频渲染、编码代理插件、自改进 Agent 集中上榜，Rust 重写与金融基础模型同台。",
+  "repos": [
+    {
+      "rank": 1,
+      "fullName": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "language": "TypeScript",
+      "stars": 105918,
+      "starsToday": 3188,
+      "forks": 10029,
+      "topics": [],
+      "what": "HeyGen 开源的 AI 视频编辑器与渲染框架：底层把 HTML、CSS、JavaScript、媒体素材和可定位动画（seekable animations）确定性地渲染成 MP4，不需要 React；上层提供浏览器版 Studio、桌面 App、CLI，以及给 Claude Code、Codex、Cursor 用的技能包和 MCP 连接器，让你用自然语言描述视频或直接改帧级细节。",
+      "help": "适合想用代码或 AI 代理批量产出视频的人：营销短片、教程、数据图表动画都能做；也适合不想装软件、只想在浏览器里描述一句话就出片的非技术用户。",
+      "how": "在 Claude Code 或 Codex 里执行 npx skills add heygen-com/hyperframes 装好技能，然后直接说“做一个 30 秒的产品介绍视频”，或打开 hyperframes.studio 用免费账号在浏览器里试一次。"
+    },
+    {
+      "rank": 2,
+      "fullName": "twobirdsfly/Hentai-Park",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "language": "TypeScript",
+      "stars": 16756,
+      "starsToday": 2655,
+      "forks": 1962,
+      "topics": [],
+      "what": "跨平台成人内容聚合客户端，用 TypeScript 实现，聚合多个第三方站点的图集、视频、音声、小说与网页游戏，提供跨站检索、榜单、阅读播放、订阅追更、离线下载、CBZ/PDF 导出、翻译与标签屏蔽，以及应用锁、无痕浏览、封面模糊等隐私功能；数据通过 .parkbak 备份文件在设备间迁移。",
+      "help": "面向成年用户，解决“资源分散在多个站点、找起来麻烦”的问题；目前只有 Android 手机版经过真机打磨，其他平台（iOS、Windows、Web 自部署）仍在原型阶段，适合愿意尝鲜的人。",
+      "how": "到 Releases 页面下载 v0.15.6 稳定版的 Android APK（多数设备选 arm64-v8a）安装，打开后在「发现」里选分类或直接粘贴链接/番号搜索，再在「我的 → 站点」配置需要登录的站点。"
+    },
+    {
+      "rank": 3,
+      "fullName": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 14847,
+      "starsToday": 1689,
+      "forks": 2685,
+      "topics": [],
+      "what": "自主红队（Red Team）Agent：用 Python 写的多智能体系统，通过 Docker Compose 拉起 LiteLLM（模型网关）、PostgreSQL、Neo4j（图数据库）、LangGraph（工作流编排）和沙箱等本地服务，按需启动 BloodHound CE、Sliver C2、Ghidra 等专业工具；提供终端交互 CLI、MCP 服务器，以及可 pip 安装的客户端 SDK。",
+      "help": "适合做授权渗透测试与安全研究的人：把侦察、攻击链规划、逆向分析交给 Agent 并行推进，并能在浏览器里实时看 Agent 操作终端和浏览器；也可作为库嵌入自己的安全产品。",
+      "how": "装好 Docker 与 Docker Compose 后执行 curl -fsSL https://decepticon.red/install | bash，再跑 decepticon onboard 走完配置向导（选模型供应商、填 API Key），最后执行 decepticon 进入终端 CLI，输入 /help 看可用命令。"
+    },
+    {
+      "rank": 4,
+      "fullName": "horizon-rust/horizon",
+      "url": "https://github.com/horizon-rust/horizon",
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "language": "Rust",
+      "stars": 13533,
+      "starsToday": 1215,
+      "forks": 2532,
+      "topics": [],
+      "what": "用 Rust 从零重写的 Minecraft Java 版 26.3 客户端：直接读取你已有的存档和服务器，支持生存/创造/硬核、多人联机与局域网、自带模组系统与光影包，还提供地形渲染到 1024 区块、HDR、手柄支持和高性能专用服务端。",
+      "help": "适合觉得原版 Java 客户端卡顿、想换一个更快的原生客户端的玩家，以及想研究游戏引擎、网络协议实现或自建低内存服务端的开发者。",
+      "how": "先确认自己拥有正版 Minecraft Java Edition 并已安装 26.3 版本启动过一次，然后从 playhorizon.dev 或本仓库 Releases 下载 Horizon 启动器，安装后直接登录即可打开原有存档。"
+    },
+    {
+      "rank": 5,
+      "fullName": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript",
+      "stars": 40849,
+      "starsToday": 970,
+      "forks": 2699,
+      "topics": [],
+      "what": "本地运行的编码代理插件：把代理读文件、跑命令、抓网页的原始输出放进本机沙箱执行，完整结果写进 SQLite 的 FTS5（全文检索）索引，只把代理真正要的那部分返回上下文；还支持 Code Mode——让代理写一小段脚本处理数据，只把脚本打印结果送进上下文。支持 11 种代理，零遥测，数据全在 ~/.context-mode 下。",
+      "help": "适合上下文窗口经常被大文件、长日志、网页内容撑爆的开发者：README 称在 36 条 10KB 以上原始输出的基准里，回复体积中位数比原始输出小 99.4%，能显著降低 token 消耗。",
+      "how": "确保 Node 24.15.0 以上，然后按所用代理执行对应命令，例如 Claude Code 用 claude plugin marketplace add mksglu/context-mode 加 claude plugin install context-mode@context-mode，装完后让代理读一个大文件，对比返回内容体积。"
+    },
+    {
+      "rank": 6,
+      "fullName": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": 347779,
+      "starsToday": 904,
+      "forks": 29545,
+      "topics": [],
+      "what": "作者日常使用的编码代理技能集合，以 Shell 脚本与 Markdown 技能文件组织，强调小而可组合、不接管流程：核心是 /grill-me 与 /grill-with-docs 这类“拷问式”技能，让代理在动手前先反复追问你的真实需求，再配合共享术语表（glossary）减少代理啰嗦和误解。",
+      "help": "适合觉得 GSD、BMAD、Spec-Kit 这类流程框架太重、想保留控制权的工程师；也适合被代理“没理解我要什么”反复折磨、想先对齐需求再写代码的人。",
+      "how": "Claude Code 用户执行 claude plugin install mattpocock-skills@claude-plugins-official（Codex 用 codex plugin marketplace add mattpocock/skills 再 codex plugin add mattpocock-skills@mattpocock），然后在仓库里跑一次 /setup-matt-pocock-skills 配置 issue 跟踪器和标签，之后用 /grill-me 开始第一个需求。"
+    },
+    {
+      "rank": 7,
+      "fullName": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "stars": 272665,
+      "starsToday": 671,
+      "forks": 62504,
+      "topics": [],
+      "what": "Nous Research 的自改进 Agent：内置学习闭环，能从经验中自动创建技能、在使用中自我改进、用 FTS5 检索历史会话并做摘要、通过 Honcho 建立跨会话的用户模型；单个网关进程同时接入 Telegram、Discord、Slack、WhatsApp、Signal 和 CLI，带 cron 定时任务、子代理并行，以及本地/Docker/SSH/Modal/Daytona/Vercel 六种终端后端。",
+      "help": "适合想把 Agent 长期跑在服务器上而不是笔记本上的人：5 美元 VPS 或按需唤醒的无服务器环境都能跑，可切换任意模型供应商，也能用 Telegram 远程指挥它干活。",
+      "how": "在 Linux/macOS/WSL2 执行 curl -fsSL https://hermes-agent.nousresearch.com/install.sh | bash（Windows 用 PowerShell 的 iex (irm https://hermes-agent.nousresearch.com/install.ps1)），重载 shell 后运行 hermes 开始对话，再用 hermes model 切换模型。"
+    },
+    {
+      "rank": 8,
+      "fullName": "danieldaeschle/rusty-teams",
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "description": "A fast, native Microsoft Teams chat client.",
+      "language": "Rust",
+      "stars": 1500,
+      "starsToday": 616,
+      "forks": 183,
+      "topics": [],
+      "what": "用 Rust 写的原生 Microsoft Teams 桌面客户端：通过隐藏的 Teams 网页完成登录并借用其令牌调用 API，本地 SQLite 缓存加实时 socket 同步；支持聊天、频道、通话与会议（含屏幕共享、背景模糊、实时字幕）、Outlook 与 Google 日历，还内置一个默认关闭的本地 MCP 服务器，让 Claude Code、Codex 等代理读取你授权的聊天并起草回复（发送仍由你确认）。",
+      "help": "适合嫌 Teams 网页版或 Electron 客户端卡顿、想用轻量原生客户端的职场用户；也适合想研究如何把办公 IM 接入编码代理的开发者。",
+      "how": "从 Releases 下载对应平台安装包（Windows 为 .exe，Linux 有 AppImage/deb/rpm/Flatpak，macOS 为 .app），安装后用工作账号直接登录；想接代理的话到 Settings > MCP 打开本地 MCP 服务器，再按界面提示一键配置 Claude Code 或 Codex CLI。"
+    },
+    {
+      "rank": 9,
+      "fullName": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "stars": 338186,
+      "starsToday": 589,
+      "forks": 30194,
+      "topics": [],
+      "what": "一套给编码代理用的软件开发方法论，由可组合的技能（skills）和初始指令组成：代理看到你在做东西时不会直接写代码，而是先追问出规格、分块给你确认设计，再产出细到“一个没判断力的初级工程师也能照做”的实施计划，强调红绿 TDD、YAGNI、DRY，最后用子代理驱动开发逐任务执行并互相审查。",
+      "help": "适合希望代理能长时间自主工作又不跑偏的团队和个人；技能会自动触发，不需要你记命令，也支持 Claude Code、Codex、Cursor、Gemini CLI、Copilot CLI 等十余种代理。",
+      "how": "Claude Code 里执行 /plugin install superpowers@claude-plugins-official（Cursor 用 /add-plugin superpowers，Gemini CLI 用 gemini extensions install https://github.com/obra/superpowers），然后随便开一个需求，观察代理先追问规格再动手。"
+    },
+    {
+      "rank": 10,
+      "fullName": "shiyu-coder/Kronos",
+      "url": "https://github.com/shiyu-coder/Kronos",
+      "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "language": "Python",
+      "stars": 49318,
+      "starsToday": 321,
+      "forks": 8267,
+      "topics": [],
+      "what": "首个开源的金融 K 线（蜡烛图）基础模型，基于 45 个以上全球交易所数据训练：两阶段架构先用专用 tokenizer 把连续的 OHLCV（开高低收与成交量）多维数据量化成分层离散 token，再用自回归 Transformer 在这些 token 上预训练；提供 mini/small/base 三个开源规模，已被 AAAI 2026 接收。",
+      "help": "适合做量化研究与金融时序预测的人：几行代码就能从原始 K 线数据得到未来走势预测，也提供了微调脚本以便适配自己的任务。",
+      "how": "装好 Python 3.10+ 后执行 pip install -r requirements.txt，然后按 README 示例用 KronosTokenizer.from_pretrained(\"NeoQuasar/Kronos-Tokenizer-base\") 和 Kronos.from_pretrained(\"NeoQuasar/Kronos-small\") 加载模型，构造 KronosPredictor 并传入历史 K 线 DataFrame 与未来时间戳即可出预测。"
+    },
+    {
+      "rank": 11,
+      "fullName": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "stars": 8915,
+      "starsToday": 62,
+      "forks": 1175,
+      "topics": [],
+      "what": "OpenAI 官方维护的 Codex 插件示例合集：每个插件放在 plugins/<name>/ 下，用 .codex-plugin/plugin.json 清单声明，可附带 skills/、.app.json、.mcp.json、agents/、commands/、hooks.json 等扩展面；默认市场清单在 .agents/plugins/marketplace.json，包含 figma、notion、build-ios-apps、build-web-apps、expo、netlify、remotion、google-slides 等较完整的示例。",
+      "help": "适合想给 Codex 写插件或技能包的开发者：直接照抄官方示例的目录结构与清单格式，能少踩很多坑；也适合想找现成 Figma、Notion、Expo 等集成插件的人。",
+      "how": "克隆本仓库后浏览 plugins/ 下任一示例（如 plugins/figma）的 plugin.json 与 skills/ 目录，照其结构新建自己的 plugins/<你的名字>/ 目录，再在 Codex 里通过 /plugins 搜索安装验证。"
+    }
+  ],
+  "highlights": [
+    {
+      "repo": "mksglu/context-mode",
+      "title": "把工具输出挡在上下文窗口之外",
+      "why": "README 显示它已积累 4 万 Star、120 万 npm 下载，上过 Hacker News 首页，并在 14 天里登上 GitHub Trending，说明“上下文瘦身”是当前编码代理最真实的痛点之一。",
+      "value": "直接降低 token 成本、延长单次会话可用长度，且完全本地运行、零遥测，适合作为团队默认插件推广。",
+      "how": "装好 Node 24.15.0+，执行 claude plugin marketplace add mksglu/context-mode 与 claude plugin install context-mode@context-mode，然后让代理读一个 10KB 以上的日志文件，对比返回体积。"
+    },
+    {
+      "repo": "obra/superpowers",
+      "title": "给编码代理装上一套可执行的开发方法论",
+      "why": "它把“先问清需求、再出计划、子代理逐任务执行并审查”固化成自动触发的技能，且已覆盖 Claude Code、Codex、Cursor、Gemini CLI 等十余种代理，处于生态快速扩散阶段。",
+      "value": "能显著减少代理跑偏和返工，是把 Agent 从“玩具”变成“可交付工程流程”的现成范本，也极易改写成面向小白的教程。",
+      "how": "在 Claude Code 执行 /plugin install superpowers@claude-plugins-official，然后提一个真实的小需求，观察它先追问规格、再分块确认设计的过程。"
+    },
+    {
+      "repo": "mattpocock/skills",
+      "title": "小而可组合的工程师技能包",
+      "why": "作者明确反对 GSD、BMAD、Spec-Kit 这类接管流程的重框架，主张保留控制权；/grill-me 类技能直击“代理没理解我要什么”这一最高频失败模式，且安装只要 30 秒。",
+      "value": "学习成本极低、可自由裁剪，适合作为个人 Agent 工作流的第一块积木，也便于沉淀成自己的技能库。",
+      "how": "执行 claude plugin install mattpocock-skills@claude-plugins-official，在项目里跑一次 /setup-matt-pocock-skills，然后用 /grill-me 开始下一个需求。"
+    },
+    {
+      "repo": "NousResearch/hermes-agent",
+      "title": "会自我改进、能长期驻留服务器的 Agent",
+      "why": "内置技能自创建、FTS5 会话检索、Honcho 用户建模和 cron 定时任务，还能跑在 5 美元 VPS 或按需唤醒的无服务器环境，代表 Agent 从“会话工具”走向“常驻服务”的方向。",
+      "value": "是研究 Agent 记忆、技能演化与多平台网关的完整开源样本，也能直接当个人助理长期部署。",
+      "how": "执行 curl -fsSL https://hermes-agent.nousresearch.com/install.sh | bash，重载 shell 后运行 hermes，再用 hermes model 选一个模型供应商开始对话。"
+    },
+    {
+      "repo": "heygen-com/hyperframes",
+      "title": "用 HTML 写视频，用 Agent 改视频",
+      "why": "HeyGen 把渲染内核开源（Apache 2.0），同时提供 CLI、技能包和 MCP 连接器，让 Claude Code、Codex 能直接产出帧级可改的 MP4，是“代码即视频”路线的代表项目。",
+      "value": "既能做产品化的视频生成管线，也能作为小白教程素材：写一段 HTML 就能出片，门槛极低。",
+      "how": "执行 npx skills add heygen-com/hyperframes，然后在代理里说“做一个 20 秒的标题动画视频”，或直接打开 hyperframes.studio 用免费账号试一次。"
+    }
+  ]
+}
