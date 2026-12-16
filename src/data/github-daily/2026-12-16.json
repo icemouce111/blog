@@ -1,0 +1,213 @@
+{
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16 21:36",
+  "mode": "analyzed",
+  "intro": "今日榜单由 Agent 工程与 AI 开发工具主导：红队智能体、视频生成框架、技能包与 RAG 课程集中上榜，Rust 重写与原生客户端也抢眼。",
+  "repos": [
+    {
+      "rank": 1,
+      "fullName": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 17276,
+      "starsToday": 2615,
+      "forks": 3059,
+      "topics": [],
+      "what": "一个自主红队智能体（Autonomous Red Team Agent），用 Docker Compose 拉起 LiteLLM（模型网关）、PostgreSQL、Neo4j（图数据库）、LangGraph（智能体编排框架）与沙箱等本地服务，再通过终端 CLI 驱动智能体执行渗透测试任务，按需加载 BloodHound CE、Sliver C2、Ghidra 等专用工具，并计划提供把终端、浏览器与这些工具聚合到一个界面的自托管 Web 工作区。",
+      "help": "适合安全研究员、红队工程师和想研究「智能体如何调用真实安全工具链」的开发者，用来在授权范围内做自动化侦察与漏洞验证；README 明确这是攻击性工具，需自备模型 API Key 并遵守法律授权。",
+      "how": "在 macOS/Linux/WSL2 执行 `curl -fsSL https://decepticon.red/install | bash`，再运行 `decepticon onboard` 完成交互式配置（选择模型供应商、填 API Key、选模型档位），最后执行 `decepticon` 启动核心服务并进入终端 CLI，输入 `/help` 查看可用命令。"
+    },
+    {
+      "rank": 2,
+      "fullName": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "language": "TypeScript",
+      "stars": 107901,
+      "starsToday": 2126,
+      "forks": 10160,
+      "topics": [],
+      "what": "HeyGen 开源的 AI 视频编辑器与渲染框架：把 HTML、CSS、JavaScript、媒体素材和可定位的动画编译成确定性的 MP4 视频，底层不依赖 React；上层既提供浏览器版和桌面版 Studio（内置智能体，可描述需求或导入自己的素材来剪辑），也提供 CLI 与面向 Claude Code、Codex、Cursor 等编码智能体的 skills 包。",
+      "help": "适合想用代码或 AI 智能体批量产出视频的内容创作者、营销与教程作者，以及需要把视频渲染能力嵌入自己产品的开发者；README 说明 Studio 有免费额度，框架本身以 Apache 2.0 开源。",
+      "how": "在已装 Node.js（≥22.19）的机器上执行 `npx skills add heygen-com/hyperframes` 把技能装进你的编码智能体，然后直接让它「用 HyperFrames 做一个 15 秒的标题动画视频」；不想写代码就打开 https://hyperframes.studio/agent 用免费账号在浏览器里试。"
+    },
+    {
+      "rank": 3,
+      "fullName": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": 349084,
+      "starsToday": 1313,
+      "forks": 29652,
+      "topics": [],
+      "what": "作者日常使用的编码智能体技能包（skills），以 Markdown 指令文件形式分发，强调小而可改、可组合、不绑定特定模型；核心是 `/grill-me` 与 `/grill-with-docs` 这类「拷问式」技能，让智能体在动手前先反问需求细节，再配合共享词汇表、领域建模、工单分诊等技能，把 vibe coding 拉回真实工程流程。",
+      "help": "适合已经在用 Claude Code、Codex、GitHub Copilot、Gemini CLI 等智能体写代码，但常遇到「做出来的东西不是我要的」「输出又长又啰嗦」问题的工程师；技能文件可直接改造成自己的版本。",
+      "how": "以 Claude Code 为例执行 `claude plugin install mattpocock-skills@claude-plugins-official`（Codex 用 `codex plugin marketplace add mattpocock/skills` 再 `codex plugin add mattpocock-skills@mattpocock`），然后在仓库里运行一次 `/setup-matt-pocock-skills` 回答工单系统与标签偏好，之后对任意改动先跑 `/grill-me`。"
+    },
+    {
+      "rank": 4,
+      "fullName": "horizon-rust/horizon",
+      "url": "https://github.com/horizon-rust/horizon",
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "language": "Rust",
+      "stars": 14532,
+      "starsToday": 1040,
+      "forks": 2584,
+      "topics": [],
+      "what": "用 Rust 从零重写的 Minecraft Java Edition 26.3 客户端与专用服务器，能直接打开现有存档、连接原版与 Horizon 服务器，支持生存/创造/硬核、多人联机与邀请码共享世界；自带模组系统与光影包，并扩展了 1024 区块视距、HDR、手柄支持、动态光照等原版没有的能力。",
+      "help": "适合想要更高帧率、更低内存占用和更快启动速度的 Minecraft 玩家与服主，以及想研究「用 Rust 重写大型游戏客户端」架构的开发者；README 强调必须自备正版 Minecraft Java Edition 26.3，且 Horizon 不附带任何游戏文件。",
+      "how": "先确认已购买并安装过 Minecraft Java Edition 26.3，再从 https://playhorizon.dev/download 或仓库 Releases 下载对应平台（Windows x64/ARM64、macOS 12+、Linux x86-64）的 Horizon 启动器，安装后登录即可打开现有存档；想从源码构建则参考 `docs/native-client.md` 的 Build guide。"
+    },
+    {
+      "rank": 5,
+      "fullName": "danieldaeschle/rusty-teams",
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "description": "A fast, native Microsoft Teams chat client.",
+      "language": "Rust",
+      "stars": 2293,
+      "starsToday": 830,
+      "forks": 267,
+      "topics": [],
+      "what": "用 Rust 写的原生 Microsoft Teams 桌面客户端，复用 Teams 网页版同一套 Web API，启动时先读本地缓存再通过 Teams 实时 socket 同步；支持聊天与频道、消息编辑/表情/定时发送、离线全文搜索、Outlook 与 Google 日历合并，并内置一个默认关闭的本地 MCP（模型上下文协议）服务器，让 Claude Code、Codex、Cursor 等智能体读取你授权的聊天并给出回复建议（由你确认发送）。",
+      "help": "适合嫌官方 Teams 客户端吃内存、想用原生轻量客户端办公的 Windows/Linux/macOS 用户，以及想把工作聊天接入编码智能体的开发者；README 提醒这是非官方项目，通话与会议功能仍不稳定，重要会议建议保留官方客户端。",
+      "how": "从仓库 Releases 下载对应平台安装包（Windows .exe、Linux 的 tar.gz/AppImage/deb/rpm/Flatpak、macOS .app），安装后用工作账号登录即可；想接智能体就在设置里打开 MCP 开关，再用一键配置接入 Claude Code 或 Codex CLI。"
+    },
+    {
+      "rank": 6,
+      "fullName": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "stars": 9572,
+      "starsToday": 621,
+      "forks": 1229,
+      "topics": [],
+      "what": "OpenAI Codex 的插件示例合集：每个插件放在 `plugins/<name>/` 下，必须有 `.codex-plugin/plugin.json` 清单，并可附带 `skills/`、`.app.json`、`.mcp.json`、`agents/`、`commands/`、`hooks.json` 等配套文件；默认插件市场清单在 `.agents/plugins/marketplace.json`，API Key 登录用户另有 `api_marketplace.json`。",
+      "help": "适合想给 Codex 扩展能力、或想照着官方范例写自己插件的开发者；仓库里 figma、notion、build-ios-apps、build-macos-apps、build-web-apps、expo、netlify、remotion、google-slides 等示例覆盖了设计、知识管理、移动端与 Web 开发、部署等常见场景。",
+      "how": "先 `git clone` 仓库，挑一个最接近你需求的示例（比如 `plugins/build-web-apps`）通读它的 `plugin.json` 与 `skills/` 目录结构，然后复制该目录改名为自己的插件、改清单里的名称与描述，再按 `.agents/plugins/marketplace.json` 的格式注册到本地市场测试。"
+    },
+    {
+      "rank": 7,
+      "fullName": "Zaneris/passenger",
+      "url": "https://github.com/Zaneris/passenger",
+      "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+      "language": "C#",
+      "stars": 1703,
+      "starsToday": 521,
+      "forks": 124,
+      "topics": [],
+      "what": "基于 Avalonia（跨平台 .NET UI 框架）构建的开源 C#/.NET 集成开发环境，内置 Roslyn（C# 编译器平台）驱动的编辑器、带 Hot Reload（热重载）的调试器、CPU 与内存分析器、数据库面板 DB Deck、Avalonia/WPF/MAUI 的 XAML 实时预览，以及一个让 Claude Code、Codex、Copilot 等智能体驱动 IDE 完成构建、测试、调试与性能分析的 MCP 服务器；基于 .NET 11，支持 C# 15。",
+      "help": "适合在 Windows/macOS/Linux 上做 .NET 开发、又不想为调试器与性能分析器付费买商业 IDE 的开发者，尤其是 macOS 用户在 Visual Studio for Mac 退役后的替代选择；README 说明 MIT 许可、无账号、无遥测。",
+      "how": "从 https://passenger-ide.net/#download 下载对应平台安装包并打开一个现有 .NET 项目，先跑一次调试体验「Step Back」回溯调用栈；想接智能体则在 IDE 里启用 MCP 服务器，再按文档把 Claude Code 或 Codex 指向它。"
+    },
+    {
+      "rank": 8,
+      "fullName": "jamwithai/production-agentic-rag-course",
+      "url": "https://github.com/jamwithai/production-agentic-rag-course",
+      "description": "",
+      "language": "Python",
+      "stars": 10718,
+      "starsToday": 170,
+      "forks": 2336,
+      "topics": [],
+      "what": "一门按周推进的实战课程，用「arXiv 论文策展助手」这个项目带你从零搭出生产级 RAG（检索增强生成）系统：第 1 周用 Docker、FastAPI、PostgreSQL、OpenSearch、Airflow 搭基础设施，第 2 周做论文抓取与解析管道，第 3 周上 BM25 关键词检索，第 4 周做分块与混合检索，第 5 周接本地大模型与流式响应，第 6 周加 Langfuse 追踪与 Redis 缓存，第 7 周用 LangGraph 做带文档评分、查询改写与越界防护的 Agentic RAG 并接 Telegram 机器人。",
+      "help": "适合想系统掌握 RAG 工程实践、而不是只看概念教程的 AI 工程师和转行者；README 强调先打好关键词检索地基再叠加向量检索，这是它区别于多数教程的地方。",
+      "how": "准备 Docker Desktop、Python 3.12+、uv 包管理器和 8GB 以上内存，然后 `git clone` 仓库、`cp .env.example .env`（补上 Jina embeddings 与 Langfuse 的免费 Key）、`uv sync`、`docker compose up --build -d`，最后 `curl http://localhost:8000/api/v1/health` 验证服务起来；想从某一周开始可用 `git clone --branch week3.0` 拉对应版本。"
+    },
+    {
+      "rank": 9,
+      "fullName": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "stars": 70774,
+      "starsToday": 160,
+      "forks": 6998,
+      "topics": [],
+      "what": "一份围绕 Claude Code 的实践知识库，按功能点整理成表格：子智能体（`.claude/agents/`）、自定义命令、技能（`.claude/skills/`）、工作流编排、Hooks（钩子）、MCP 服务器、插件、设置与权限、状态栏、记忆（CLAUDE.md 与 rules 目录）、检查点、会话恢复、上下文窗口管理等，每项都给出文件位置、最佳实践文档与仓库内的实际实现示例。",
+      "help": "适合正在用 Claude Code 但只用过基础对话的开发者，用来搞清楚「哪些能力该放在哪个文件里」以及如何把智能体配置成团队可复用的工程规范；也适合作为团队内部推行 AI 编码规范的参考底稿。",
+      "how": "先读 README 的「How to Use」章节，然后 `git clone` 仓库，把 `.claude/` 目录下的 `agents/`、`commands/`、`skills/`、`settings.json` 复制到自己的项目里作为起点，对照 `best-practice/` 下的文档逐项调整成自己的规则。"
+    },
+    {
+      "rank": 10,
+      "fullName": "aquasecurity/trivy",
+      "url": "https://github.com/aquasecurity/trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "language": "Go",
+      "stars": 40327,
+      "starsToday": 77,
+      "forks": 1052,
+      "topics": [],
+      "what": "一个用 Go 写的综合安全扫描器，把「扫描目标」和「扫描器」解耦：目标包括容器镜像、文件系统、远程 Git 仓库、虚拟机镜像和 Kubernetes 集群，扫描器可查操作系统包与依赖的 SBOM（软件物料清单）、已知 CVE 漏洞、IaC 配置错误、敏感信息与密钥、软件许可证，并可与 GitHub Actions、Kubernetes Operator、VS Code 插件集成。",
+      "help": "适合需要在 CI 流水线或本地快速做依赖漏洞与配置安全检查的开发者、DevOps 与安全工程师；单二进制、无需额外数据库即可上手，是容器镜像扫描的常见默认选择。",
+      "how": "用 `brew install trivy` 或 `docker run aquasec/trivy` 安装，然后对本地项目跑 `trivy fs --scanners vuln,secret,misconfig myproject/`，或对镜像跑 `trivy image python:3.4-alpine`，看输出里的漏洞与配置问题清单。"
+    },
+    {
+      "rank": 11,
+      "fullName": "gofiber/fiber",
+      "url": "https://github.com/gofiber/fiber",
+      "description": "⚡️ Express inspired web framework written in Go",
+      "language": "Go",
+      "stars": 40508,
+      "starsToday": 27,
+      "forks": 2291,
+      "topics": [],
+      "what": "受 Express（Node.js 的 Web 框架）启发的 Go Web 框架，底层构建在 fasthttp（Go 的高性能 HTTP 引擎）之上，主打零内存分配与低内存占用；提供路由、静态文件服务、中间件与 Next 链式处理、模板引擎、WebSocket 与 Socket.io 支持，当前主线为 v3。",
+      "help": "适合想用 Go 快速写 HTTP 服务、又希望保留 Express 式路由与中间件手感的后端开发者；README 提醒由于零分配设计，从 `fiber.Ctx` 取到的值会在请求间复用，不能在处理函数外持有引用。",
+      "how": "确认 Go 版本 ≥1.26，新建目录后执行 `go mod init github.com/your/repo` 与 `go get -u github.com/gofiber/fiber/v3`，把 README 里的 Hello World 示例存成 `main.go` 并 `go run main.go`，浏览器访问 `http://localhost:3000`；从 v2 升级可用 `go install github.com/gofiber/cli/fiber@latest` 后执行 `fiber migrate --to v3`。"
+    },
+    {
+      "rank": 12,
+      "fullName": "vllm-project/vllm-ascend",
+      "url": "https://github.com/vllm-project/vllm-ascend",
+      "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+      "language": "Python",
+      "stars": 3305,
+      "starsToday": 6,
+      "forks": 3050,
+      "topics": [],
+      "what": "vLLM 社区维护的华为昇腾 NPU 硬件插件，按「硬件可插拔」RFC 的设计把昇腾后端与 vLLM 解耦，让 Transformer 类模型、MoE（混合专家）模型、Embedding 模型和多模态大模型能在昇腾 NPU 上跑推理，并支持大规模专家并行（EP）部署。",
+      "help": "适合手上有昇腾 NPU 服务器、想用 vLLM 做模型推理部署的工程师，以及需要参考「如何为 vLLM 写硬件插件」的开发者；README 建议先查 Support Matrix 确认模型与特性支持情况。",
+      "how": "先对照 https://docs.vllm.ai/projects/ascend/en/latest/user_guide/support_matrix/ 确认你的昇腾卡与目标模型在支持列表内，然后按对应版本的官方指南（当前为 v0.30.0.post2）安装插件并启动 vLLM 服务；想深入架构可先读社区维护的 DeepWiki 页面。"
+    }
+  ],
+  "highlights": [
+    {
+      "repo": "mattpocock/skills",
+      "title": "把「先问清楚再动手」变成可安装的智能体技能",
+      "why": "作者把日常在 Claude Code、Codex 里用的技能直接开源，安装只需一条插件命令，且技能文件是纯 Markdown、可随意改；它针对的是智能体最常见的两个失败模式——需求没对齐和输出啰嗦，属于当下 Agent 工程里最缺的「流程层」实践。",
+      "value": "能立刻改善你和编码智能体的协作质量：用 `/grill-me` 在动手前把需求问透，用共享词汇表减少来回解释，且不绑定任何模型或厂商。",
+      "how": "执行 `claude plugin install mattpocock-skills@claude-plugins-official`（或 Codex/Copilot 的对应命令），在项目里跑一次 `/setup-matt-pocock-skills`，然后对下一个改动先运行 `/grill-me`，对比一下它问出的问题和最终产出。"
+    },
+    {
+      "repo": "jamwithai/production-agentic-rag-course",
+      "title": "一条从 BM25 到 Agentic RAG 的完整工程路径",
+      "why": "多数 RAG 教程直接跳到向量检索，这门课反过来先搭 OpenSearch 关键词检索地基，再叠加分块与混合检索，最后用 LangGraph 做带文档评分、查询改写和越界防护的智能体检索，每周都有独立 release 分支可对照，工程完整度少见。",
+      "value": "一次跑通就能拿到一套可复用的生产级 RAG 架构模板（FastAPI + OpenSearch + Airflow + Langfuse + Redis + Telegram），并理解每一步为什么这么设计。",
+      "how": "今天先完成 Quick Start 五步：`git clone`、`cp .env.example .env` 补上 Jina 与 Langfuse 免费 Key、`uv sync`、`docker compose up --build -d`、`curl http://localhost:8000/api/v1/health`，确认服务起来后再按周推进。"
+    },
+    {
+      "repo": "openai/plugins",
+      "title": "Codex 插件体系的官方范例库",
+      "why": "插件是 Codex 扩展能力的核心机制，但官方文档偏概念；这个仓库直接给出 figma、notion、build-web-apps、expo、remotion 等真实插件的目录结构与清单文件，等于一份可照抄的工程模板。",
+      "value": "能让你在半小时内看懂「一个 Codex 插件由哪些文件组成」，并基于现成示例改出自己的插件，把团队内部流程封装成可分发的能力包。",
+      "how": "`git clone` 后打开 `plugins/build-web-apps/`，对照 `.codex-plugin/plugin.json` 与 `skills/` 目录理解结构，然后复制该目录改名为自己的插件、修改清单字段，并按 `.agents/plugins/marketplace.json` 的格式注册到本地市场验证。"
+    },
+    {
+      "repo": "danieldaeschle/rusty-teams",
+      "title": "原生 Teams 客户端 + 本地 MCP 服务器",
+      "why": "用 Rust 重写办公客户端本身已是很好的性能案例，更值得关注的是它内置了默认关闭的本地 MCP 服务器，并支持一键接入 Claude Code、Codex、Cursor——这是「企业办公软件主动向智能体开放接口」的一个具体样本。",
+      "value": "既能在日常办公里换掉吃内存的官方客户端，又能作为研究「办公数据如何安全地交给智能体」的实操对象：智能体只读授权聊天、只提建议，发送动作始终由人确认。",
+      "how": "从 Releases 下载对应平台安装包并登录工作账号，先在设置里体验聊天与日历功能；随后到 Settings > MCP 打开本地服务器，用一键配置接入 Claude Code，让它读一条你授权的聊天并给出回复草稿。"
+    },
+    {
+      "repo": "Zaneris/passenger",
+      "title": "把调试器、性能分析器和智能体接口都塞进免费 IDE",
+      "why": "Step Back 回溯调试、Hot Reload、CPU/内存分析、数据库面板这些通常要付费 IDE 才有的能力，这里全部内置且 MIT 开源、无账号无遥测；同时它自带 MCP 服务器，让 Claude Code、Codex 能直接驱动 IDE 做构建、测试与调试，是「IDE 为智能体让路」的一个新方向。",
+      "value": "对 .NET 开发者是 macOS 上 Visual Studio for Mac 退役后的现实替代；对做 Agent 工程的人，则是一个「工具链如何暴露给智能体」的可研究样本。",
+      "how": "从 https://passenger-ide.net/#download 下载安装并打开一个现有 .NET 项目，先跑一次调试并点 Step Back 看调用栈回溯；再到设置里启用 MCP 服务器，把 Claude Code 或 Codex 指向它，让智能体帮你跑一次测试。"
+    }
+  ]
+}
