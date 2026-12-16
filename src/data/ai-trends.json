@@ -2,40 +2,40 @@
   "windows": [
     {
       "window": "week",
-      "rangeStart": "2026-12-09",
-      "rangeEnd": "2026-12-15",
-      "updatedAt": "2026-12-15T21:43:06+08:00",
+      "rangeStart": "2026-12-10",
+      "rangeEnd": "2026-12-16",
+      "updatedAt": "2026-12-16T21:48:38+08:00",
       "coverageCount": 6,
       "mode": "generated",
       "insights": [
         {
-          "title": "Agent 从演示走向可治理的生产工作流",
-          "summary": "本周信号显示，Agent 正从单次演示转向可审计、可回滚的生产流程：GitHub 将 Agent 产物挂到 Issue，Copilot 支持程序化工具调用与决策模型；开发者讨论用 Saga 回滚、worktree 隔离和上下文压缩控制长任务漂移。影响是团队开始把权限、状态与证据链纳入 Agent 设计，而非只比较模型分数。",
+          "title": "编程智能体从生成走向审查与合并",
+          "summary": "本周编程智能体的重心从写代码转向审查、修复与合并：Meesho 用 Codex 让 AI 清理低风险 PR 并标记高风险变更，GitHub 的 Agent Merge 自动修复阻塞项，Copilot 代码审查可按严重度过滤。但多篇讨论指出，代码产出增加后，瓶颈转移到评审、发布与实际使用，企业需要把人工判断保留在关键节点。",
           "sources": [
             {
-              "title": "Issue artifacts are now generally available",
-              "url": "https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/",
-              "publishedAt": "2026-12-12"
+              "title": "How Meesho lets AI clear low-risk pull requests",
+              "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+              "publishedAt": "2026-12-16"
             },
             {
-              "title": "Programmatic tool calling in GitHub Copilot",
-              "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
-              "publishedAt": "2026-12-12"
+              "title": "Agent Merge in the cloud adds review fixes and easier rollout",
+              "url": "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/",
+              "publishedAt": "2026-12-16"
             },
             {
-              "title": "Implementing the Saga Pattern for State Rollbacks in AI Agents",
-              "url": "https://dev.to/rahuldubey391/implementing-the-saga-pattern-for-state-rollbacks-in-ai-agents-4ghf",
-              "publishedAt": "2026-12-12"
+              "title": "AI Wrote More Code. The Work Did Not Move.",
+              "url": "https://neravlabs.medium.com/ai-wrote-more-code-the-work-did-not-move-83d49749bd28?source=rss------artificial_intelligence-5",
+              "publishedAt": "2026-12-16"
             }
           ]
         },
         {
-          "title": "办公与知识工作被 Agent 直接接管",
-          "summary": "Gemini 在 Gemini Live 中免费开放多语言智能体能力，可把摄像头或屏幕内容转为 Docs、Sheets，并支持持续会话与多任务委派；Claude 推出电子表格编辑 Beta，保留公式并支持逐项撤销；GitHub Copilot 也能直接处理 Word、Excel、PowerPoint。办公入口正从聊天框扩展到文档、表格和跨应用任务。",
+          "title": "智能体进入办公与桌面操作主流程",
+          "summary": "智能体开始直接操作办公与桌面环境：Skydive 让 ChatGPT 通过语音操控 Mac 完成剪辑与改 PPT，Claude 电子表格编辑保留公式并支持逐项撤销，GitHub Copilot 可处理 Word、Excel、PowerPoint 文件。与此同时，dotmail 让助手代收发邮件，Gemini 智能体支持持续会话与多任务委派，办公工作流正从问答转向可核查的代执行。",
           "sources": [
             {
-              "title": "Google 在 Gemini Live 推出免费智能体能力，覆盖 70+ 语言",
-              "url": "https://aihot.news/items/plh9wc09o6hvzwp09jqr0ga9h",
+              "title": "Meet Skydive",
+              "url": "https://openai.com/index/meet-skydive",
               "publishedAt": "2026-12-15"
             },
             {
@@ -51,23 +51,23 @@
           ]
         },
         {
-          "title": "垂直行业采用转向集成与验证",
-          "summary": "医疗、汽车与保险场景的讨论集中在模型之外的环节：医疗 AI 需要数据质量、系统集成与临床验证；Mazda 用 Astra 做汽车设计仿真；Ollive AI 用 Decisions API 标记违规并用 Codex 测试修复。行业采用正从“买模型”转向把 Agent 嵌入既有系统，并补齐验证、责任与人工判断。",
+          "title": "企业采用加速但治理与权限成门槛",
+          "summary": "企业侧信号显示，AI 使用在 2026 年继续扩张，智能体跨行业铺开，但落地瓶颈转向治理：Ollive AI 用 Decisions API 标记违规并测试修复，开发者强调智能体行动前需授权、凭据不应直接交给代理，规则文件也可能成为 CI 后门。行业讨论还指出，医疗等场景需要的不只是强模型，而是数据、集成、临床验证与安全。",
           "sources": [
             {
-              "title": "Why Healthcare AI Needs More Than a Powerful AI Model",
-              "url": "https://medium.com/@hello_3495/why-healthcare-ai-needs-more-than-a-powerful-ai-model-7336af9d32df?source=rss------artificial_intelligence-5",
-              "publishedAt": "2026-12-15"
-            },
-            {
-              "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-              "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-              "publishedAt": "2026-12-10"
+              "title": "AI use is accelerating. So is the gap between companies.",
+              "url": "https://openai.com/index/enterprise-ai-in-2027",
+              "publishedAt": "2026-12-16"
             },
             {
               "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
               "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
               "publishedAt": "2026-12-15"
+            },
+            {
+              "title": "Why AI Agents Need Permission Before They Can Take Action",
+              "url": "https://medium.com/@techowdy_llc/why-ai-agents-need-permission-before-taking-action-741e85d5205b?source=rss------artificial_intelligence-5",
+              "publishedAt": "2026-12-16"
             }
           ]
         }
