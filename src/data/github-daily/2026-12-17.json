@@ -1,0 +1,199 @@
+{
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17 21:27",
+  "mode": "analyzed",
+  "intro": "今日榜单由 Agent 技能与插件生态主导：Claude Code、Codex、Gemini 的技能包和插件市场集中上榜，同时安全扫描与原生桌面工具也在升温。",
+  "repos": [
+    {
+      "rank": 1,
+      "fullName": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 18652,
+      "starsToday": 1432,
+      "forks": 3194,
+      "topics": [],
+      "what": "面向红队（攻击方安全测试）的自主渗透 Agent：用 Docker Compose 拉起 LiteLLM（统一模型网关）、PostgreSQL、Neo4j（图数据库）、LangGraph（Agent 编排框架）和沙箱等本地服务，再进入终端 CLI，用 /plan、/mode red 等斜杠命令驱动 Agent 自动执行侦察与攻击流程，BloodHound、Sliver C2、Ghidra 等专项工具按需启动。",
+      "help": "适合做授权渗透测试、红队演练和安全教学的人，把多工具协同的攻击流程交给 Agent 编排；它需要 Docker 环境，且只应在你有授权的目标上使用。",
+      "how": "在 macOS/Linux/WSL2 执行 curl -fsSL https://decepticon.red/install | bash，然后依次运行 decepticon onboard（交互式配置模型供应商与 API Key）和 decepticon 启动核心栈并进入 CLI。"
+    },
+    {
+      "rank": 2,
+      "fullName": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": 350346,
+      "starsToday": 1341,
+      "forks": 29713,
+      "topics": [],
+      "what": "作者日常在 .agents 目录里使用的工程技能集合，以 Markdown 技能文件形式存在，可被 Claude Code、Codex、Copilot、Gemini CLI 等 Agent 加载；核心是 /grill-me 与 /grill-with-docs 这类先让 Agent 反问需求、再动手的“拷问式”技能，以及共享术语表来减少 Agent 啰嗦，设计上强调小而可组合、不接管流程。",
+      "help": "适合觉得编码 Agent 经常理解错需求、输出冗长、难以掌控流程的开发者，用轻量技能把“先对齐再写码”的工程习惯固化下来，而不是换成一套重型方法论。",
+      "how": "在 Claude Code 里执行 claude plugin install mattpocock-skills@claude-plugins-official（其他 Agent 用 npx skills@latest add mattpocock/skills -a <agent>），安装后在仓库里运行一次 /setup-matt-pocock-skills 配置 issue 跟踪器与文档目录。"
+    },
+    {
+      "rank": 3,
+      "fullName": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "stars": 72001,
+      "starsToday": 1270,
+      "forks": 7078,
+      "topics": [],
+      "what": "一份把 Claude Code 各项能力整理成“最佳实践 + 可运行实现”的对照仓库：按 Subagents、Commands、Skills、Hooks、MCP Servers、Plugins、Settings、Memory 等维度，给出对应文件位置（如 .claude/agents/、.claude/skills/<name>/SKILL.md、.mcp.json）以及配套的 best-practice 文档和 implementation 示例。",
+      "help": "适合正在系统学习 Claude Code 配置体系的开发者，把散落在官方文档里的概念落到具体目录结构和示例文件上，避免自己摸索每个配置文件该放哪、怎么写。",
+      "how": "克隆仓库后先读 How to Use 章节，再打开 best-practice/claude-skills.md 与 implementation/claude-skills-implementation.md 对照阅读，然后把 .claude/ 下的示例配置复制到自己项目里试跑。"
+    },
+    {
+      "rank": 4,
+      "fullName": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "stars": 10774,
+      "starsToday": 1238,
+      "forks": 1309,
+      "topics": [],
+      "what": "OpenAI 官方维护的 Codex 插件示例合集：每个插件放在 plugins/<name>/ 下，必须有 .codex-plugin/plugin.json 清单，并可附带 skills/、.mcp.json、agents/、commands/、hooks.json 等扩展面；默认插件市场清单在 .agents/plugins/marketplace.json，包含 figma、notion、build-ios-apps、build-web-apps、expo、netlify 等较完整的示例。",
+      "help": "适合想给 Codex 写插件或搭私有插件市场的开发者，直接照抄官方清单格式与目录约定，少踩插件结构不规范的坑。",
+      "how": "克隆仓库后打开 plugins/figma 或 plugins/build-web-apps 目录，对照 .codex-plugin/plugin.json 与 .mcp.json 理解插件结构，再复制一份改名成自己的插件并修改清单字段。"
+    },
+    {
+      "rank": 5,
+      "fullName": "danieldaeschle/rusty-teams",
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "description": "A fast, native Microsoft Teams chat client.",
+      "language": "Rust",
+      "stars": 2912,
+      "starsToday": 669,
+      "forks": 311,
+      "topics": [],
+      "what": "用 Rust 写的原生 Microsoft Teams 桌面客户端，跨 Windows/Linux/macOS：复用 Teams 网页版同一套 Web API，登录走系统浏览器或内嵌 WebView2，会话凭据留在浏览器配置里、Google 日历刷新令牌存入系统钥匙串；启动先读本地缓存再通过 Teams 实时 socket 同步，支持离线全文搜索、频道帖子、通话会议、日历，以及一个默认关闭的本地 MCP 服务器让 Agent 读取授权聊天并提议回复。",
+      "help": "适合嫌官方 Teams 客户端臃肿、想在 Linux 或 Mac 上用轻量原生客户端的人，也适合想研究桌面端如何接入 MCP 让编码 Agent 读取聊天上下文的开发者；通话功能 README 明确标注仍不稳定。",
+      "how": "从 Releases 下载对应平台安装包（macOS 可用 brew tap danieldaeschle/rusty-teams https://github.com/danieldaeschle/rusty-teams 后 brew install --cask danieldaeschle/rusty-teams/rusty-teams），启动后用工作账号登录，再进 Settings > MCP 打开本地 MCP 服务器做一次 Agent 接入测试。"
+    },
+    {
+      "rank": 6,
+      "fullName": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "stars": 339506,
+      "starsToday": 576,
+      "forks": 30229,
+      "topics": [],
+      "what": "一套给编码 Agent 的软件开发方法论，由一组可组合技能加初始引导指令构成：Agent 看到你在造东西时先不写代码，而是反问需求、分段确认规格，再产出细到“初级工程师也能照做”的实施计划，强调红绿 TDD、YAGNI、DRY，随后用子 Agent 驱动开发逐个任务执行并自检；技能自动触发，无需手动调用。",
+      "help": "适合希望 Agent 长时间自主工作又不偏离计划的开发者，把“先设计、再计划、再实现”的流程固化进 Agent，而不是每次靠口头叮嘱。",
+      "how": "在 Claude Code 里执行 /plugin install superpowers@claude-plugins-official（Cursor 用 /add-plugin superpowers，Gemini CLI 用 gemini extensions install https://github.com/obra/superpowers），然后在项目里直接描述你要做的功能，观察它先反问需求再出计划。"
+    },
+    {
+      "rank": 7,
+      "fullName": "gofiber/fiber",
+      "url": "https://github.com/gofiber/fiber",
+      "description": "⚡️ Express inspired web framework written in Go",
+      "language": "Go",
+      "stars": 40859,
+      "starsToday": 388,
+      "forks": 2245,
+      "topics": [],
+      "what": "受 Express 启发的 Go Web 框架，底层跑在 fasthttp 这个高性能 HTTP 引擎上，主打零内存分配与低内存占用；提供路由、静态文件、中间件与 Next 链式处理、模板引擎、WebSocket 与 Socket.io 支持，当前主线是 v3，要求 Go 1.26 及以上。",
+      "help": "适合想用 Go 快速写 HTTP 服务、又熟悉 Express 风格 API 的开发者，尤其是对吞吐和内存敏感的场景；注意 README 提醒 Ctx 返回值默认不可变且会被复用，不能跨请求持有引用。",
+      "how": "新建目录后执行 go mod init github.com/your/repo 和 go get -u github.com/gofiber/fiber/v3，把 README 里的 Hello World 示例存成 main.go 运行，访问 http://localhost:3000 验证；从 v2 迁移可用 fiber migrate --to v3。"
+    },
+    {
+      "rank": 8,
+      "fullName": "Zaneris/passenger",
+      "url": "https://github.com/Zaneris/passenger",
+      "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+      "language": "C#",
+      "stars": 2056,
+      "starsToday": 388,
+      "forks": 147,
+      "topics": [],
+      "what": "用 Avalonia 构建的开源 C#/.NET 跨平台 IDE，自带 Roslyn 驱动的编辑器、支持“回退调试”的调试器（程序运行即录制，可从任意断点往回走调用栈）、热重载、CPU 与内存剖析、数据库面板、Avalonia/WPF/MAUI 的 XAML 实时预览，以及一个让 Claude Code、Codex 等 MCP Agent 驱动构建、测试、调试与剖析的 MCP 服务器；基于 .NET 11，可读 C# 15。",
+      "help": "适合在 macOS/Linux 上缺少完整 .NET IDE 的开发者，以及想把 IDE 能力开放给编码 Agent 的团队；MIT 许可、无账号无遥测，默认键位沿用 Visual Studio。",
+      "how": "从 passenger-ide.net 下载对应平台安装包（或按 README 的 Building 章节自行构建），打开一个现有 .NET 项目，先试一次断点调试并点 Step Back 回退，再在设置里启用 MCP 服务器让编码 Agent 接入。"
+    },
+    {
+      "rank": 9,
+      "fullName": "aquasecurity/trivy",
+      "url": "https://github.com/aquasecurity/trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "language": "Go",
+      "stars": 40687,
+      "starsToday": 366,
+      "forks": 1076,
+      "topics": [],
+      "what": "Go 写的综合安全扫描器，把“扫描目标”和“扫描器”解耦：目标包括容器镜像、文件系统、远程 Git 仓库、虚拟机镜像和 Kubernetes；扫描器覆盖依赖与 SBOM（软件物料清单）、已知 CVE 漏洞、IaC 配置错误、敏感信息与密钥、软件许可证。",
+      "help": "适合在 CI/CD 或本地做供应链与配置安全自查的团队，一条命令就能扫镜像或代码目录；也能通过 GitHub Actions、Kubernetes Operator、VS Code 插件集成进现有流程。",
+      "how": "执行 brew install trivy 或 docker run aquasec/trivy，然后跑 trivy image python:3.4-alpine 扫一个镜像，或 trivy fs --scanners vuln,secret,misconfig myproject/ 扫本地项目目录。"
+    },
+    {
+      "rank": 10,
+      "fullName": "commaai/openpilot",
+      "url": "https://github.com/commaai/openpilot",
+      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "language": "Python",
+      "stars": 64976,
+      "starsToday": 359,
+      "forks": 11559,
+      "topics": [],
+      "what": "comma.ai 开源的机器人操作系统，当前用于升级 325+ 款车型的驾驶辅助系统：代码跑在 comma 设备上，通过 car harness 接入车辆总线，安全模型用 C 写在 opendbc 与 panda 中，并遵循 ISO26262 指南，配有软件在环与硬件在环测试；提供 release、staging、nightly 等预构建分支。",
+      "help": "适合做自动驾驶/机器人研究、想参与开源驾驶辅助开发的工程师；普通用户需要购买 comma four 设备、对应车型和线束才能实车使用，其他硬件可跑但非即插即用。",
+      "how": "先查 docs/CARS.md 确认自己的车型在支持列表内，再在 comma 设备安装流程里填入 openpilot.comma.ai 安装 release 分支；纯开发可先执行 bash <(curl -fsSL openpilot.comma.ai) 并阅读 docs/CONTRIBUTING.md。"
+    },
+    {
+      "rank": 11,
+      "fullName": "google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "language": "Python",
+      "stars": 5694,
+      "starsToday": 242,
+      "forks": 630,
+      "topics": [],
+      "what": "Google 官方维护的 Gemini API 技能库，用轻量技能文件给编码 Agent 补上模型训练之后才出现的 API 知识：包含 gemini-api-dev（文本、多轮、流式、函数调用、结构化输出、图像/音乐/语音生成、Deep Research 等，覆盖 Python 与 TypeScript SDK）、gemini-api-cli、gemini-embeddings-rag（向量与 File Search 检索）、gemini-live-api-dev（WebRTC/WebSocket 实时音视频）、gemini-omni-flash-api 与 genie-4-live-world。",
+      "help": "适合用 Gemini API 开发应用的工程师，解决 Agent 写出的 Gemini 代码过时、不遵循最新最佳实践的问题；README 给出的评测是接入后正确率在 Gemini 3 Flash 上达 87%、3.1 Pro 上达 96%。",
+      "how": "执行 npx skills add google-gemini/gemini-skills --skill gemini-api-dev 安装到你的编码 Agent（Claude Code 用 /plugin marketplace add google-gemini/gemini-skills 后 /plugin install gemini-skills@gemini-skills），然后让 Agent 生成一段调用 Gemini API 的代码验证效果。"
+    }
+  ],
+  "highlights": [
+    {
+      "repo": "obra/superpowers",
+      "title": "把“先设计再写码”固化成 Agent 技能",
+      "why": "33 万星且仍在增长，README 明确列出 Claude Code、Codex、Cursor、Gemini CLI 等十余种 Agent 的安装方式，说明它已从个人技巧变成跨工具的事实标准；它反对 GSD/BMAD/Spec-Kit 这类接管流程的重型方案，主张小而可组合的技能自动触发。",
+      "value": "能直接改善 Agent 自主开发时跑偏、不测试、计划粗糙的问题，是理解“Agent 工程方法论”最省事的入口，也适合拆解成小白教程讲清技能触发机制。",
+      "how": "在 Claude Code 执行 /plugin install superpowers@claude-plugins-official，然后对一个真实小需求发起对话，记录它反问需求、出规格、出计划、子 Agent 执行的全过程。"
+    },
+    {
+      "repo": "mattpocock/skills",
+      "title": "30 秒装上的工程师日常技能包",
+      "why": "作者明确说这是自己每天用的技能而非 vibe coding，安装方式覆盖 Claude Code 插件市场、Codex、Copilot、Gemini CLI 和通用 npx skills，且强调可手动改、可组合；/grill-me 是其中最受欢迎的技能。",
+      "value": "提供一套可直接抄的“需求对齐 + 共享术语表”实践，读者可以把它改造成自己的技能，也是做 Agent 技能教程的现成素材。",
+      "how": "装好后在任意仓库运行一次 /setup-matt-pocock-skills，然后对一个小改动先跑 /grill-with-docs，对比它和直接让 Agent 写代码的差异。"
+    },
+    {
+      "repo": "google-gemini/gemini-skills",
+      "title": "官方技能库 + 可量化的效果评测",
+      "why": "这是少见的带评测数据的技能仓库：README 给出接入前后生成正确 API 代码的比例（87% / 96%），并覆盖 RAG、实时音视频、视频生成等具体场景，说明技能正在成为模型厂商补齐知识缺口的标准手段。",
+      "value": "既能直接提升 Gemini 开发效率，也提供了一个“技能如何影响 Agent 输出质量”的实测样本，适合做评测类内容。",
+      "how": "执行 npx skills add google-gemini/gemini-skills --skill gemini-embeddings-rag，让 Agent 搭一个最小检索问答，再对比不装技能时的输出差异。"
+    },
+    {
+      "repo": "openai/plugins",
+      "title": "Codex 插件市场的官方样板间",
+      "why": "OpenAI 把插件清单格式、marketplace.json 组织方式和 figma/notion/build-web-apps 等完整示例一次性公开，是 Codex 插件生态刚起步时最权威的结构参考。",
+      "value": "想给 Codex 写插件、或搭团队私有插件市场的人可以照抄目录约定，避免清单字段和扩展面放错位置。",
+      "how": "克隆后打开 plugins/build-web-apps，逐行读 .codex-plugin/plugin.json 与 .mcp.json，再复制一份改名成自己的插件跑通加载。"
+    },
+    {
+      "repo": "Zaneris/passenger",
+      "title": "把 IDE 能力开放给编码 Agent 的 .NET 开源 IDE",
+      "why": "MIT 许可、无账号无遥测，却内置回退调试、热重载、CPU/内存剖析和数据库面板，并自带 MCP 服务器让 Claude Code、Codex 等 Agent 直接驱动构建、测试与调试，这在开源 IDE 里很少见。",
+      "value": "对 macOS/Linux 上的 .NET 开发者是 Visual Studio for Mac 退役后的替代选项，也是研究“Agent 如何操作 IDE”的现成案例。",
+      "how": "下载安装后打开一个现有 .NET 项目，先做一次断点调试并点 Step Back 体验回退，再在设置里开启 MCP 服务器，让编码 Agent 接入并跑一次测试。"
+    }
+  ]
+}
