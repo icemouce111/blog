@@ -3,40 +3,35 @@
     {
       "window": "week",
       "rangeStart": "2026-12-12",
-      "rangeEnd": "2026-12-17",
-      "updatedAt": "2026-12-17T21:50:05+08:00",
-      "coverageCount": 6,
+      "rangeEnd": "2026-12-18",
+      "updatedAt": "2026-12-18T21:44:43+08:00",
+      "coverageCount": 7,
       "mode": "generated",
       "insights": [
         {
-          "title": "编程智能体从写代码转向接管评审与合并",
-          "summary": "本周 GitHub Copilot 将代码扫描告警批量指派给 agentic autofix，Agent Merge 自动修复阻塞合并的问题，Claude Code 的 /ship 命令可自动提交、开 PR 并跟进最长七天；Meesho 用 Codex 让 AI 清理低风险 PR、高风险转人工。应用层重心从生成代码转向审查、修复与合并闭环，但研究也指出产出增加后仍卡在评审与发布环节。",
+          "title": "编码智能体从写代码转向交付闭环",
+          "summary": "本周编码智能体开始接管提交、PR、审查修复与合并跟进，GitHub 也把代码扫描告警批量交给自动修复。但多份材料指出，提交量暴涨并未同步转化为上线软件，瓶颈转到审查、发布与真实使用，团队需要把智能体嵌入交付链路而非只追求生成量。",
           "sources": [
-            {
-              "title": "Assign code scanning alerts to agentic autofix via REST API",
-              "url": "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/",
-              "publishedAt": "2026-12-17"
-            },
-            {
-              "title": "Agent Merge in the cloud adds review fixes and easier rollout",
-              "url": "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/",
-              "publishedAt": "2026-12-16"
-            },
             {
               "title": "Claude Code 推出 /ship 命令，自动提交、开 PR 并跟进最长七天",
               "url": "https://aihot.news/items/tepa6oak2kf41it4hgeo3zr4y",
               "publishedAt": "2026-12-17"
             },
             {
-              "title": "How Meesho lets AI clear low-risk pull requests",
-              "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-              "publishedAt": "2026-12-16"
+              "title": "Assign code scanning alerts to agentic autofix via REST API",
+              "url": "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/",
+              "publishedAt": "2026-12-17"
+            },
+            {
+              "title": "提交暴涨 240%，发布只多 30%：谁在生产没人交付的代码？",
+              "url": "https://www.cnblogs.com/codigger/p/24010621",
+              "publishedAt": "2026-12-18"
             }
           ]
         },
         {
-          "title": "桌面与个人智能体进入语音操控和代办阶段",
-          "summary": "OpenAI 的 Skydive 让 ChatGPT 实时看并操作 Mac，实测仅靠语音完成剪辑、改 PPT 与多 Agent 协同；ChatGPT dotmail 向 Plus 用户开放，dot 可用用户邮箱收发邮件并代处理任务，但需许可或事先指示。Google 在 Gemini 推出持续会话、多任务委派与免费智能体能力，个人助理从问答转向跨应用执行。",
+          "title": "桌面与个人代理进入日常办公操作",
+          "summary": "Skydive 让 ChatGPT 实时看屏并操作 Mac，实测可语音完成剪辑、改 PPT 与多 Agent 协同；Gemini 智能体以持续会话、多任务委派和后台代办推进，dotmail 则让 dot 代收发邮件。个人代理正从问答走向跨应用执行，但权限、额度与人工接手仍是落地关键。",
           "sources": [
             {
               "title": "Meet Skydive",
@@ -49,45 +44,40 @@
               "publishedAt": "2026-12-17"
             },
             {
-              "title": "ChatGPT dotmail 向 Plus 用户开放，dot 可收发邮件代你处理任务",
-              "url": "https://aihot.news/items/ao74grk99lajqn93fjqds0ape",
-              "publishedAt": "2026-12-16"
-            },
-            {
               "title": "Gemini 智能体功能上线：持续会话、多任务委派与免费 Gemini Live 更新",
               "url": "https://aihot.news/items/q9n0abof5x8p52jx77ixuaccb",
               "publishedAt": "2026-12-15"
+            },
+            {
+              "title": "ChatGPT dotmail 向 Plus 用户开放，dot 可收发邮件代你处理任务",
+              "url": "https://aihot.news/items/ao74grk99lajqn93fjqds0ape",
+              "publishedAt": "2026-12-16"
             }
           ]
         },
         {
-          "title": "企业采用加速但治理与权限成为落地前提",
-          "summary": "OpenAI 称 2026 年企业 AI 使用量翻倍以上、智能体扩散到各行业，同时企业间差距拉大；Brex 在应用安全中用 Daybreak 排序告警，Deutsche Telekom 把实时翻译嵌入通话。与此同时，社区讨论强调智能体行动前需授权、凭据不应交给智能体，小团队也开始补 AI 治理登记，落地瓶颈从能力转向权限与合规。",
+          "title": "企业采用转向受控执行与安全审查",
+          "summary": "企业案例显示，AI 正进入安全审查、代码评审与实时翻译等核心流程，但采用差距在扩大。与此同时，多智能体投票可能放大共识错误，提示注入与凭证泄露风险上升，GitLab 也因社区反对撤回向智能体隐藏消息的做法，治理与权限设计成为规模化前提。",
           "sources": [
-            {
-              "title": "AI use is accelerating. So is the gap between companies.",
-              "url": "https://openai.com/index/enterprise-ai-in-2027",
-              "publishedAt": "2026-12-16"
-            },
             {
               "title": "How Brex is testing Daybreak to speed up security reviews",
               "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
               "publishedAt": "2026-12-17"
             },
             {
-              "title": "How Deutsche Telekom turns conversation into connection",
-              "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+              "title": "How Meesho lets AI clear low-risk pull requests",
+              "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
               "publishedAt": "2026-12-16"
             },
             {
-              "title": "Why AI Agents Need Permission Before They Can Take Action",
-              "url": "https://medium.com/@techowdy_llc/why-ai-agents-need-permission-before-taking-action-741e85d5205b?source=rss------artificial_intelligence-5",
+              "title": "AI use is accelerating. So is the gap between companies.",
+              "url": "https://openai.com/index/enterprise-ai-in-2027",
               "publishedAt": "2026-12-16"
             },
             {
-              "title": "AI Governance for Small Teams: A Register, New EU AI Act Dates and a 45-Day Plan",
-              "url": "https://medium.com/@expertboy1993/ai-governance-for-small-teams-a-register-new-eu-ai-act-dates-and-a-45-day-plan-b5b0270f65f8?source=rss------artificial_intelligence-5",
-              "publishedAt": "2026-12-17"
+              "title": "GitLab backs off from hidden messages to AI agents after online pushback",
+              "url": "https://dev.to/hafidzdev/gitlab-backs-off-from-hidden-messages-to-ai-agents-after-online-pushback-85g",
+              "publishedAt": "2026-12-18"
             }
           ]
         }
