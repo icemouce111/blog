@@ -1,16 +1,16 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "collection": {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "searches": 2,
     "searchFailures": 0,
-    "discovered": 2,
+    "discovered": 0,
     "pagesChecked": 10,
     "pageFailures": 7,
-    "verified": 2,
+    "verified": 1,
     "directoriesChecked": 1,
-    "modelStatus": "no-verified-results",
+    "modelStatus": "completed",
     "discoveryFingerprint": "469404ab43bd470a06012d23222d209533604aaf8d4a87f4d944743f78434b54",
     "channels": {},
     "reviewQueue": [
@@ -767,7 +767,7 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "discoveredAt": "2026-12-03",
       "pendingReason": "本次未能读取官方细则，待重新核实",
       "checkNote": "本次未读到完整官方页面，保留上次核验日期"
@@ -1124,7 +1124,7 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "discoveredAt": "2026-11-19",
       "pendingReason": "本次未能读取官方细则，待重新核实",
       "checkNote": "本次未读到完整官方页面，保留上次核验日期"
@@ -1175,7 +1175,7 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "discoveredAt": "2026-12-06",
       "pendingReason": "本次未能读取官方细则，待重新核实",
       "checkNote": "本次未读到完整官方页面，保留上次核验日期"
@@ -1328,7 +1328,7 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-19",
       "discoveredAt": "2026-11-17",
       "pendingReason": "本次未能读取官方细则，待重新核实",
       "checkNote": "本次未读到完整官方页面，保留上次核验日期"
@@ -1455,7 +1455,7 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-19",
       "discoveredAt": "2026-11-17",
       "pendingReason": "本次未能读取官方细则，待重新核实",
       "checkNote": "本次未读到完整官方页面，保留上次核验日期"
@@ -1708,7 +1708,7 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-19",
       "discoveredAt": "2026-11-17",
       "pendingReason": "本次未能读取官方细则，待重新核实",
       "checkNote": "本次未读到完整官方页面，保留上次核验日期"
@@ -2254,7 +2254,7 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-19",
       "discoveredAt": "2026-11-17",
       "pendingReason": "本次未能读取官方细则，待重新核实",
       "checkNote": "本次未读到完整官方页面，保留上次核验日期"
@@ -2493,18 +2493,18 @@
         "credits"
       ],
       "reward": "非现金：提供免费AKOOL套餐与每月积分，另有曝光、早期功能等权益；未承诺固定现金报酬，付费合作可能受邀但非保证。",
-      "requirements": "未说明粉丝下限，各平台受众规模均可申请；需提交社交链接、受众规模与近期作品样本，说明创作兴趣及AKOOL用途；需定期用AKOOL创作、分享原创内容、提供反馈并参与社区；申请逐案审核，不要求独家。",
+      "requirements": "不限粉丝规模，欢迎任何AI内容创作者申请；需提交社交链接、总受众规模、近期作品样本及创作兴趣；需定期使用AKOOL创作、分享原创内容、提供反馈并参与社区；申请逐案审核，无排他要求。",
       "deadline": null,
       "deadlineKind": "rolling",
       "deadlineText": "未列截止日期，申请按滚动方式逐案审核",
-      "fitStage": "now",
-      "fit": "与AI短视频、工具测评、制作拆解和个人IP主线高度契合；官方明确各受众规模均可申请，不要求独家，适合当前阶段尝试；但需持续用AKOOL创作并提交作品样本，审核结果不确定，不能保证每周5—10小时一定完成。",
+      "fitStage": "apply",
+      "fit": "与AI短视频、工具测评、制作拆解和个人IP主线高度契合；不限粉丝规模，适合当前阶段申请；但权益以积分和曝光为主，无固定现金，且需持续创作与反馈，每周5—10小时能否满足需自行评估。",
       "minFollowers": null,
-      "priority": 82,
+      "priority": 78,
       "verification": "official",
-      "verifiedAt": "2026-12-17",
-      "checkedAt": "2026-12-17",
-      "sourceHash": "2c60b36a2e3df672226b7e330681774fc10beeb0a6287d680f952d1ce84971e1"
+      "verifiedAt": "2026-12-19",
+      "checkedAt": "2026-12-19",
+      "sourceHash": "37b86e1bdfa64108ccd0dc362313290c9be7ad6e1cae177b221efac0f1640ed6"
     },
     {
       "id": "discovered-88439037f561",
