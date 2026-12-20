@@ -1,11 +1,11 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-20",
   "collection": {
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "searches": 2,
     "searchFailures": 0,
-    "discovered": 0,
+    "discovered": 1,
     "pagesChecked": 10,
     "pageFailures": 7,
     "verified": 1,
@@ -767,7 +767,7 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "discoveredAt": "2026-12-03",
       "pendingReason": "本次未能读取官方细则，待重新核实",
       "checkNote": "本次未读到完整官方页面，保留上次核验日期"
@@ -1104,6 +1104,31 @@
       "pendingReason": "新发现，尚未完成官方身份与活动细则核验"
     },
     {
+      "id": "discovered-4a0342b1c33d",
+      "title": "AI 影像创作大赛 · 学员内部赛 | NiaoNiao × TapNow",
+      "discoverySummary": "页面介绍学员内部赛的现金和积分奖励、创作赛道及投稿要求；参赛身份和年份需核实。",
+      "discoveryEngine": "codex-web",
+      "organizer": "待核实",
+      "type": "新活动线索",
+      "url": "",
+      "sourceUrl": "https://niaoniaoaigc.com/contest",
+      "rewardTypes": [],
+      "reward": "奖励细则待核实",
+      "requirements": "参与门槛待核实",
+      "deadline": null,
+      "deadlineKind": "unknown",
+      "deadlineText": "截止时间待核实",
+      "fitStage": "apply",
+      "fit": "需核对是否适合起步阶段的AI内容创作",
+      "minFollowers": null,
+      "priority": 50,
+      "verification": "pending",
+      "verifiedAt": null,
+      "checkedAt": null,
+      "discoveredAt": "2026-12-20",
+      "pendingReason": "新发现，尚未完成官方身份与活动细则核验"
+    },
+    {
       "id": "discovered-5718058c98c9",
       "title": "AI创作活动",
       "discoverySummary": "",
@@ -1124,7 +1149,7 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "discoveredAt": "2026-11-19",
       "pendingReason": "本次未能读取官方细则，待重新核实",
       "checkNote": "本次未读到完整官方页面，保留上次核验日期"
@@ -1175,7 +1200,7 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "discoveredAt": "2026-12-06",
       "pendingReason": "本次未能读取官方细则，待重新核实",
       "checkNote": "本次未读到完整官方页面，保留上次核验日期"
@@ -1354,7 +1379,7 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-20",
       "discoveredAt": "2026-11-19",
       "pendingReason": "本次未能读取官方细则，待重新核实",
       "checkNote": "本次未读到完整官方页面，保留上次核验日期"
@@ -1957,7 +1982,7 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-20",
       "discoveredAt": "2026-12-03",
       "pendingReason": "本次未能读取官方细则，待重新核实",
       "checkNote": "本次未读到完整官方页面，保留上次核验日期"
@@ -2410,31 +2435,6 @@
       "pendingReason": "新发现，尚未完成官方身份与活动细则核验"
     },
     {
-      "id": "discovered-fdce8acbcf24",
-      "title": "AI创作活动",
-      "discoverySummary": "",
-      "discoveryEngine": "",
-      "organizer": "待核实",
-      "type": "新活动线索",
-      "url": "",
-      "sourceUrl": "https://aimedal.cn/activity/3499942852569953",
-      "rewardTypes": [],
-      "reward": "奖励细则待核实",
-      "requirements": "参与门槛待核实",
-      "deadline": null,
-      "deadlineKind": "unknown",
-      "deadlineText": "截止时间待核实",
-      "fitStage": "apply",
-      "fit": "需核对是否适合起步阶段的AI内容创作",
-      "minFollowers": null,
-      "priority": 50,
-      "verification": "pending",
-      "verifiedAt": null,
-      "checkedAt": null,
-      "discoveredAt": "2026-11-17",
-      "pendingReason": "新发现，尚未完成官方身份与活动细则核验"
-    },
-    {
       "id": "hailuo-affiliate",
       "title": "海螺 AI 推荐合作",
       "organizer": "Hailuo AI（MiniMax）",
@@ -2453,8 +2453,8 @@
       "minFollowers": null,
       "priority": 58,
       "verification": "official",
-      "verifiedAt": "2026-12-18",
-      "checkedAt": "2026-12-18",
+      "verifiedAt": "2026-12-20",
+      "checkedAt": "2026-12-20",
       "sourceHash": "9253b5129b0b0cfa15acf9754aa0020477c6364684428d35278eaee844760dfd"
     },
     {
@@ -2478,9 +2478,9 @@
       "priority": 60,
       "verification": "pending",
       "verifiedAt": "2026-10-30",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-20",
       "sourceHash": "1a1292c791e1b3070335ddb9c7ce5c252dc4b4d41f8733c7ad038d57178ec3dd",
-      "checkNote": "官方页面需重新核对，未据可访问状态更新核验日期",
+      "checkNote": "奖励类型不明确",
       "pendingReason": "官方页面发生变化或需重新确认"
     },
     {
@@ -2527,11 +2527,13 @@
       "fit": "与AI短视频、制作拆解和个人IP主线高度契合，可用30到90秒短片参赛并做过程拆解内容；但需在AKOOL中实质性创作、公开发布并提交，每周5—10小时能否完成取决于选题与制作复杂度，不保证完成。",
       "minFollowers": null,
       "priority": 85,
-      "verification": "official",
+      "verification": "pending",
       "verifiedAt": "2026-12-18",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-20",
       "discoveredAt": "2026-11-22",
-      "sourceHash": "17ac20c2dd67dac8c5f1e93d09c3ea19463a68223bd064fd2fe2827c7dfabdb0"
+      "sourceHash": "17ac20c2dd67dac8c5f1e93d09c3ea19463a68223bd064fd2fe2827c7dfabdb0",
+      "checkNote": "不确定截止不能填写确定日期",
+      "pendingReason": "官方页面发生变化或需重新确认"
     }
   ]
 }

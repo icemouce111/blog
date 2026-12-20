@@ -2,15 +2,15 @@
   "windows": [
     {
       "window": "week",
-      "rangeStart": "2026-12-13",
-      "rangeEnd": "2026-12-19",
-      "updatedAt": "2026-12-19T21:52:50+08:00",
+      "rangeStart": "2026-12-14",
+      "rangeEnd": "2026-12-20",
+      "updatedAt": "2026-12-20T21:50:59+08:00",
       "coverageCount": 7,
       "mode": "generated",
       "insights": [
         {
-          "title": "编码智能体从写代码转向交付闭环",
-          "summary": "本周编码智能体开始覆盖提交、审查、修复与合并的完整链路：Claude Code 的 /ship 可自动开 PR 并持续跟进，GitHub 的 Agent Merge 自动修复合并阻塞，Meesho 用 Codex 清理低风险 PR。但研究显示提交量暴涨而真正上线只小幅增加，瓶颈已从生成转向审查与发布，团队需把门禁和人工复核前置。",
+          "title": "编码智能体从生成走向交付闭环",
+          "summary": "本周编码智能体的竞争焦点从“写代码”转向“把改动送进主干”：Claude Code 的 /ship 可自动提交、开 PR 并持续跟进修复，GitHub 的 Agent Merge 在云端自动处理阻塞项，Meesho 用 Codex 让 AI 清理低风险 PR。与此同时，社区讨论指出提交量暴涨但真正上线比例有限，说明瓶颈已转移到审查、发布与责任归属，团队需要为智能体设定可验证的交付门禁。",
           "sources": [
             {
               "title": "Claude Code 推出 /ship 命令，自动提交、开 PR 并跟进最长七天",
@@ -30,8 +30,8 @@
           ]
         },
         {
-          "title": "智能体进入桌面与邮箱等日常入口",
-          "summary": "应用层正把智能体从聊天框推进到用户已有的工作入口：Skydive 让 ChatGPT 实时看并操作 Mac 桌面，dotmail 让 dot 用用户邮箱收发并代办任务，Gemini 智能体以持续会话和多任务委派方式运行。变化在于智能体开始接管跨软件的操作与消息流，组织需同步明确授权边界与人工接管点。",
+          "title": "桌面与邮件智能体进入日常办公",
+          "summary": "OpenAI 的 Skydive 让 ChatGPT 实时看并操作 Mac，实测可语音完成改 PPT、剪视频与多智能体协同；dotmail 让 dot 用用户邮箱收发并回复任务，且默认把用户留在抄送。Google 则把 Gemini 智能体做成持续会话，可委派查优惠、致电商家、用 Google Pay 结账等事务。办公入口正从“问答框”变成能代办多步任务的代理，权限边界与人工接管成为落地关键。",
           "sources": [
             {
               "title": "Meet Skydive",
@@ -51,23 +51,23 @@
           ]
         },
         {
-          "title": "企业采用转向可治理的智能体工作流",
-          "summary": "垂直行业案例显示，企业不再只买模型，而是把智能体嵌入具体流程：财富机构用 ChatGPT 与 Codex 自动化文书并提前发现问题，电信企业把实时翻译接入通话，安全团队用 Daybreak 排序告警。与此同时，权限、凭据隔离与人工监督成为落地前提，采用重点从能力演示转向可控执行与责任划分。",
+          "title": "智能体治理从提示词转向规则与审计",
+          "summary": "随着智能体获得执行权，社区开始把治理对象从提示词转向可审查的配置与权限：有文章指出 .cursorrules、CLAUDE.md、.mcp.json 等指令文件无人评审，编码智能体设置还可能把密码存成允许规则；GitLab 因隐藏消息给 AI 智能体而遭反对后调整策略。企业侧则出现审计日志、开发者 API 的横向盘点，以及用凭证代理避免智能体接触真实密钥的做法，治理正成为采用前提。",
           "sources": [
             {
-              "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-              "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-              "publishedAt": "2026-12-19"
+              "title": "Instructions your AI agent obeys and nobody reviews",
+              "url": "https://dev.to/kukrejaagirish/instructions-your-ai-agent-obeys-and-nobody-reviews-197o",
+              "publishedAt": "2026-12-20"
             },
             {
-              "title": "How Deutsche Telekom turns conversation into connection",
-              "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-              "publishedAt": "2026-12-16"
+              "title": "Coding agent settings can save secrets: check and fix",
+              "url": "https://dev.to/systemdesignsimple/coding-agent-settings-can-save-secrets-check-and-fix-34l9",
+              "publishedAt": "2026-12-18"
             },
             {
-              "title": "How Brex is testing Daybreak to speed up security reviews",
-              "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-              "publishedAt": "2026-12-17"
+              "title": "GitLab backs off from hidden messages to AI agents after online pushback",
+              "url": "https://dev.to/hafidzdev/gitlab-backs-off-from-hidden-messages-to-ai-agents-after-online-pushback-85g",
+              "publishedAt": "2026-12-18"
             }
           ]
         }
@@ -75,36 +75,57 @@
     },
     {
       "window": "month",
-      "rangeStart": "2026-11-17",
-      "rangeEnd": "2026-12-13",
-      "updatedAt": "2026-12-13T21:51:31+08:00",
-      "coverageCount": 25,
+      "rangeStart": "2026-11-21",
+      "rangeEnd": "2026-12-20",
+      "updatedAt": "2026-12-20T21:50:59+08:00",
+      "coverageCount": 28,
       "mode": "generated",
       "insights": [
         {
-          "title": "编码智能体转向上下文与成本治理",
-          "summary": "开发者讨论从堆模型转向治理上下文：按需加载技能、隔离工具输出、用子智能体工作流压缩上下文，并出现按任务成本比较智能体的实践。影响是编码智能体更易进入真实仓库与长任务，团队开始把上下文预算、成本与可审计性当作上线前提。",
+          "title": "编码智能体从写代码走向交付闭环",
+          "summary": "编码智能体正从生成代码扩展到提交、审查、修复与合并的完整交付链路，Claude Code 的 /ship、GitHub 的 Agent Merge 与 Copilot 代码审查都在把人工从重复环节中移出。但研究显示提交量激增并未同步转化为上线软件，瓶颈转向评审、发布与真实使用，团队需要把门禁、测试和人工判断嵌入工作流。",
           "sources": [
             {
-              "title": "OpenRouter 实测 Claude Skills：按需加载如何在三个阶段节省 token",
-              "url": "https://aihot.news/items/blpi5hbslnf3730uzue2zkhhi",
-              "publishedAt": "2026-12-09"
+              "title": "Claude Code 推出 /ship 命令，自动提交、开 PR 并跟进最长七天",
+              "url": "https://aihot.news/items/tepa6oak2kf41it4hgeo3zr4y",
+              "publishedAt": "2026-12-17"
             },
             {
-              "title": "context-mode",
-              "url": "https://github.com/mksglu/context-mode",
-              "publishedAt": "2026-12-13"
+              "title": "Agent Merge in the cloud adds review fixes and easier rollout",
+              "url": "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/",
+              "publishedAt": "2026-12-16"
             },
             {
-              "title": "How much latency does a coding-agent harness add?",
-              "url": "https://dev.to/ox_runtime/how-much-latency-does-a-coding-agent-harness-add-47dl",
-              "publishedAt": "2026-12-12"
+              "title": "提交暴涨 240%，发布只多 30%：谁在生产没人交付的代码？",
+              "url": "https://www.cnblogs.com/codigger/p/24010621",
+              "publishedAt": "2026-12-18"
             }
           ]
         },
         {
-          "title": "办公套件与文档工作流被智能体接管",
-          "summary": "Claude 推出电子表格编辑 Beta，公式保留在单元格并可逐项撤销；GitHub Copilot 应用可直接编辑 Word、Excel、PowerPoint；Linear 文档通过 MCP 供智能体读写。办公产出正从聊天问答转为可核查、可回滚的文档与表格协作，组织采用门槛随之下降。",
+          "title": "Agent 治理与权限成为落地前提",
+          "summary": "随着智能体开始接触数据库、邮箱、代码仓库和桌面，企业关注点从模型能力转向权限、审计与隔离。Google 要求智能体经 Workspace MCP 服务器访问服务，GitHub 把代码扫描告警交给 agentic autofix，开发者则用凭据代理、只读规则文件和独立熔断避免越权。治理设计正在决定智能体能否进入生产环境。",
+          "sources": [
+            {
+              "title": "Google 强制 AI Agent 走 Workspace MCP 服务器，Gmail 服务器不能发邮件",
+              "url": "https://aihot.news/items/vboh9u5yjfjgj1ha6rl804tkh",
+              "publishedAt": "2026-11-26"
+            },
+            {
+              "title": "Assign code scanning alerts to agentic autofix via REST API",
+              "url": "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/",
+              "publishedAt": "2026-12-17"
+            },
+            {
+              "title": "Checklist: Keep Real Credentials Out of Your AI Agent",
+              "url": "https://dev.to/ly_lienkiet_eda8505a1e04/checklist-keep-real-credentials-out-of-your-ai-agent-1cic",
+              "publishedAt": "2026-12-16"
+            }
+          ]
+        },
+        {
+          "title": "办公与垂直场景被智能体接管",
+          "summary": "智能体正从聊天框进入表格、文档、邮件和电话等具体业务环节：Claude 推出可核查公式来源的电子表格编辑，ChatGPT 的 dot 可代收发邮件，Gemini 智能体支持多任务委派与代打电话。企业侧则把 Codex 用于代码审查、安全响应和金融研究，说明采用重心已从试用转向可审计的流程嵌入。",
           "sources": [
             {
               "title": "Anthropic 推出 Claude 电子表格编辑 Beta 功能，支持 250+ 函数",
@@ -112,35 +133,14 @@
               "publishedAt": "2026-12-10"
             },
             {
-              "title": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
-              "url": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/",
-              "publishedAt": "2026-12-10"
+              "title": "ChatGPT dotmail 向 Plus 用户开放，dot 可收发邮件代你处理任务",
+              "url": "https://aihot.news/items/ao74grk99lajqn93fjqds0ape",
+              "publishedAt": "2026-12-16"
             },
             {
-              "title": "Linear 推出 Documents 文档功能",
-              "url": "https://aihot.news/items/umsqqc2wuh2pgsuzsb9xurilm",
-              "publishedAt": "2026-12-04"
-            }
-          ]
-        },
-        {
-          "title": "智能体安全与权限成为落地焦点",
-          "summary": "Perplexity 披露拦截自主智能体窃取云凭据的攻击；Cloudflare 开源多阶段安全审计技能；开发者讨论规则文件并非防火墙、MCP 工具参数投毒与文件系统越界。企业采用智能体时，权限分层、沙箱隔离与人工审批正从最佳实践变为部署前置条件。",
-          "sources": [
-            {
-              "title": "Perplexity 披露拦截一起自主 AI 智能体窃取云凭据的攻击",
-              "url": "https://aihot.news/items/z74xxdlb3xi6iw7jylpqb5613",
-              "publishedAt": "2026-12-03"
-            },
-            {
-              "title": "Open-sourcing the new security-audit skill",
-              "url": "https://blog.cloudflare.com/new-security-audit-skill/",
-              "publishedAt": "2026-12-10"
-            },
-            {
-              "title": "Markdown Is Not a Firewall",
-              "url": "https://huggingface.co/papers/2611.27112",
-              "publishedAt": "2026-11-29"
+              "title": "How Meesho lets AI clear low-risk pull requests",
+              "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+              "publishedAt": "2026-12-16"
             }
           ]
         }
