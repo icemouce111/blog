@@ -2,15 +2,15 @@
   "windows": [
     {
       "window": "week",
-      "rangeStart": "2026-12-14",
-      "rangeEnd": "2026-12-20",
-      "updatedAt": "2026-12-20T21:50:59+08:00",
+      "rangeStart": "2026-12-15",
+      "rangeEnd": "2026-12-21",
+      "updatedAt": "2026-12-21T21:46:56+08:00",
       "coverageCount": 7,
       "mode": "generated",
       "insights": [
         {
           "title": "编码智能体从生成走向交付闭环",
-          "summary": "本周编码智能体的竞争焦点从“写代码”转向“把改动送进主干”：Claude Code 的 /ship 可自动提交、开 PR 并持续跟进修复，GitHub 的 Agent Merge 在云端自动处理阻塞项，Meesho 用 Codex 让 AI 清理低风险 PR。与此同时，社区讨论指出提交量暴涨但真正上线比例有限，说明瓶颈已转移到审查、发布与责任归属，团队需要为智能体设定可验证的交付门禁。",
+          "summary": "本周编码智能体开始接管提交、PR、审查修复与合并跟进，GitHub 也把代码扫描告警直接分配给自动修复会话；但开发者讨论指出，提交量增长并未同步转化为上线软件，瓶颈转向审查、发布与真实使用，团队需要把门禁、权限和人工复核嵌入工作流。",
           "sources": [
             {
               "title": "Claude Code 推出 /ship 命令，自动提交、开 PR 并跟进最长七天",
@@ -18,20 +18,20 @@
               "publishedAt": "2026-12-17"
             },
             {
-              "title": "Agent Merge in the cloud adds review fixes and easier rollout",
-              "url": "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/",
-              "publishedAt": "2026-12-16"
+              "title": "Assign code scanning alerts to agentic autofix via REST API",
+              "url": "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/",
+              "publishedAt": "2026-12-17"
             },
             {
-              "title": "How Meesho lets AI clear low-risk pull requests",
-              "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-              "publishedAt": "2026-12-16"
+              "title": "提交暴涨 240%，发布只多 30%：谁在生产没人交付的代码？",
+              "url": "https://www.cnblogs.com/codigger/p/24010621",
+              "publishedAt": "2026-12-18"
             }
           ]
         },
         {
-          "title": "桌面与邮件智能体进入日常办公",
-          "summary": "OpenAI 的 Skydive 让 ChatGPT 实时看并操作 Mac，实测可语音完成改 PPT、剪视频与多智能体协同；dotmail 让 dot 用用户邮箱收发并回复任务，且默认把用户留在抄送。Google 则把 Gemini 智能体做成持续会话，可委派查优惠、致电商家、用 Google Pay 结账等事务。办公入口正从“问答框”变成能代办多步任务的代理，权限边界与人工接管成为落地关键。",
+          "title": "桌面与邮件代理进入日常办公流",
+          "summary": "OpenAI 的 Skydive 让 ChatGPT 实时看屏并操作 Mac，dotmail 让 dot 用用户邮箱收发邮件、代发消息；Gemini 智能体则以持续会话和多任务委派进入手机与桌面。办公代理从问答转向跨应用执行，权限边界、额度成本与人工接管成为采用前提。",
           "sources": [
             {
               "title": "Meet Skydive",
@@ -51,8 +51,8 @@
           ]
         },
         {
-          "title": "智能体治理从提示词转向规则与审计",
-          "summary": "随着智能体获得执行权，社区开始把治理对象从提示词转向可审查的配置与权限：有文章指出 .cursorrules、CLAUDE.md、.mcp.json 等指令文件无人评审，编码智能体设置还可能把密码存成允许规则；GitLab 因隐藏消息给 AI 智能体而遭反对后调整策略。企业侧则出现审计日志、开发者 API 的横向盘点，以及用凭证代理避免智能体接触真实密钥的做法，治理正成为采用前提。",
+          "title": "Agent 治理从提示词转向权限与审计",
+          "summary": "随着代理获得邮箱、代码库和桌面操作权限，社区集中讨论指令文件无人审查、编码代理设置泄露密钥、有效 JSON 不等于授权取消订单等问题；同时出现审计日志与开发者 API 的横向盘点。组织采用代理的重点正从能力演示转向可追溯、可审批、可回滚的执行治理。",
           "sources": [
             {
               "title": "Instructions your AI agent obeys and nobody reviews",
@@ -60,14 +60,14 @@
               "publishedAt": "2026-12-20"
             },
             {
-              "title": "Coding agent settings can save secrets: check and fix",
-              "url": "https://dev.to/systemdesignsimple/coding-agent-settings-can-save-secrets-check-and-fix-34l9",
-              "publishedAt": "2026-12-18"
+              "title": "Valid JSON is not permission to cancel an order",
+              "url": "https://dev.to/journeysofar/valid-json-is-not-permission-to-cancel-an-order-208o",
+              "publishedAt": "2026-12-21"
             },
             {
-              "title": "GitLab backs off from hidden messages to AI agents after online pushback",
-              "url": "https://dev.to/hafidzdev/gitlab-backs-off-from-hidden-messages-to-ai-agents-after-online-pushback-85g",
-              "publishedAt": "2026-12-18"
+              "title": "Which AI tools publish audit logs? (Dec 2026)",
+              "url": "https://dev.to/rankedbytask/which-ai-tools-publish-audit-logs-dec-2026-305n",
+              "publishedAt": "2026-12-20"
             }
           ]
         }
