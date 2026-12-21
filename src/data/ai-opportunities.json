@@ -1,16 +1,16 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-21",
   "collection": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "searches": 2,
     "searchFailures": 0,
-    "discovered": 1,
+    "discovered": 0,
     "pagesChecked": 10,
-    "pageFailures": 7,
+    "pageFailures": 8,
     "verified": 1,
     "directoriesChecked": 1,
-    "modelStatus": "completed",
+    "modelStatus": "not-needed",
     "discoveryFingerprint": "469404ab43bd470a06012d23222d209533604aaf8d4a87f4d944743f78434b54",
     "channels": {},
     "reviewQueue": [
@@ -767,7 +767,7 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-12-21",
       "discoveredAt": "2026-12-03",
       "pendingReason": "本次未能读取官方细则，待重新核实",
       "checkNote": "本次未读到完整官方页面，保留上次核验日期"
@@ -1149,7 +1149,7 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-12-21",
       "discoveredAt": "2026-11-19",
       "pendingReason": "本次未能读取官方细则，待重新核实",
       "checkNote": "本次未读到完整官方页面，保留上次核验日期"
@@ -1200,7 +1200,7 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-12-21",
       "discoveredAt": "2026-12-06",
       "pendingReason": "本次未能读取官方细则，待重新核实",
       "checkNote": "本次未读到完整官方页面，保留上次核验日期"
@@ -1353,7 +1353,7 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-21",
       "discoveredAt": "2026-11-17",
       "pendingReason": "本次未能读取官方细则，待重新核实",
       "checkNote": "本次未读到完整官方页面，保留上次核验日期"
@@ -1480,7 +1480,7 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-21",
       "discoveredAt": "2026-11-17",
       "pendingReason": "本次未能读取官方细则，待重新核实",
       "checkNote": "本次未读到完整官方页面，保留上次核验日期"
@@ -1733,7 +1733,7 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-21",
       "discoveredAt": "2026-11-17",
       "pendingReason": "本次未能读取官方细则，待重新核实",
       "checkNote": "本次未读到完整官方页面，保留上次核验日期"
@@ -2279,7 +2279,7 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-21",
       "discoveredAt": "2026-11-17",
       "pendingReason": "本次未能读取官方细则，待重新核实",
       "checkNote": "本次未读到完整官方页面，保留上次核验日期"
@@ -2502,8 +2502,8 @@
       "minFollowers": null,
       "priority": 78,
       "verification": "official",
-      "verifiedAt": "2026-12-19",
-      "checkedAt": "2026-12-19",
+      "verifiedAt": "2026-12-21",
+      "checkedAt": "2026-12-21",
       "sourceHash": "37b86e1bdfa64108ccd0dc362313290c9be7ad6e1cae177b221efac0f1640ed6"
     },
     {
