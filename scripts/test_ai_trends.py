@@ -61,6 +61,7 @@ class AiTrendRefreshTest(unittest.TestCase):
                     "sources": [{
                         "id": key,
                         "quote": "用表格复核每一条记录",
+                        "fact": "团队用表格复核记录。",
                     } for key in ("A3", "B1")],
                 } for index in range(1, 4)]
             }
@@ -91,7 +92,8 @@ class AiTrendRefreshTest(unittest.TestCase):
             "https://one.example/a": {"date": "2026-06-28", "title": "收录一", "text": "团队用表格复核每一条记录"},
             "https://two.example/b": {"date": "2026-06-29", "title": "收录二", "text": "保留每行原始记录再分类"},
         }
-        sources = [{"id": key, "quote": item["text"]} for key, item in zip(("A1", "B1"), inputs.values())]
+        sources = [{"id": key, "quote": item["text"], "fact": item["text"]}
+                   for key, item in zip(("A1", "B1"), inputs.values())]
         def check(window):
             raw = json.dumps({"insights": [{"title": "谁复核？", "summary": "两种复核做法。", "sources": sources}]})
             return _validated_insights(raw, inputs, window)
@@ -104,6 +106,53 @@ class AiTrendRefreshTest(unittest.TestCase):
         self.assertFalse(check("week"))
         sources.pop()
         self.assertFalse(check("week"))
+
+    def test_pairing_and_numbers_stay_with_their_own_task_and_source(self):
+        from scripts.ai_trends import build_prompt, _validated_insights
+        inputs = {
+            "https://one.example/mail": {"date": "2026-06-20", "title": "Mail", "text": "Teams organize inboxes."},
+            "https://one.example/expenses": {"date": "2026-06-19", "title": "Cash", "text": "Reconcile cash in 30% less time."},
+            "https://two.example/mail": {"date": "2026-06-29", "title": "归档", "text": "团队将发件记录用于邮件归档。"},
+            "https://two.example/receipts": {"date": "2026-06-29", "title": "收据", "text": "员工提交报销前先检查收据。"},
+        }
+        first, second, third, fourth = inputs.values()
+        refs = [{"id": "A2", "quote": second["text"], "fact": "甲报告对账时间缩短了 30%。"},
+                {"id": "B2", "quote": fourth["text"], "fact": "乙要求员工核对收据。"}]
+
+        def check():
+            raw = json.dumps({"insights": [{"title": "谁来核对？", "summary": "下次记录返工次数。", "sources": refs}]})
+            return _validated_insights(raw, inputs, "month")
+
+        self.assertEqual(check()[0]["summary"], "甲报告对账时间缩短了 30%。乙要求员工核对收据。下次记录返工次数。")
+        refs[1]["fact"] = "乙报告耗时减少 30%。"
+        self.assertFalse(check())
+        refs[1] = {"id": "B1", "quote": third["text"], "fact": "乙改了邮件归档步骤。"}
+        self.assertFalse(check())
+        refs[0] = {"id": "A1", "quote": first["text"], "fact": "甲整理收件箱。"}
+        self.assertTrue(check())
+        first["text"] += " They also publish menus."
+        refs[0] = {"id": "A1", "quote": "They also publish menus.", "fact": "甲公布菜单。"}
+        self.assertFalse(check())
+        self.assertIsNone(build_prompt("month", {"older": first, "newer": fourth}))
+
+    def test_matching_task_subtitles_allow_new_subjects_outside_vocabulary(self):
+        from scripts.ai_trends import build_prompt, collect_materials
+        with tempfile.TemporaryDirectory() as directory:
+            issues = []
+            for day in (2, 19):
+                article = Path(directory) / f"{day}.md"
+                article.write_text(f"## 01 面料实操 · 布匹色差检查\n\n"
+                                   f"   **案例 · 车间** 复核样布\n\n"
+                                   f"   工人做布匹色差检查时核对样布。\n\n"
+                                   f"   [记录](https://example.org/{day})\n\n   **行动** 再看一次\n"
+                                   f"### OpenAI\n- **AI 如何加快对账** 团队使用工具修改菜单定价 [来源](https://example.org/menu{day})\n")
+                issues.append((datetime(2026, 6, day).date(), article))
+            materials = collect_materials(issues)
+            self.assertNotIn("对账", materials["https://example.org/menu2"]["text"])
+            prompt = build_prompt("month", materials)
+            self.assertIn("布匹色差检查", prompt)
+            self.assertNotIn("再看一次", prompt)
+            self.assertNotIn("菜单", prompt)
 
     def test_preserves_snapshot_when_generated_sources_are_unknown(self):
         with tempfile.TemporaryDirectory() as directory:
