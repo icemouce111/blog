@@ -121,6 +121,35 @@ class ItemFilterTest(unittest.TestCase):
 
 
 class ReportValidationTest(unittest.TestCase):
+    def test_application_needs_a_dated_story_and_nearby_case_link(self):
+        item = official_item()
+        draft = f"""## 01 表格实操
+
+1. **怎样核对一列？**
+
+   **判断** 先用练习数据。
+
+   **案例 · 操作说明** 先保留原表
+
+   [来源]({item.url})
+
+   **行动 · 先试一次** 对照原表。
+
+   **说明** 未提供效果数据。"""
+        self.assertTrue(validate_report(draft, [item], application=True).valid)
+        for metadata in ({"date_basis": "snapshot"}, {"signal_type": "opportunity"}, {"signal_type": "social"}):
+            self.assertFalse(validate_report(draft, [official_item(metadata=metadata)], application=True).valid)
+        misplaced = draft.replace(f"[来源]({item.url})", "") + f" [来源]({item.url})"
+        self.assertFalse(validate_report(misplaced, [item], application=True).valid)
+
+    def test_long_labels_do_not_reject_or_change_the_case(self):
+        from scripts.ai_daily_quality import _format_application
+        item = "1. **如何复核？**\n\n   **判断** 先比较表格。\n\n   **案例 · 办公室** 比对两列"
+        draft = f"## 1 业务一线实操 · 表格核对\n\n{item}\n\n## 01 创作趋势\n\n{item}"
+        expected = f"## 01 应用观察 · 业务一线实操 · 表格核对\n\n{item}\n\n## 02 创作趋势\n\n{item}"
+        self.assertEqual(_format_application(draft), expected)
+        self.assertEqual(_format_application(expected), expected)
+
     def test_trend_signal_must_be_described_as_a_trend(self):
         evidence = official_item(
             title="AI Agent 搜索数据",

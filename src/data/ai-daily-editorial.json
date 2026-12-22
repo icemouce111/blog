@@ -2,84 +2,122 @@
   "schemaVersion": 1,
   "missions": [
     {
-      "id": "agent-engineering",
-      "name": "Agent 工程与可靠工作流",
-      "purpose": "提升多 Agent、工具调用、记忆、评测和自动化的可靠性与复用性。",
+      "id": "frontline-use",
+      "name": "真实使用和人工复核",
+      "purpose": "先看谁在做什么工作，AI 改了哪一步，谁对最终交付负责。优先使用方复盘、公开评估和失败记录。",
       "topics": [
-        "agent",
-        "智能体",
-        "skill",
-        "mcp",
-        "rag",
-        "context",
-        "上下文",
-        "记忆",
-        "评测",
-        "可观测",
-        "自动化"
+        "使用",
+        "试点",
+        "人工复核",
+        "上线",
+        "日常工作",
+        "返工",
+        "客户案例",
+        "客服",
+        "培训",
+        "设计",
+        "供应链",
+        "制造",
+        "物流",
+        "质检",
+        "审批",
+        "customer story",
+        "case study",
+        "how we",
+        "workflow",
+        "deployed",
+        "in production",
+        "human review",
+        "support team",
+        "pilot",
+        "adoption",
+        "customer-stories"
       ]
     },
     {
       "id": "office-teaching",
-      "name": "面向普通人的 AI 办公教学",
-      "purpose": "把技术变化翻译成文档、表格、知识库、协作和招投标场景中可复现的操作。",
+      "name": "办公与业务实操",
+      "purpose": "用普通人可以复现的小题讲清表格、文档、邮件和招投标等工作的取舍。",
       "topics": [
-        "document",
-        "spreadsheet",
         "文档",
         "表格",
-        "知识库",
-        "办公",
+        "邮件",
         "协作",
         "招投标",
-        "引用定位",
-        "长文档"
+        "投标",
+        "审核",
+        "合同",
+        "归档",
+        "核对",
+        "document",
+        "spreadsheet",
+        "excel",
+        "proposal",
+        "procurement",
+        "RFP",
+        "inbox",
+        "accounting",
+        "invoice",
+        "extraction"
       ]
     },
     {
-      "id": "shippable-products",
-      "name": "能交付和商业化的 AI 产品",
-      "purpose": "关注真实需求、产品实现、部署成本、内容生产和有证据的合作机会。",
+      "id": "creative-business",
+      "name": "创作与商业结果",
+      "purpose": "看创作能否交付，客户是否重复使用或付费。把厂商披露、个案和可比较的数据分开。",
       "topics": [
-        "developer",
-        "coding",
-        "typescript",
-        "react",
-        "cloudflare",
-        "部署",
-        "成本",
-        "开源",
+        "复购",
+        "续费",
+        "转化",
+        "留存",
+        "付费",
+        "投放",
+        "广告",
+        "视频",
+        "剪辑",
+        "制作",
         "创作者",
-        "短视频",
-        "交付"
+        "成本",
+        "销售",
+        "sales",
+        "video",
+        "creative",
+        "editing",
+        "merchant",
+        "creator",
+        "retention",
+        "conversion",
+        "renewal",
+        "repeat use",
+        "production costs"
       ]
     }
   ],
   "categories": {
     "ai-models": {
       "name": "AI 模型",
-      "priority": 2,
-      "guidance": "关注工具调用、长文档、成本和部署条件的实际变化，不只复述跑分。"
+      "priority": 1,
+      "guidance": "只有具体工作原来办不到、现在可以检验时再写，跑分不能证明普遍受益。"
     },
     "ai-products": {
       "name": "AI 产品",
       "priority": 3,
-      "guidance": "重点关注 Agent 工具、文档表格、办公协作和可交付能力。"
+      "guidance": "优先使用团队亲述、能复现的具体操作和边界，产品上线与实际采用分开。"
     },
     "industry": {
       "name": "行业动态",
-      "priority": 1,
-      "guidance": "优先解释 API、价格、授权、可用性和交付约束的影响。"
+      "priority": 3,
+      "guidance": "先找用户侧采用、成本、复用、反例和同口径变化，辨清样本与时间。"
     },
     "paper": {
       "name": "论文",
-      "priority": 2,
-      "guidance": "优先有可验证方法或实现的检索、记忆、评测与文档理解研究。"
+      "priority": 1,
+      "guidance": "关注真实工作任务、对照方法和失败边界。标明实验条件。"
     },
     "tip": {
       "name": "教程",
       "priority": 3,
-      "guidance": "重点关注可复现的 Skills、MCP、RAG、自动化、测试和部署实践。"
+      "guidance": "优先可复做的工作实例，写明输入、复核位置和什么算做对。"
     },
     "opinion": {
       "name": "观点",
@@ -88,11 +126,10 @@
     }
   },
   "selectionRules": [
-    "分类和关键词只用于排序提示，不代表值得报道；不要按类别凑条数。",
-    "每条说明实际变化、与主线的关系、适用场景，以及一个低成本可验证动作。",
-    "没有实际关联就略过，不为结合项目编造影响、收益或合作机会。",
-    "保留原六个栏目，同一事件只进入一个主栏目；无合格材料时减少条目或省略栏目。",
-    "筛选参考项目问题，正文写读者可迁移的方法，不写个人排班或内部工作过程。"
+    "优先一件讲得清楚的工作。选题按使用方的实际结果、可核对的数据、可复做的操作排序。厂商介绍、社区讨论和项目热度分别标明。",
+    "与前几期比较，同一事件只有新事实才值得跟进。写出哪条证据改变或限制了原判断。",
+    "工具和代码是实现线索。只有使用方、具体任务和可核查结果时才谈采用，不能以 Star、产品发布、下载量或搜索量推断需求。",
+    "不要硬凑固定栏目。能写个人练习就提供不含真实业务资料的小任务、失败例子和判断方法。"
   ],
   "aihot": {
     "enabled": true,

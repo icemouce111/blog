@@ -1,12 +1,15 @@
-import { useMemo } from 'react'
 import trendSeed from '@/data/ai-trends.json'
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs'
 import { Disclosure } from '@/components/ui/disclosure'
 import { parseAiTrendData, type TrendSnapshot, type TrendWindow } from '@/lib/ai-trends'
 
-const labels: Record<TrendWindow, string> = { week: '近周', month: '近月', year: '近年' }
+const trendData = parseAiTrendData(trendSeed)
+export const hasTrends = trendData.windows.length > 0
+
+const labels: Record<TrendWindow, string> = { week: '近周', month: '近月', year: '长期' }
 function formatShortDate(value: string) {
   return new Intl.DateTimeFormat('zh-CN', {
+    year: 'numeric',
     month: 'numeric',
     day: 'numeric',
     timeZone: 'Asia/Shanghai',
@@ -22,7 +25,7 @@ function TrendPanel({ snapshot }: { snapshot: TrendSnapshot }) {
         {formatShortDate(snapshot.rangeStart)}—{formatShortDate(snapshot.rangeEnd)}
         <span>
           {snapshot.mode === 'curated'
-            ? `编辑策展 · ${sourceCount} 个来源`
+            ? `编辑选读 · ${sourceCount} 个来源`
             : `${snapshot.coverageCount} 期日报归纳`}
         </span>
       </p>
@@ -41,7 +44,7 @@ function TrendPanel({ snapshot }: { snapshot: TrendSnapshot }) {
                       <a href={source.url} target="_blank" rel="noopener noreferrer">
                         {source.title}
                       </a>
-                      <time dateTime={source.publishedAt}>{source.publishedAt}</time>
+                      <time dateTime={source.publishedAt}>收录于 {source.publishedAt}</time>
                     </li>
                   ))}
                 </ul>
@@ -54,13 +57,12 @@ function TrendPanel({ snapshot }: { snapshot: TrendSnapshot }) {
   )
 }
 export function AiTrendInsights() {
-  const trendData = useMemo(() => parseAiTrendData(trendSeed), [])
   if (!trendData.windows.length) return null
   return (
-    <section className="ai-trends" aria-labelledby="trend-heading">
+    <section className="ai-trends" id="trend-heading" aria-labelledby="trend-question">
       <header>
-        <p className="ai-daily-eyebrow">GLOBAL SIGNALS</p>
-        <h2 id="trend-heading">AI 应用趋势洞察</h2>
+        <p className="ai-daily-eyebrow">趋势回看</p>
+        <h2 id="trend-question">哪些变化值得继续跟踪？</h2>
       </header>
       <Tabs defaultValue={trendData.windows[0].window}>
         <TabsList className="ai-trend-tabs" aria-label="趋势时间范围">

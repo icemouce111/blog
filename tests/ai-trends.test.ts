@@ -32,6 +32,13 @@ test('accepts three sourced insights for every valid time window', () => {
   assert.equal(data.windows[0].insights.length, 3)
 })
 
+test('accepts a single well-supported comparison without padding the window', () => {
+  const week = createWindow('week')
+  week.insights = week.insights.slice(0, 1)
+  assert.equal(parseAiTrendData({ windows: [week] }).windows[0].insights.length, 1)
+  assert.equal(parseAiTrendData({ windows: [{ ...week, insights: [] }] }).windows.length, 0)
+})
+
 test('drops invalid windows instead of rendering unsourced claims', () => {
   const invalid = createWindow('week')
   invalid.insights[0].sources = []
@@ -56,5 +63,8 @@ test('accepts the checked-in curated trend snapshot', () => {
   const data = parseAiTrendData(seed)
 
   assert.deepEqual(data.windows.map((item) => item.window), ['week', 'month', 'year'])
-  assert.ok(data.windows.every((item) => item.insights.length === 3))
+  assert.ok(data.windows.every((item) => item.insights.length >= 1 && item.insights.length <= 3))
+  assert.ok(data.windows.every(item => item.insights.every(insight =>
+    insight.sources.length >= 2 && insight.sources.every(s => !s.url.startsWith('https://github.com/')),
+  )))
 })

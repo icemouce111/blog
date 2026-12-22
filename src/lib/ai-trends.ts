@@ -84,7 +84,8 @@ function parseWindow(value: unknown): TrendSnapshot | null {
     typeof value.coverageCount !== 'number' ||
     value.coverageCount < 0 ||
     !Array.isArray(value.insights) ||
-    value.insights.length !== 3
+    value.insights.length < 1 ||
+    value.insights.length > 3
   ) {
     return null
   }

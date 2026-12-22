@@ -16,7 +16,7 @@ def load_profile(root: Path) -> dict:
 
 
 def editorial_context(profile: dict) -> str:
-    lines = ["本日报服务读者正在积累的三类长期资产："]
+    lines = ["优先回答这几类实际问题："]
     for mission in profile["missions"]:
         lines.append(f"- {mission['name']}：{mission['purpose']}")
     lines.append("输入分类的编辑优先级（不是成稿栏目或条数配额）：")
@@ -30,7 +30,7 @@ def editorial_context(profile: dict) -> str:
 def prioritize_items(items, profile: dict):
     """Stable ordering hints; unmatched material is not automatically rejected."""
     for item in items:
-        text = f"{item.title}\n{item.summary}".casefold()
+        text = f"{item.title}\n{item.summary}\n{item.url}".casefold()
         item.metadata["editorial_matches"] = [
             mission["name"] for mission in profile["missions"]
             if any(topic.casefold() in text for topic in mission["topics"])

@@ -8,12 +8,14 @@ export interface AiDailySection {
 export interface AiDailyLeadStory {
   title: string
   summaryMarkdown: string
+  bodyMarkdown: string
   confidence: string
   sourceUrl: string
 }
 
 export interface ParsedAiDailyContent {
   sections: AiDailySection[]
+  chapters: BriefingChapter[]
   leadStory: AiDailyLeadStory | null
   storyCount: number
   sourceCount: number
@@ -152,7 +154,24 @@ function parseLeadStory(raw: string): AiDailyLeadStory {
     .replace(/\n{3,}/g, '\n\n')
     .trim()
 
-  return { title, summaryMarkdown, confidence, sourceUrl }
+  const bodyMarkdown = raw
+    .replace(listItemPattern, '')
+    .replace(/\*\*(.+?)\*\*/, '')
+    .replace(/^\s+(?=https?:\/\/)/gm, '')
+    .trim()
+  return { title, summaryMarkdown, bodyMarkdown, confidence, sourceUrl }
+}
+
+export function sourceGroups(markdown: string) {
+  // Keep old project lists accessible after the sources about real use.
+  const priority = ['应用原文', 'Google Workspace', 'Microsoft 365', 'Salesforce', 'OpenAI', 'Anthropic', 'AIHOT']
+  return markdown.split(/^###\s+/m).filter(group => group.trim()).map(group => {
+    const [source, ...lines] = group.trim().split('\n')
+    const count = lines.filter(line => /^\s*(?:[-*+]|\d+\.)\s/.test(line)).length
+    const order = priority.indexOf(source)
+    const rank = order >= 0 ? order : source === 'GitHub Trending' ? priority.length + 1 : priority.length
+    return { source, count, body: lines.join('\n').trim(), rank }
+  }).toSorted((a, b) => a.rank - b.rank)
 }
 
 function extractSections(content: string) {
@@ -177,7 +196,51 @@ function extractSections(content: string) {
   })
 }
 
-export function parseAiDailyContent(content: string): ParsedAiDailyContent {
+export interface BriefingBlock {
+  kind: string
+  label: string
+  body: string
+}
+
+export interface BriefingChapter {
+  id: string
+  label: string
+  topic: string
+  title: string
+  blocks: BriefingBlock[]
+}
+
+// A numbered story stays readable as Markdown and is audited as one unit.
+// Bold text inside a paragraph isn't a field, only the named line prefixes are.
+function parseChapter(section: AiDailySection): BriefingChapter[] {
+  const [label, ...topic] = section.title.split(/\s*·\s*/)
+  const stories = section.markdown.split(/(?=^\d+\.\s+\*\*)/m).filter(Boolean)
+  return stories.flatMap((story, index) => {
+    const heading = story.match(/^\d+\.\s+\*\*([^*\n]+)\*\*/)
+    if (!heading) return []
+    const body = story.slice(heading[0].length).replace(/^ {1,4}/gm, '').trim()
+    const fields = [...body.matchAll(/^\*\*(线索|判断|案例|说明|行动|补读|图表|读数|数字|表格|指令|练习|答案)(?:\s*·\s*([^*\n]+))?\*\*[ \t]*/gm)]
+    const blocks = [{ kind: '导语', label: '', body: body.slice(0, fields[0]?.index).trim() }]
+    fields.forEach((field, i) => {
+      blocks.push({
+        kind: field[1],
+        label: field[2]?.trim() || '',
+        body: body.slice(field.index + field[0].length, fields[i + 1]?.index).trim(),
+      })
+    })
+    const title = heading[1].trim()
+    const subject = topic.join(' · ')
+    return [{
+      id: 'story-' + section.number + (index ? '-' + (index + 1) : ''),
+      label,
+      topic: subject.replace(/[？?]$/, '') === title.replace(/[？?]$/, '') ? '' : subject,
+      title,
+      blocks,
+    }]
+  })
+}
+
+export function parseAiDailyContent(content: string, application = false): ParsedAiDailyContent {
   const footer = content.match(/^\*本(?:日报|情报)[\s\S]*?\*$/m)?.[0] || ''
   const editorialContent = footer
     ? content
@@ -191,7 +254,8 @@ export function parseAiDailyContent(content: string): ParsedAiDailyContent {
     sections[0]?.title.includes('原始信号归档')
     || sections[0]?.title.includes('今日来源速览'),
   )
-  const firstItem = sections[0] && !isSignalArchive
+  const chapters = application ? sections.flatMap(parseChapter) : []
+  const firstItem = sections[0] && !isSignalArchive && !chapters.length
     ? extractFirstStoryItem(sections[0].markdown)
     : null
   const leadStory = firstItem ? parseLeadStory(firstItem.raw) : null
@@ -214,6 +278,7 @@ export function parseAiDailyContent(content: string): ParsedAiDailyContent {
     (readableContent.match(/[A-Za-z0-9]+/g)?.length || 0)
   return {
     sections,
+    chapters,
     leadStory,
     storyCount,
     sourceCount: new Set(urls).size,

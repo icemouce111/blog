@@ -4,6 +4,7 @@ import {
   isAiDailySlug,
   parseAiDailyContent,
   parseFrontmatter,
+  sourceGroups,
   type ParsedAiDailyContent,
 } from './ai-daily-parser'
 
@@ -20,6 +21,7 @@ export interface AiDailyMeta {
   sourceCount: number
   readingMinutes: number
   isSignalArchive: boolean
+  isApplication: boolean
 }
 
 export interface AiDailyPost extends AiDailyMeta {
@@ -56,9 +58,13 @@ function createRecord(filePath: string, raw: string): AiDailyRecord | null {
 
   const { data, content } = parseFrontmatter(raw)
   const dateISO = (data.date as string) || slug
-  const parsed = parseAiDailyContent(content)
-  const archiveLeadTitle = `今天值得知道的 ${parsed.storyCount} 个 AI 信号`
-  const archiveLeadSummary = '今天先为你整理可追溯的来源速览；开源项目和可参与的官方机会已单独整理。'
+  const parsed = parseAiDailyContent(content, data.format === 'application')
+  const first = parsed.chapters[0]
+  const groups = parsed.isSignalArchive ? sourceGroups(parsed.sections[0].markdown) : []
+  const archiveLeadTitle = groups.length === 1 && groups[0].source === '系统状态'
+    ? '当日暂无新增可核实的动态'
+    : groups.slice(0, 3).map(group => group.source).join('、') + (groups.length > 3 ? ' 等 ' + groups.length + ' 个来源' : ' 来源速览')
+  const archiveLeadSummary = '这期保留了公开来源，尚未形成新的应用判断。'
 
   return {
     slug,
@@ -69,14 +75,15 @@ function createRecord(filePath: string, raw: string): AiDailyRecord | null {
     issueId: createIssueId(dateISO),
     leadTitle: parsed.isSignalArchive
       ? archiveLeadTitle
-      : parsed.leadStory?.title || (data.title as string) || slug,
+      : first?.title || parsed.leadStory?.title || (data.title as string) || slug,
     leadSummary: parsed.isSignalArchive
       ? archiveLeadSummary
-      : parsed.leadStory?.summaryMarkdown || (data.description as string) || '',
-    storyCount: parsed.storyCount,
+      : first?.blocks[0]?.body || parsed.leadStory?.summaryMarkdown || (data.description as string) || '',
+    storyCount: parsed.chapters.length || parsed.storyCount,
     sourceCount: parsed.sourceCount,
     readingMinutes: parsed.readingMinutes,
     isSignalArchive: parsed.isSignalArchive,
+    isApplication: Boolean(first),
     content,
     parsed,
   }
@@ -101,11 +108,17 @@ function toMeta(record: AiDailyRecord): AiDailyMeta {
     sourceCount: record.sourceCount,
     readingMinutes: record.readingMinutes,
     isSignalArchive: record.isSignalArchive,
+    isApplication: record.isApplication,
   }
 }
 
 export function getAiDailyPosts(): AiDailyMeta[] {
   return records.map(toMeta)
+}
+
+export function getLatestBriefing(): AiDailyPost | null {
+  const issue = records.find((post) => post.isApplication) ?? records[0]
+  return issue ? getAiDailyPost(issue.slug) : null
 }
 
 export function getAiDailyPost(slug: string): AiDailyPost | null {

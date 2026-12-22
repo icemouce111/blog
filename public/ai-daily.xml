@@ -3,26 +3,28 @@
 <channel>
     <title>AI Daily - https://blog.icemouce.cc</title>
     <link>https://blog.icemouce.cc</link>
-    <description>Daily AI industry news and trends, automatically generated</description>
+    <description>AI 应用观察，从具体工作、真实案例和公开数据看变化。</description>
     <language>zh-CN</language>
     <atom:link href="https://blog.icemouce.cc/ai-daily.xml" rel="self" type="application/rss+xml"/>
     <lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0800</lastBuildDate>
     <item>
-        <title><![CDATA[AI 行动情报站 - 2026年12月21日]]></title>
+        <title><![CDATA[AI 应用观察 · 22 分钟出了初稿，为什么又改了三周？]]></title>
         <link>https://blog.icemouce.cc/ai-daily/2026-12-21</link>
-        <description><![CDATA[# AI 行动情报站 - 2026年12月21日
+        <description><![CDATA[# AI 应用观察 · 2026 年 12 月 21 日
 
-> 只保留能帮助你理解变化、开始实践或积累作品的 AI 信号。信息来自产品官方、开源社区、开发者讨论、官方活动页与明确归因的聚合摘要。
-> 编辑重点：Agent 工程与工作流、普通人的 AI 办公、AI 编程与开源实践、产品及创作者机会。
+## 01 创作趋势 · AI 做视频
 
----
+1. **22 分钟出了初稿，为什么又改了三周？**
 
-## 01 📡 今日来源速览
+   Decode 团队给自家产品做发布片。第一版 24 秒，有配乐，画面也漂亮。看完却发现，观众读一遍网站首页也能知道这些。为了讲清产品到底帮了谁，他们又给 AI 提了约 70 次修改要求。[制作复盘](https://decode.dev/blog/our-launch-video-took-one-prompt-making-it-good-took-70-more-01a1457a1d5177b5a8c56dd6cb3d4836)
 
-### GitHub Trending
-- **Leonxlnx/cinetic**：Cinematic launch films and motion design from code, directed by your coding agent. [来源](https://github.com/Leonxlnx/cinetic)
-- **1jehuang/jcode**：High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows [来源](https://github.com/1jehuang/jcode)
-- **s]]></description>
+   **线索** 9 月与 10 月 · 两份制作复盘
+
+   **判断** 只做一条新片，先用 AI 试几个开头，把时间留给取舍。要给几十位嘉宾做同款短片，就先定一套版式，再让程序替换人名和照片。
+
+   **图表 · 用编程助手做什么？** 2026 年 · Claude Code 全球抽样会话占比（%）
+
+   | 产出 | 5 月 | 6 月 | 7 月 | 8 月 | 9 月 |]]></description>
         <pubDate>Mon, 21 Dec 2026 00:00:00 +0800</pubDate>
         <guid>https://blog.icemouce.cc/ai-daily/2026-12-21</guid>
     </item>
