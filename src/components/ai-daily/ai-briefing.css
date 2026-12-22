@@ -1,0 +1,264 @@
+.briefing, .site-navbar:has([aria-current="page"][href="/ai-daily"]){
+  --paper:#f3f2ed;--ink:#232426;--weak:#62666e;--line:#d2d3ce;--soft:#e8e7e1;--panel:#faf9f5;
+  --blue:#2348d6;--active:#203c99;--faint:#dce3f5;--warm:#a83935;--tint:#f6e4de;
+  --serif:Georgia,'Songti SC',STSong,'Noto Serif CJK SC',serif;
+  --sans:'Geist Variable',-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;
+  --mono:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  --site-height:65px;--nav-height:52px;--gutter:clamp(22px,3vw,44px);--inset:clamp(20px,2vw,28px);
+  --section-gap:clamp(48px,6vw,88px);--panel-gap:24px;
+}
+.dark .briefing, .dark .site-navbar:has([aria-current="page"][href="/ai-daily"]){--paper:#191a1d;--ink:#e7e8e8;--weak:#b0b4be;--line:#3a3e48;--soft:#27292e;--panel:#222429;
+    --blue:#b4c5ff;--active:#dce3f5;--faint:#303e6b;--warm:#edaaa0;--tint:#4a3026}
+.briefing{--anchor-offset:calc(var(--site-height) + var(--nav-height) + 16px);background:var(--paper);color:var(--ink);font:16px/1.85 var(--sans);-webkit-font-smoothing:antialiased}
+.briefing ::selection {background:var(--faint);color:var(--ink)}
+.briefing a {color:var(--blue);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.24em}
+.briefing a:hover {color:var(--blue);text-decoration-thickness:2px}
+.briefing button, .briefing select, .briefing summary {font:inherit;color:inherit;cursor:pointer}
+.briefing :focus-visible {outline:2px solid var(--blue);outline-offset:4px}
+.briefing :where(p,h1,h2,h3,figure,blockquote) {margin:0}
+.briefing p {overflow-wrap:anywhere}
+.briefing p, .briefing figcaption, .briefing blockquote {text-wrap:pretty}
+.briefing .leader a, .briefing .annotation a, .briefing .action a {display:inline-block;max-width:100%}
+.briefing p+p {margin-top:.85em}
+.briefing b, .briefing strong {font-weight:600}
+.briefing :where(h1,h2,h3) {font:500 1em/1.32 var(--serif);text-wrap:balance;letter-spacing:-.035em}
+.briefing h1 {font-size:clamp(2.2rem,4.35vw,4rem);line-height:1.23;letter-spacing:-.045em}
+.briefing .edition>h2 {font-size:clamp(1.8rem,3.1vw,2.75rem);margin-bottom:var(--panel-gap);text-wrap:wrap}
+.briefing .case h2, .briefing .case h3 {font-size:clamp(1.35rem,2vw,1.7rem);line-height:1.45;letter-spacing:-.025em}
+.briefing .wrap {max-width:1264px;padding-inline:64px;margin:auto}
+.briefing .note, .briefing .annotation {font-size:14px;color:var(--weak);line-height:1.75}
+.briefing .micro, .briefing .issue {font:13px/1.65 var(--sans);color:var(--weak);font-variant-numeric:tabular-nums}
+.briefing .top, .briefing .brand, .briefing .issue {display:flex;align-items:center;gap:12px}
+.briefing .top {justify-content:space-between;min-height:68px;border-bottom:1px solid var(--line)}
+.briefing .brand {font-size:20px;font-weight:650;line-height:1.2;letter-spacing:-.04em}
+.briefing .studio-brand-mark {position:relative;display:grid;place-items:center;width:38px;height:38px;padding-right:4px;color:var(--blue);border:1px solid;border-radius:50%;font-size:23px;letter-spacing:-.1em;line-height:1}
+.briefing .studio-brand-mark span {position:absolute;right:2px;top:1px;font-size:13px}
+.briefing .issue select {font:14px/1.4 var(--mono);color:var(--ink);min-height:44px;background:transparent;border:0;padding:4px 0 4px 8px}
+
+
+/* 本期目录和正文共用栏目编号。 */
+.briefing .issue-nav {position:sticky;top:var(--site-height);z-index:5;display:flex;align-items:stretch;height:var(--nav-height);background:var(--paper);border-bottom:1px solid var(--line);font-size:14px}
+.briefing .issue-nav a, .briefing .tail a, .briefing .brand {color:var(--ink);text-decoration:none}
+.briefing .contents {margin:0}
+.briefing .contents summary {display:flex;align-items:center;gap:10px;height:100%;padding-right:clamp(18px,3vw,44px);list-style:none;font-weight:600}
+.briefing summary::-webkit-details-marker {display:none}
+.briefing .contents summary svg {color:var(--blue)}
+.briefing summary::after {content:"";width:6px;height:6px;border-right:1.5px solid;border-bottom:1.5px solid;transform:translateY(-2px) rotate(45deg);flex:none}
+.briefing details[open]>summary::after {transform:translateY(2px) rotate(225deg)}
+.briefing .contents[open] summary, .briefing .contents summary:hover {color:var(--blue)}
+.briefing .shortcuts {display:flex;flex:1 1 auto;justify-content:flex-end}
+.briefing .shortcuts a, .briefing .controls button {display:flex;align-items:center;justify-content:center;gap:10px;font-size:14px;white-space:nowrap}
+.briefing .shortcuts a {flex:1;max-width:210px;border-left:1px solid var(--line)}
+.briefing .shortcuts a:hover, .briefing .controls button:hover, .briefing .contents a:hover {background:var(--soft)}
+.briefing .shortcuts a[aria-current], .briefing .controls button[aria-pressed=true] {color:var(--active);font-weight:600;background:var(--faint);box-shadow:inset 0 -2px var(--blue)}
+.briefing .contents ol {position:absolute;left:0;top:100%;width:min(100%,660px);max-height:calc(100dvh - var(--menu-top,150px) - 16px);overflow:auto;overscroll-behavior:contain;list-style:none;padding:0;margin:0;background:var(--panel);border:1px solid var(--line);border-top:2px solid var(--blue);box-shadow:0 12px 24px #0001}
+.briefing .contents li+li {border-top:1px solid var(--line)}
+.briefing .contents a {display:grid;grid-template-columns:2ch 5em 1fr;align-items:baseline;gap:14px;padding:16px 20px;line-height:1.55}
+.briefing .contents a>.toc-title {font-size:16px}
+.briefing .phrase {display:inline-block;max-width:100%;vertical-align:top}
+.briefing .contents a[aria-current] {color:var(--active);background:var(--faint);box-shadow:inset 2px 0 var(--blue)}
+.briefing .contents a:focus-visible, .briefing .shortcuts a:focus-visible {outline-offset:-3px}
+.briefing .serial {font:13px/1 var(--mono);color:var(--blue)}
+.briefing .shortcuts .serial {font-size:12px;color:var(--weak)}
+.briefing .shortcuts a[aria-current] .serial {color:inherit}
+.briefing .edition, .briefing .footer {margin-top:var(--section-gap);border-top:2px solid var(--ink);padding-top:18px}
+.briefing .issue-body>.edition:first-child {margin-top:0;border:0;padding-top:clamp(26px,3vw,44px)}
+.briefing .secHead, .briefing .eyebrow {display:flex;align-items:center;gap:14px}
+.briefing .secHead {justify-content:space-between;margin-bottom:20px}
+.briefing .eyebrow {font-size:14px;line-height:1.5;color:var(--blue);font-weight:600}
+.briefing .eyebrow .topic {padding-left:14px;border-left:1px solid var(--line);color:var(--weak);font-weight:400}
+.briefing .secHead .micro {text-align:right}
+.briefing .hero, .briefing .spread, .briefing .cases {display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.briefing .hero, .briefing .spread {gap:calc(2 * var(--gutter));align-items:start}
+.briefing .hero {margin-bottom:32px}
+.briefing .leader h1 {margin-bottom:20px}
+.briefing .leader>p, .briefing .leader .take, .briefing .dek {font-size:clamp(1rem,1.38vw,1.125rem)}
+.briefing .dek {max-width:44em;margin-bottom:var(--panel-gap)}
+.briefing .take {padding-top:16px;border-top:1px solid var(--line)}
+.briefing .take b, .briefing .action strong, .briefing .training .micro {color:var(--blue)}
+
+.briefing .panel, .briefing .marketFigures {min-width:0;background:var(--panel);border:1px solid var(--line);border-top:2px solid var(--blue);padding:var(--inset)}
+.briefing .panelTitle {display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 12px}
+.briefing .panelTitle b {font-size:18px;line-height:1.5}
+.briefing .panel .micro {margin-top:6px}
+.briefing figcaption {font-size:15px;line-height:1.75}
+.briefing select {max-width:100%;min-height:44px;background:var(--paper);border:1px solid var(--line);border-radius:2px;padding:6px 10px;font-size:14px}
+.briefing .bars {display:flex;gap:5px;margin:20px 0;align-items:end}
+.briefing .bar {flex:1;min-width:0;text-align:center;font:13px/1.25 var(--mono);font-variant-numeric:tabular-nums}
+.briefing .ink {display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:6px;height:145px;border-bottom:1px solid var(--line)}
+.briefing .ink i {display:block;background:color-mix(in srgb,var(--blue) 60%,var(--panel));width:min(64%,38px);height:var(--height)}
+.briefing .bar:last-child .ink i {background:var(--blue)}
+.briefing .bar:last-child b {color:var(--blue)}
+.briefing .bar small {display:block;color:var(--weak);font-size:inherit;margin-top:9px}
+.briefing .marketFigures {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding-inline:0}
+.briefing .marketFigures strong {display:block;color:var(--blue);font:500 clamp(30px,3.2vw,42px)/1.25 var(--serif);font-variant-numeric:tabular-nums;margin-bottom:6px}
+.briefing .marketFigures p {padding-inline:var(--inset);font-size:15px;line-height:1.65}
+.briefing .marketFigures p+p {margin:0;border-left:1px solid var(--line)}
+.briefing .marketFigures+.cases {border-top:0}
+
+.briefing .controls {display:grid;grid-template-columns:1fr 1fr;margin:18px 0 12px;border:1px solid var(--line)}
+.briefing .controls button {min-height:44px;border:0;background:transparent;padding:6px;border-radius:0}
+.briefing .controls button+button {border-left:1px solid var(--line)}
+.briefing table {width:100%;border-collapse:collapse;table-layout:fixed;font-size:14px;text-align:left;overflow-wrap:anywhere;line-height:1.65}
+.briefing td, .briefing th {padding:10px 6px;border-bottom:1px solid var(--line);font-weight:400;vertical-align:top}
+.briefing thead th {font-weight:600;color:var(--weak)}
+.briefing td:first-child, .briefing th:first-child {width:3.5em;padding-left:0}
+.briefing td:last-child, .briefing th:last-child {width:5.5em;padding-right:0}
+.briefing tbody td:last-child {color:var(--blue)}
+.briefing .overwritten tbody td:nth-child(2) {background:var(--tint);color:var(--warm)}
+
+.briefing .panel .result {padding-top:14px}
+
+.briefing .edition details {margin-top:16px;border-top:1px solid var(--line)}
+.briefing .edition summary {display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:46px;list-style:none;color:var(--blue);font-size:15px;font-weight:550;line-height:1.6;padding:10px 4px 10px 0}
+.briefing .edition summary:hover, .briefing .tail a:hover {color:var(--active);text-decoration:underline;text-underline-offset:.24em}
+.briefing .edition details[open]>summary {margin-bottom:4px}
+.briefing .method[open] {padding-bottom:12px}
+.briefing .follow {margin-top:var(--panel-gap);border-bottom:1px solid var(--line)}
+.briefing .follow[open] {padding-bottom:18px}
+.briefing .prompt blockquote {border-left:2px solid var(--blue);padding:0 0 0 16px;font-size:15px;user-select:all;margin-bottom:14px}
+
+.briefing .cases {border-block:1px solid var(--line)}
+.briefing .case {display:flex;flex-direction:column;min-width:0;padding:var(--panel-gap) 0}
+.briefing .case:first-child:not(:only-child) {padding-right:var(--gutter)}
+.briefing .case:only-child {grid-column:1 / -1;max-width:50em}
+.briefing .case.panel {padding:var(--inset)}
+.briefing .case.panel h2, .briefing .case.panel h3 {text-wrap:pretty}
+.briefing a, .briefing h1, .briefing h2, .briefing h3 {overflow-wrap:anywhere}
+.briefing .case+.case {border-left:1px solid var(--line);padding-left:var(--gutter)}
+.briefing .case .micro {color:var(--blue)}
+.briefing .case h2, .briefing .case h3 {margin:8px 0 14px}
+.briefing .refs {padding-top:14px;font-size:14px;line-height:1.75}
+.briefing .case .refs {margin-top:auto}
+.briefing .annotation {margin-top:18px}
+.briefing .action, .briefing .training {margin-top:var(--panel-gap);padding:18px var(--inset);border-left:2px solid var(--blue);background:color-mix(in srgb,var(--blue) 5%,var(--paper))}
+.briefing .action {display:grid;grid-template-columns:auto 1fr;gap:var(--panel-gap);align-items:baseline}
+.briefing .training blockquote {margin-top:8px;font:500 20px/1.7 var(--serif)}
+.briefing .training details:not([open]) {margin-bottom:-10px}
+.briefing .footer {padding-bottom:42px}
+.briefing .tail {display:flex;justify-content:space-between;gap:8px 24px;flex-wrap:wrap;font-size:15px;margin-block:18px 12px}
+.briefing .tail a {color:var(--blue)}
+
+@media(max-width:1100px){
+.briefing .wrap {padding-inline:40px}
+}
+@media(max-width:1000px){
+.briefing .shortcuts .serial {display:none}
+}
+@media(max-width:850px){
+.briefing .hero, .briefing .spread, .briefing .cases {grid-template-columns:1fr}
+.briefing .hero, .briefing .spread {gap:var(--panel-gap)}
+.briefing .leader h1 {font-size:clamp(2.1rem,6vw,3.25rem)}
+.briefing .case:first-child:not(:only-child) {padding-right:0}
+.briefing .case+.case {border-left:0;border-top:1px solid var(--line);padding-left:0}
+.briefing .ink {height:135px}
+}
+@media(max-width:767px){
+  .briefing{--site-height:57px}
+.briefing .wrap {padding-inline:20px}
+.briefing .shortcuts {display:flex;justify-content:flex-end}
+.briefing .shortcuts a:not([aria-current]) {display:none}
+.briefing .shortcuts a[aria-current] {flex:none;background:none;box-shadow:none;border:0}
+.briefing .shortcuts a[aria-current]::before {display:block;content:"正在读";font:400 12px/1.5 var(--sans);color:var(--weak)}
+}
+@media(max-width:620px){
+  .briefing{--nav-height:48px;--inset:16px;--panel-gap:20px}
+.briefing .top {min-height:68px;gap:8px}
+.briefing .brand {font-size:18px;gap:10px}
+.briefing .studio-brand-mark {width:32px;height:32px;font-size:21px}
+.briefing .studio-brand-mark span {font-size:12px}
+.briefing .issue {flex-direction:column;align-items:flex-end;gap:1px;font-size:12px}
+.briefing .issue select {font-size:13px;min-height:32px;padding:0}
+.briefing .contents a {grid-template-columns:2ch 1fr;gap:3px 12px;padding:12px 14px}
+.briefing .contents a>.toc-title {grid-column:2;font-size:15px}
+.briefing .secHead {display:block;margin-bottom:16px}
+.briefing .secHead .micro {display:block;text-align:left;margin-top:6px}
+.briefing .hero {margin-bottom:var(--panel-gap)}
+.briefing .leader h1 {margin-bottom:16px}
+.briefing .panelTitle b {font-size:16px}
+.briefing .panelTitle select {font-size:16px}
+.briefing .bars {gap:2px}
+.briefing .bar {font-size:12px}
+.briefing .ink {height:116px}
+.briefing .marketFigures {grid-template-columns:1fr;padding:0 var(--inset)}
+.briefing .marketFigures p {display:grid;grid-template-columns:5.25rem 1fr;gap:9px;align-items:center;font-size:14px;padding:14px 0}
+.briefing .marketFigures p+p {border-left:0;border-top:1px solid var(--line)}
+.briefing .marketFigures strong {margin:0;font-size:24px}
+.briefing .action {display:block}
+.briefing .action strong {display:block;margin-bottom:4px}
+.briefing .training blockquote {font-size:18px}
+.briefing .tail {display:grid;grid-template-columns:1fr auto}
+.briefing .tail a {display:flex;align-items:center;min-height:44px}
+}
+@media(max-width:375px){
+  .briefing{--inset:13px}
+.briefing .wrap {padding-inline:14px}
+.briefing .leader h1 {font-size:1.95rem}
+.briefing .edition>h2 {font-size:clamp(1.5rem,7.9vw,1.8rem)}
+.briefing .bar b {font-size:11px}
+}
+@media(max-width:359px){
+.briefing .brand {font-size:16px;gap:6px}
+.briefing .panelTitle select {width:100%}
+}
+@media print{
+  .briefing{--ink:#111;--paper:#fff;--panel:#fff;--weak:#333;--blue:#173177;--line:#ccc;--soft:#eee;--faint:#ebf0ff}
+  .briefing{font-size:11pt;print-color-adjust:exact}.briefing .wrap {padding:0}.briefing .issue-nav, .briefing .controls, .briefing .tail a:last-child {display:none}
+.briefing .case, .briefing .panel, .briefing .action, .briefing .training, .briefing .marketFigures {break-inside:avoid}
+.briefing :where(h1,h2,h3) {break-after:avoid}.briefing a {color:inherit}.briefing .hero, .briefing .spread {display:block}.briefing .panel {margin:24px 0}
+}
+
+/* 与博客的导航、旧档案、机会及趋势共用同一套主题。 */
+.site-navbar:has([aria-current="page"][href="/ai-daily"]), .briefing {
+  --background:var(--paper); --foreground:var(--ink); --muted-foreground:var(--weak);
+  --border:var(--line); --primary:var(--blue); --accent:var(--faint); --accent-foreground:var(--active);
+  --card:var(--panel); --muted:var(--soft); --site-warm:var(--warm);
+}
+.briefing .issue a {color:var(--weak); text-decoration:none}
+.briefing .issue a:hover, .briefing .ai-daily-archive-list a:hover {color:var(--blue)}
+.briefing .leader h1 .phrase {display:block}
+.briefing .edition > h1 {margin-bottom:var(--panel-gap);max-width:19em}
+.briefing .take {margin-top:1em}
+.briefing .take p:first-of-type {display:inline}
+.briefing .take b {margin-right:1em}
+.briefing .refs p {display:flex;gap:6px 20px;flex-wrap:wrap}
+.briefing .case p:has(>em:only-child), .briefing .method p, .briefing .prompt blockquote + p {font-size:14px;line-height:1.75;color:var(--weak)}
+.briefing em {font-style:normal}
+.briefing .method a {display:inline-block}
+.briefing .freshness, .briefing .adjacent {display:flex;justify-content:space-between;align-items:center;gap:8px 16px;flex-wrap:wrap;padding-block:16px;font-size:14px}
+.briefing .freshness {border-bottom:1px solid var(--line);color:var(--weak)}
+.briefing .adjacent {margin-block:24px 32px;border-block:1px solid var(--line)}
+.briefing .adjacent a {display:flex;align-items:center;min-height:36px}
+.briefing .ai-trends {margin-top:var(--section-gap);padding-top:18px;border-top:2px solid var(--ink)}
+.briefing .ai-trends > header h2 {font:500 clamp(1.8rem,3.1vw,2.75rem)/1.32 var(--serif)}
+.briefing .ai-trend-panel h3{font:500 clamp(21px,2vw,26px)/1.45 var(--serif)}
+.briefing .ai-trend-panel ol>li:only-child {grid-column:1/-1;max-width:48em}
+.briefing .ai-trend-tabs {gap:0;padding:0;height:auto;border-radius:0;border:1px solid var(--line);background:var(--panel)}
+.briefing .ai-trend-tabs [data-slot=tabs-trigger] {border-radius:0}
+.briefing .ai-trend-tabs [data-active] {background:var(--faint);color:var(--active);box-shadow:inset 0 -2px var(--blue)}
+.briefing .ai-daily-archive-list a {color:inherit;text-decoration:none}
+.briefing .ai-daily-archive-list .ai-daily-archive-title {font-size:clamp(18px,2vw,22px)}
+.briefing .ai-opportunity-list > li {border-radius:0;background:var(--panel)}
+.briefing .ai-opportunity-section {padding-top:4px;margin-top:0;border:0}
+.briefing .resource, .briefing .source-list details {border-top:1px solid var(--line)}
+.briefing .resource[open], .briefing .source-list details[open] {padding-bottom:18px}
+.briefing .resource>summary, .briefing .source-list summary, .briefing .ai-trends summary, .briefing .ai-opportunity-section summary {list-style:none;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:48px;font-size:15px;color:var(--blue);padding:10px 4px 10px 0}
+.briefing .source-list summary {color:var(--ink)}
+.briefing .source-list summary span {font:14px var(--sans);color:var(--weak);margin-left:auto}
+.briefing .source-list li {margin-block:10px;max-width:68em;line-height:1.8}
+.briefing .footer>.note {margin-bottom:24px}
+.briefing .legacy h2, .briefing .source-section h2 {font:500 27px/1.45 var(--serif);margin:32px 0 18px}
+.briefing .legacy {max-width:50em}
+.briefing .legacy h1 {font-size:clamp(28px,3.4vw,44px)}
+.briefing .legacy .reading-prose {color:var(--ink)}
+@media(min-width:768px) {
+  .briefing .ai-opportunity-list {grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:900px) {
+  .briefing .shortcuts a {font-size:13px}
+}
+@media(max-width:767px) {
+  .briefing .shortcuts a {font-size:14px}
+  .briefing .ai-trend-panel ol {grid-template-columns:1fr}
+  .briefing .ai-trend-tabs [data-slot=tabs-trigger] {padding-inline:16px}
+}

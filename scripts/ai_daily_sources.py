@@ -12,6 +12,7 @@ from dataclasses import dataclass, field
 from datetime import date, datetime, timezone
 from email.utils import parsedate_to_datetime
 from enum import Enum
+from pathlib import Path
 from typing import Any, Callable, Iterable, Mapping, Protocol
 from urllib.parse import parse_qsl, urlencode, urljoin, urlsplit, urlunsplit
 
@@ -238,6 +239,53 @@ class CallableSource:
                 SourceStatus.FAILED,
                 error=f"{type(error).__name__}: {error}",
             )
+
+
+class ApplicationNotesSource:
+    """Read the editor's dated notes on opened primary sources, never search snippets."""
+
+    name = "应用原文"
+    signal_type = SignalType.STORY
+    supports_historical = False
+
+    def fetch(self, context: SourceContext) -> SourceResult:
+        path = context.env.get("AI_APPLICATION_FILE")
+        if not path or context.historical:
+            return SourceResult(self.name, SourceStatus.SKIPPED)
+        try:
+            data = json.loads(Path(path).read_text(encoding="utf-8"))
+            if (not isinstance(data, dict) or data.get("date") != context.target_date.isoformat()
+                    or not isinstance(data.get("items"), list)):
+                raise ValueError("invalid application notes date or items")
+        except (OSError, ValueError):
+            return SourceResult(self.name, SourceStatus.FAILED, error="unreadable or mismatched application notes")
+        notes = []
+        for entry in data["items"][:min(context.limit, 8)]:
+            keys = ("publisher", "title", "url", "published_at", "summary", "kind")
+            if not isinstance(entry, dict) or any(not isinstance(entry.get(k), str) for k in keys):
+                continue
+            publisher, title, url, published, summary, kind = (" ".join(entry[k].split()) for k in keys)
+            try:
+                link = urlsplit(url)
+                day = date.fromisoformat(published)
+            except ValueError:
+                continue
+            if (not publisher or not title or not 50 <= len(summary) <= 1100 or day > context.target_date
+                    or (context.target_date - day).days > 6
+                    or kind not in ("使用方复盘", "厂商访谈", "公开数据", "操作说明")
+                    or link.scheme != "https" or not link.hostname or link.username is not None
+                    or link.hostname.removeprefix("www.") in ("github.com", "aihot.news")
+                    or re.search(r"[\s<>\[\]()]", url)):
+                continue
+            notes.append({
+                "title": title[:200], "url": url, "published_at": published, "author": publisher[:80],
+                "summary": f"{publisher[:80]}（{kind}，{published}）记录了以下内容。{summary}",
+                "metadata": {"material_kind": "application_notes"},
+            })
+        result = SourceResult.from_dicts(self.name, SourceTier.AGGREGATOR, notes)
+        if len(notes) < len(data["items"]):
+            result.error = "some application notes were incomplete or outside the window"
+        return result
 
 
 class OpenAINewsSource:

@@ -7,6 +7,7 @@ from dataclasses import dataclass
 from datetime import date, datetime, timedelta
 from decimal import Decimal
 from enum import Enum
+from itertools import count
 from typing import Callable, Iterable, Mapping
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 from zoneinfo import ZoneInfo
@@ -76,6 +77,10 @@ KNOWN_SOURCE_NAMES = (
     "博客园",
 )
 ALWAYS_RELEVANT_FALLBACK_SOURCES = {
+    "应用原文",
+    "Google Workspace",
+    "Microsoft 365",
+    "Salesforce",
     "OpenAI",
     "Anthropic",
     "GitHub Changelog",
@@ -161,9 +166,19 @@ def filter_usable_items(
     return usable
 
 
+def application_evidence(item: SourceItem) -> bool:
+    """Rankings, discussion and deadlines may inspire a question, not substantiate it."""
+    return (bool(item.summary.strip())
+            and item.source_tier != SourceTier.COMMUNITY
+            and item.metadata.get("signal_type", "story") == "story"
+            and item.metadata.get("date_basis") not in ("snapshot", "deadline", "rolling")
+            and urlsplit(item.url).hostname not in ("github.com", "www.github.com"))
+
+
 def validate_report(
     content: str,
     evidence: Iterable[SourceItem],
+    *, application: bool = False,
 ) -> ValidationResult:
     items = list(evidence)
     issues = []
@@ -178,6 +193,11 @@ def validate_report(
 
     seen_item_urls = {}
     blocks = ORDERED_ITEM_PATTERN.findall(content)
+    if application:
+        sections = re.split(r"(?m)^##\s+\d{2}\s+", content)[1:]
+        if (not 1 <= len(sections) <= 4 or len(sections) != len(blocks)
+                or any(len(ORDERED_ITEM_PATTERN.findall(section)) != 1 for section in sections)):
+            issues.append("应用观察每栏仅写一个编号条目，最多四栏")
     if not blocks:
         issues.append("report has no numbered items; use '1. **标题**' for each story")
     for index, block in enumerate(blocks, 1):
@@ -203,6 +223,20 @@ def validate_report(
             for url in block_urls
             if _canonical_url(url) in allowed
         ]
+        if application:
+            if not re.match(r"^\d+\.\s+\*\*[^*\n]+[？?]\*\*", block):
+                issues.append(f"第 {index} 篇缺少加粗的问题标题")
+            for field in ("判断", "行动", "说明"):
+                if len(re.findall(r"(?m)^[ \t]*\*\*" + field + r"(?:\s*·\s*[^*\n]+)?\*\*\s*\S", block)) != 1:
+                    issues.append(f"第 {index} 篇须有一段 **{field}**")
+            cases = re.findall(r"(?m)^[ \t]*\*\*案例\s*·\s*[^*\n]+\*\*\s*\S", block)
+            if not 1 <= len(cases) <= 2:
+                issues.append(f"第 {index} 篇须有一至两个 **案例 · 组织或角色** 小标题")
+            case_blocks = re.split(r"(?m)^[ \t]*\*\*案例\s*·", block)[1:]
+            if any(not _extract_urls(re.split(r"(?m)^[ \t]*\*\*(?:行动|说明)", case)[0]) for case in case_blocks):
+                issues.append(f"第 {index} 篇每个案例都须在行动前紧邻自己的来源")
+            if not any(application_evidence(item) for item in block_items):
+                issues.append(f"第 {index} 篇缺少应用证据，榜单、社区线索、活动或搜索热度不能独立成稿")
         if any(not item.summary.strip() for item in block_items):
             issues.append(f"numbered item {index} lacks usable source material; title-only writing is not allowed")
         # Facts must be supported by this item's citations, never another article.
@@ -274,6 +308,7 @@ def _claim_issues(content, items):
         if (match["currency"] or match["scale"] or match["unit"]) and _metric_key(match) not in evidence_metrics:
             issues.append(f"unsupported metric: {match[0].strip()}")
     active_sources = {item.source for item in items}
+    active_sources.update(item.author for item in items if item.metadata.get("material_kind") == "application_notes")
     for source_name in KNOWN_SOURCE_NAMES:
         attributed = re.search(r"(?:据|援引|来源[:：]?)\s*" + re.escape(source_name), content)
         attributed = attributed or re.search(re.escape(source_name) + r"\s*(?:显示|表示|指出|称|披露)", content)
@@ -285,6 +320,22 @@ def _claim_issues(content, items):
     return issues
 
 
+def _format_application(content: str) -> str:
+    """Section typography is a layout concern, not a reason to reject sound reporting."""
+    numbers = count(1)
+
+    def heading(match):
+        caption = match[1].strip().strip("*").strip()
+        label, _, topic = caption.partition("·")
+        if not re.fullmatch(r"[\u4e00-\u9fff]{4}", label.strip()):
+            label, topic = "应用观察", caption
+        subtitle = f" · {topic.strip()}" if topic.strip() else ""
+        return f"## {next(numbers):02d} {label.strip()}{subtitle}"
+
+    content = re.sub(r"(?m)^##[ \t]+\d{1,2}[ \t]+([^\n]+)$", heading, content)
+    return re.sub(r"(?m)^[ \t]*(\*\*(?:判断|案例|行动|说明))", r"   \1", content)
+
+
 def validate_repair_or_fallback(
     content: str,
     results: Mapping[str, SourceResult],
@@ -294,13 +345,19 @@ def validate_repair_or_fallback(
     require_exact_date: bool = False,
     audit: Callable[[str], str | None] | None = None,
     history: list[dict] | None = None,
+    application: bool = False,
 ) -> QualityResult:
     items = _usable_from_results(
         results,
         target_date,
         require_exact_date=require_exact_date,
     )
-    initial = validate_report(content, items)
+    def validate(candidate):
+        return validate_report(candidate, items, application=application)
+
+    if application:
+        content = _format_application(content)
+    initial = validate(content)
     final_issues = list(initial.issues)
 
     audit_attempted = False
@@ -318,6 +375,15 @@ def validate_repair_or_fallback(
         if not issues:
             return QualityResult(candidate, mode, initial.issues, bindings)
         final_issues.extend(issues)
+        # The reviewer only returns bindings after checking the complete batch's IDs.
+        # Keep exactly those unchanged blocks and re-check all cross-item constraints.
+        if bindings:
+            keep = {int(entry["id"]) for entry in bindings}
+            numbers = iter(range(1, len(ORDERED_ITEM_PATTERN.findall(candidate)) + 1))
+            kept = ORDERED_ITEM_PATTERN.sub(lambda match: match[0] if next(numbers) in keep else "", candidate)
+            kept = _drop_empty_sections(kept)
+            if validate(kept).valid:
+                return QualityResult(kept, QualityMode.REPAIRED, tuple(final_issues), bindings)
         return None
 
     if initial.valid:
@@ -326,15 +392,17 @@ def validate_repair_or_fallback(
             return accepted
 
     if not initial.valid and repair is not None:
-        repaired = repair(_repair_prompt(content, initial.issues, items))
+        repaired = repair(_repair_prompt(content, initial.issues, items, application=application))
         if repaired:
-            repaired_validation = validate_report(repaired, items)
+            if application:
+                repaired = _format_application(repaired)
+            repaired_validation = validate(repaired)
             if repaired_validation.valid:
                 accepted = accept(repaired, QualityMode.REPAIRED)
                 if accepted:
                     return accepted
-            pruned = _prune_invalid_numbered_items(repaired, items)
-            pruned_validation = validate_report(pruned, items)
+            pruned = _prune_invalid_numbered_items(repaired, items, application=application)
+            pruned_validation = validate(pruned)
             if pruned_validation.valid:
                 accepted = accept(pruned, QualityMode.REPAIRED)
                 if accepted:
@@ -342,6 +410,13 @@ def validate_repair_or_fallback(
             final_issues.extend(
                 f"repair: {issue}" for issue in repaired_validation.issues
             )
+
+    if application and not audit_attempted and not initial.valid:
+        pruned = _prune_invalid_numbered_items(content, items, application=True)
+        if pruned and validate(pruned).valid:
+            accepted = accept(pruned, QualityMode.REPAIRED)
+            if accepted:
+                return accepted
 
     fallback = build_signal_fallback(
         results,
@@ -424,6 +499,7 @@ def _repair_prompt(
     content: str,
     issues: Iterable[str],
     items: Iterable[SourceItem],
+    *, application: bool = False,
 ) -> str:
     evidence_lines = [
         f"- [{item.source_tier.value}/{item.metadata.get('signal_type', 'story')}] {item.source}: "
@@ -433,6 +509,7 @@ def _repair_prompt(
     return f"""修复下面的 AI 日报正文。只允许使用证据清单中的事实和 URL。
 
 要求：
+{"每栏限一个问题，格式为 ## 01 四字栏目 · 简短任务名。1. **问题** 后分段依次写导语、**判断**、**案例 · 角色** 小标题及有原文支持的操作和来源、**行动 · 动手试试**、**说明**。每段缩进三空格。每篇须有实际应用依据，不以榜单、讨论或活动单独成稿，无法举证的整篇删去。" if application else ""}
 - 保留 `## NN` 编号栏目结构。
 - 在事实和来源约束允许时保留面向读者的通俗解释、具体场景和可操作建议，不凭空补充效果或保证。
 - 每条事件必须以 `1. **标题**` 这样的有序列表开头；所有正文都放入对应条目，不写条目外导语或总结。
@@ -463,20 +540,24 @@ def _repair_prompt(
 def _prune_invalid_numbered_items(
     content: str,
     evidence: Iterable[SourceItem],
+    *, application: bool = False,
 ) -> str:
     items = list(evidence)
     used_urls = set()
 
     def keep_valid(match: re.Match[str]) -> str:
         block = match.group(0).strip()
-        candidate = f"## 01 校验\n\n{block}\n"
+        candidate = f"## 01 应用校验\n\n{block}\n"
         urls = {_canonical_url(url) for url in _extract_urls(block)}
-        if urls & used_urls or not validate_report(candidate, items).valid:
+        if urls & used_urls or not validate_report(candidate, items, application=application).valid:
             return ""
         used_urls.update(urls)
         return match.group(0)
 
-    pruned = ORDERED_ITEM_PATTERN.sub(keep_valid, content)
+    return _drop_empty_sections(ORDERED_ITEM_PATTERN.sub(keep_valid, content))
+
+
+def _drop_empty_sections(pruned: str) -> str:
     sections = re.split(r"(?m)(?=^##\s+)", pruned)
     kept = []
     for section in sections:
@@ -486,7 +567,7 @@ def _prune_invalid_numbered_items(
             section
         ):
             continue
-        kept.append(section.strip())
+        kept.append(re.sub(r"^##\s+\d{2}\b", f"## {len(kept) + 1:02d}", section.strip()))
     return "\n\n".join(kept).strip()
 
 

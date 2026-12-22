@@ -1,30 +1,26 @@
-interface AiDailyMastheadProps {
-  heading?: boolean
-  date?: string
-  issueId?: string
-}
+import { Link, useNavigate } from 'react-router-dom'
+import type { AiDailyMeta } from '@/lib/ai-daily'
 
-export function AiDailyMasthead({ date, issueId, heading }: AiDailyMastheadProps) {
+export function AiDailyMasthead({ post, posts, index }: {
+  post: AiDailyMeta
+  posts: AiDailyMeta[]
+  index: boolean
+}) {
+  const navigate = useNavigate()
   return (
-    <header className="ai-daily-masthead">
-      <div className="ai-daily-identity">
-        <span className="ai-daily-mark" aria-hidden="true">
-          <Sparkles />
-        </span>
-        <div>
-          {heading ? (
-            <h1 className="ai-daily-brand">AI 行动情报站</h1>
-          ) : (
-            <p className="ai-daily-brand">AI 行动情报站</p>
-          )}
-          <p className="ai-daily-brand-note">筛选变化 · 理解价值 · 开始行动</p>
-        </div>
-      </div>
-      <div className="ai-daily-masthead-meta">
-        {date ? <time>{date}</time> : <span>每日更新</span>}
-        {issueId && <span>ISSUE {issueId.slice(-4)}</span>}
+    <header className="top" id="briefing-top">
+      <Link to="/ai-daily" className="brand" aria-label="AI 应用观察首页">
+        <span className="studio-brand-mark" aria-hidden="true">im<span>↗</span></span>
+        AI 应用观察
+      </Link>
+      <div className="issue">
+        {index ? <Link to={'/ai-daily/' + post.slug}>本期链接 ↗</Link> : <Link to="/ai-daily">← 情报首页</Link>}
+        <select aria-label="按日期阅读" value={post.slug} onChange={event => navigate('/ai-daily/' + event.target.value)}>
+          {posts.map(issue => (
+            <option key={issue.slug} value={issue.slug}>{issue.dateISO.replaceAll('-', '.')}</option>
+          ))}
+        </select>
       </div>
     </header>
   )
 }
-import { Sparkles } from 'lucide-react'

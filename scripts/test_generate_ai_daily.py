@@ -203,7 +203,22 @@ class SourceRegistryContractTest(unittest.TestCase):
         import json
         item = SourceItem(source="OpenAI",title="AI工具新增导出",url="https://example.org/fresh",
                           summary="AI工具新增文件导出功能。",published_at="2026-07-01",source_tier=SourceTier.OFFICIAL)
-        report = "## 01 今日变化\n\n1. **AI工具新增导出**\nAI工具新增文件导出功能。[来源](https://example.org/fresh)\n"
+        report = """## 01 办公实操 · 导出文件
+
+1. **导出后怎么查漏行？**
+
+   导出文件后，原来的记录还在吗？
+
+   **判断** 先用练习数据核对。
+
+   **案例 · 文件导出** 可导出文件
+
+   AI工具新增文件导出功能。[来源](https://example.org/fresh)
+
+   **行动 · 试一次** 导出一张虚构清单，逐行对照编号。
+
+   **说明** 未给出错误率。
+"""
         response = json.dumps({"items":[{"id":"1","supported":True,"citations":[
             {"url":item.url,"quote":item.summary}],"previousIds":[],"newInformation":""}]},ensure_ascii=False)
         with tempfile.TemporaryDirectory() as directory:
@@ -220,6 +235,9 @@ class SourceRegistryContractTest(unittest.TestCase):
                 self.assertEqual(MODULE._run_generation(args),0)
                 raw = (archive / '2026-07-01.md').read_text()
                 self.assertIn('evidence: {',raw)
+                self.assertIn('format: application', raw)
+                self.assertIn('AI 应用观察 · 导出后怎么查漏行？', raw)
+                self.assertIn('**线索** 资料发布于 2026-07-01', raw)
                 history = MODULE.read_history(archive,date(2026,7,2))
                 self.assertEqual(history[0]['sources'][0]['url'],item.url)
                 self.assertEqual(history[0]['quotes'],[item.summary])
@@ -248,7 +266,10 @@ class SourceRegistryContractTest(unittest.TestCase):
         self.assertEqual(
             names,
             {
-                "GitHub Trending",
+                "应用原文",
+                "Google Workspace",
+                "Microsoft 365",
+                "Salesforce",
                 "HuggingFace Papers",
                 "OpenAI",
                 "Anthropic",
@@ -275,6 +296,7 @@ class SourceRegistryContractTest(unittest.TestCase):
         }
 
         self.assertNotIn("Hacker News", names)
+        self.assertNotIn("GitHub Trending", names)
         self.assertNotIn("X/Twitter", names)
         self.assertNotIn("Follow Builders", names)
 
@@ -593,7 +615,7 @@ class MarkdownDateTest(unittest.TestCase):
             generated_at=generated,
         )
 
-        self.assertIn('title: "AI 行动情报站 - 2026年07月01日"', markdown)
+        self.assertIn('title: "AI 应用观察 · 来源速览 - 2026年07月01日"', markdown)
         self.assertIn("date: 2026-07-01", markdown)
 
 

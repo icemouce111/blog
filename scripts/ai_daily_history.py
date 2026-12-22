@@ -67,7 +67,8 @@ def read_history(directory: Path, target: date) -> list[dict]:
             saved = []
         # Existing reports also use standalone bold titles and source-archive
         # bullets. Keep their following paragraphs and URLs, including mixed styles.
-        blocks = HISTORY_ITEMS.findall(body)
+        # Named fields and bold headings inside an audited story are part of the same item.
+        blocks = (NUMBERED if saved else HISTORY_ITEMS).findall(body)
         if not isinstance(saved, list) or len(saved) != len(blocks) or any(not isinstance(entry, dict) for entry in saved):
             saved = []
         for index, block in enumerate(blocks):

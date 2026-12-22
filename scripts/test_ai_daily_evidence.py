@@ -97,6 +97,23 @@ class EvidenceBindingTest(unittest.TestCase):
                 result, _ = self.run_review(reply)
                 self.assertEqual(result.mode, QualityMode.FALLBACK)
 
+    def test_complete_review_can_keep_a_supported_second_story(self):
+        other = SourceItem('OpenAI', '工具B', 'https://example.org/b', summary='工具B可以导入表格。')
+        report = self.report + '\n## 02 办公实操\n\n1. **导入表格**\n工具B可以导入表格。[来源](https://example.org/b)'
+        items = [{'id': '1', 'supported': False},
+                 {'id': '2', 'supported': True, 'citations': [{'url': other.url, 'quote': other.summary}],
+                  'previousIds': [], 'newInformation': ''}]
+        def evaluate(entries):
+            return validate_repair_or_fallback(report,
+                {'OpenAI': SourceResult('OpenAI', SourceStatus.ACTIVE, [self.source, other])},
+                target_date=date(2026, 7, 1), repair=None, audit=lambda _: json.dumps({'items': entries}))
+        result = evaluate(items)
+        self.assertEqual(result.mode, QualityMode.REPAIRED)
+        self.assertTrue(result.content.startswith('## 01 办公实操'))
+        self.assertNotIn('工具A', result.content)
+        self.assertEqual([entry['sources'][0]['url'] for entry in result.bindings], [other.url])
+        self.assertEqual(evaluate(items[1:]).mode, QualityMode.FALLBACK)
+
     def test_prior_event_requires_new_quoted_information_and_cannot_hide_its_history(self):
         self.source.metadata['previous_reports'] = ['2026-06-30:1']
         history = [{'id':'2026-06-30:1','text':'工具A新增导出。','quotes':['工具A增加文件导出功能']}]

@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict'
+import { readFileSync } from 'node:fs'
 import test from 'node:test'
 import {
   createIssueId,
@@ -7,6 +8,18 @@ import {
   parseFrontmatter,
   parseAiDailyContent,
 } from '../src/lib/ai-daily-parser.ts'
+
+test('the application issue keeps all five stories, interactive tables and original archive', () => {
+  const file = new URL('../src/content/ai-daily/2026-12-21.md', import.meta.url)
+  const { content, data } = parseFrontmatter(readFileSync(file, 'utf8'))
+  const issue = parseAiDailyContent(content, data.format === 'application')
+  assert.deepEqual(issue.chapters.map(chapter => chapter.label), ['创作趋势', '商业观察', '团队案例', '表格实操', '售前答卷'])
+  assert.equal(issue.isSignalArchive, false)
+  assert.equal(issue.chapters[0].blocks.filter(block => block.kind === '案例').length, 2)
+  assert.match(issue.chapters[0].blocks.find(block => block.kind === '图表')!.body, /1\.76/)
+  assert.match(issue.chapters[3].blocks.find(block => block.kind === '表格')!.body, /标牌松了/)
+  assert.equal(issue.sections.at(-1)?.markdown.match(/^- /gm)?.length, 32)
+})
 
 test('parses numbered editorial sections and derives a lead story', () => {
   const result = parseAiDailyContent(`

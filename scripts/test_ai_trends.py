@@ -42,7 +42,9 @@ class AiTrendRefreshTest(unittest.TestCase):
             content.mkdir()
             for day in range(26, 30):
                 (content / f"2026-06-{day}.md").write_text(
-                    f"# Daily\nhttps://example.com/{day}\n",
+                    f"---\nevidence: https://example.com/internal\n---\n"
+                    f"### GitHub Trending\n- **Popular** [repo](https://github.com/owner/repo)\n"
+                    f"### OpenAI\n- **客户案例** 团队用表格复核每一条记录 [来源](https://example.com/{day})\n",
                     encoding="utf-8",
                 )
             snapshot = root / "trends.json"
@@ -57,27 +59,51 @@ class AiTrendRefreshTest(unittest.TestCase):
                     "title": f"趋势 {index}",
                     "summary": "有档案来源支持的应用趋势判断。",
                     "sources": [{
-                        "title": "Known",
-                        "url": "https://example.com/29",
-                    }],
+                        "id": key,
+                        "quote": "用表格复核每一条记录",
+                    } for key in ("A3", "B1")],
                 } for index in range(1, 4)]
             }
 
+            prompts = []
             changed = refresh_trends(
                 content,
                 snapshot,
-                lambda _prompt: json.dumps(output, ensure_ascii=False),
+                lambda prompt: prompts.append(prompt) or json.dumps(output, ensure_ascii=False),
                 now=datetime(2026, 6, 29, 12, tzinfo=timezone.utc),
             )
             saved = json.loads(snapshot.read_text(encoding="utf-8"))
 
             self.assertTrue(changed)
+            self.assertNotIn("github.com", prompts[0])
+            self.assertNotIn("example.com/internal", prompts[0])
+            self.assertEqual(len(saved["windows"][0]["insights"]), 1)
             self.assertEqual(saved["windows"][0]["mode"], "generated")
             self.assertEqual(saved["windows"][0]["coverageCount"], 4)
             self.assertEqual(
-                saved["windows"][0]["insights"][0]["sources"][0]["publishedAt"],
+                saved["windows"][0]["insights"][0]["sources"][1]["publishedAt"],
                 "2026-06-29",
             )
+
+    def test_rejects_one_day_and_misquoted_comparisons(self):
+        from scripts.ai_trends import _validated_insights
+        inputs = {
+            "https://one.example/a": {"date": "2026-06-28", "title": "收录一", "text": "团队用表格复核每一条记录"},
+            "https://two.example/b": {"date": "2026-06-29", "title": "收录二", "text": "保留每行原始记录再分类"},
+        }
+        sources = [{"id": key, "quote": item["text"]} for key, item in zip(("A1", "B1"), inputs.values())]
+        def check(window):
+            raw = json.dumps({"insights": [{"title": "谁复核？", "summary": "两种复核做法。", "sources": sources}]})
+            return _validated_insights(raw, inputs, window)
+        self.assertTrue(check("week"))
+        sources.reverse()
+        self.assertTrue(check("week"))
+        sources.reverse()
+        self.assertFalse(check("month"))
+        sources[1]["quote"] = "团队用表格复核每一条记录"
+        self.assertFalse(check("week"))
+        sources.pop()
+        self.assertFalse(check("week"))
 
     def test_preserves_snapshot_when_generated_sources_are_unknown(self):
         with tempfile.TemporaryDirectory() as directory:
@@ -86,7 +112,9 @@ class AiTrendRefreshTest(unittest.TestCase):
             content.mkdir()
             for day in range(26, 30):
                 (content / f"2026-06-{day}.md").write_text(
-                    f"# Daily\nhttps://example.com/{day}\n",
+                    f"---\nevidence: https://example.com/internal\n---\n"
+                    f"### GitHub Trending\n- **Popular** [repo](https://github.com/owner/repo)\n"
+                    f"### OpenAI\n- **客户案例** 团队用表格复核每一条记录 [来源](https://example.com/{day})\n",
                     encoding="utf-8",
                 )
             snapshot = root / "trends.json"

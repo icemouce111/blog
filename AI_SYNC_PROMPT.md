@@ -65,7 +65,7 @@ src/
 
 ## Markdown 文件格式
 
-博客文章（`src/content/blog/`）和 AI 日报（`src/content/ai-daily/`）使用相同的 frontmatter 格式：
+博客文章（`src/content/blog/`）使用以下 frontmatter 格式。AI 情报按 [AI 应用观察运行说明](docs/sop/ai-daily.md) 更新，栏目和目录由稿件内容决定。
 
 ```yaml
 ---
@@ -100,7 +100,6 @@ git add . && git commit -m "描述改动" && git push
 
 ## 当前已知问题
 
-- AI 日报目录（src/content/ai-daily/）刚创建，还没有日报文件
 - BlogPostPage 的 TOC 已移到左侧
 - 不要改暗色模式相关代码（工作正常）
 

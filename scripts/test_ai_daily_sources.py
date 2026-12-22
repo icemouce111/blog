@@ -1,9 +1,12 @@
 import json
+import tempfile
 import unittest
 from datetime import date
+from pathlib import Path
 
 from scripts.ai_daily_sources import (
     AnthropicNewsSource,
+    ApplicationNotesSource,
     CallableSource,
     FollowBuildersSource,
     LinuxDoSource,
@@ -57,6 +60,31 @@ def context(*, historical=False, **env):
         env=env,
         historical=historical,
     )
+
+
+class ApplicationNotesTest(unittest.TestCase):
+    def test_dated_primary_notes_skip_rankings_and_outdated_material(self):
+        source = ApplicationNotesSource()
+        note = {
+            "title": "表格复核流程", "publisher": "示例机构", "url": "https://example.org/review",
+            "kind": "操作说明", "published_at": "2026-12-16",
+            "summary": "在表格的空白列中写入分类建议，原始描述保留在旁边，复核人员逐行核对出处。该文只说明操作步骤，没有披露使用人数或复核耗时。",
+        }
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "notes.json"
+            path.write_text(json.dumps({"date": "2026-12-22", "items": [
+                note, dict(note, summary="标题而已"), dict(note, url="https://github.com/user/repo"),
+                dict(note, published_at="2026-12-15"), dict(note, published_at="2026-12-23"),
+            ]}))
+            env = {"AI_APPLICATION_FILE": str(path)}
+            day = date(2026, 12, 22)
+            result = source.fetch(SourceContext(day, env=env))
+            self.assertEqual([item.author for item in result.items], ["示例机构"])
+            self.assertEqual(result.items[0].metadata["material_kind"], "application_notes")
+            self.assertIn("操作说明", result.items[0].summary)
+            self.assertEqual(source.fetch(SourceContext(day, env=env, historical=True)).status, SourceStatus.SKIPPED)
+            self.assertEqual(source.fetch(SourceContext(date(2026, 12, 23), env=env)).status, SourceStatus.FAILED)
+            self.assertEqual(source.fetch(SourceContext(day, env={})).status, SourceStatus.SKIPPED)
 
 
 class OfficialSourceTest(unittest.TestCase):

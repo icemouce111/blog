@@ -4,70 +4,39 @@
       "window": "week",
       "rangeStart": "2026-12-15",
       "rangeEnd": "2026-12-21",
-      "updatedAt": "2026-12-21T21:46:56+08:00",
+      "updatedAt": "2026-12-22T10:16:14+08:00",
       "coverageCount": 7,
-      "mode": "generated",
+      "mode": "curated",
       "insights": [
         {
-          "title": "编码智能体从生成走向交付闭环",
-          "summary": "本周编码智能体开始接管提交、PR、审查修复与合并跟进，GitHub 也把代码扫描告警直接分配给自动修复会话；但开发者讨论指出，提交量增长并未同步转化为上线软件，瓶颈转向审查、发布与真实使用，团队需要把门禁、权限和人工复核嵌入工作流。",
+          "title": "寄样快了，仓库也能早点发货吗？",
+          "summary": "PerfectTed 在厂商访谈里说，AI 能给寄样建议后，员工还得把结果抄给仓库。接通物流工具才省掉这一步。另一家机构 Abundance 把邮件归档写成固定程序，后来每次归档都用不着再问 AI。给自己的流程计时，可以一直记到下一位同事拿到能用的文件。",
           "sources": [
             {
-              "title": "Claude Code 推出 /ship 命令，自动提交、开 PR 并跟进最长七天",
-              "url": "https://aihot.news/items/tepa6oak2kf41it4hgeo3zr4y",
+              "title": "PerfectTed 的寄样流程",
+              "url": "https://openai.com/business/customer-stories/perfectted",
               "publishedAt": "2026-12-17"
             },
             {
-              "title": "Assign code scanning alerts to agentic autofix via REST API",
-              "url": "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/",
-              "publishedAt": "2026-12-17"
-            },
-            {
-              "title": "提交暴涨 240%，发布只多 30%：谁在生产没人交付的代码？",
-              "url": "https://www.cnblogs.com/codigger/p/24010621",
-              "publishedAt": "2026-12-18"
+              "title": "Abundance 的邮件归档",
+              "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+              "publishedAt": "2026-12-19"
             }
           ]
         },
         {
-          "title": "桌面与邮件代理进入日常办公流",
-          "summary": "OpenAI 的 Skydive 让 ChatGPT 实时看屏并操作 Mac，dotmail 让 dot 用用户邮箱收发邮件、代发消息；Gemini 智能体则以持续会话和多任务委派进入手机与桌面。办公代理从问答转向跨应用执行，权限边界、额度成本与人工接管成为采用前提。",
+          "title": "一份调研能出好几版广告，谁来挑开头？",
+          "summary": "OpenAI 介绍的新营销插件能把客户研究转成简报、邮件、广告和视频。另一边，Decode 在制作复盘中说，他们直到把片头改成观众碰到过的问题，才知道每个镜头该讲什么。下次试两个片头，先请没看过产品的人复述看懂了什么，再决定要不要继续做。",
           "sources": [
             {
-              "title": "Meet Skydive",
-              "url": "https://openai.com/index/meet-skydive",
-              "publishedAt": "2026-12-15"
-            },
-            {
-              "title": "ChatGPT dotmail 向 Plus 用户开放，dot 可收发邮件代你处理任务",
-              "url": "https://aihot.news/items/ao74grk99lajqn93fjqds0ape",
-              "publishedAt": "2026-12-16"
-            },
-            {
-              "title": "Gemini 智能体功能上线：持续会话、多任务委派与免费 Gemini Live 更新",
-              "url": "https://aihot.news/items/q9n0abof5x8p52jx77ixuaccb",
-              "publishedAt": "2026-12-15"
-            }
-          ]
-        },
-        {
-          "title": "Agent 治理从提示词转向权限与审计",
-          "summary": "随着代理获得邮箱、代码库和桌面操作权限，社区集中讨论指令文件无人审查、编码代理设置泄露密钥、有效 JSON 不等于授权取消订单等问题；同时出现审计日志与开发者 API 的横向盘点。组织采用代理的重点正从能力演示转向可追溯、可审批、可回滚的执行治理。",
-          "sources": [
-            {
-              "title": "Instructions your AI agent obeys and nobody reviews",
-              "url": "https://dev.to/kukrejaagirish/instructions-your-ai-agent-obeys-and-nobody-reviews-197o",
+              "title": "OpenAI 的营销插件说明",
+              "url": "https://openai.com/index/market-beyond-your-means",
               "publishedAt": "2026-12-20"
             },
             {
-              "title": "Valid JSON is not permission to cancel an order",
-              "url": "https://dev.to/journeysofar/valid-json-is-not-permission-to-cancel-an-order-208o",
+              "title": "Decode 的发布片复盘",
+              "url": "https://decode.dev/blog/our-launch-video-took-one-prompt-making-it-good-took-70-more-01a1457a1d5177b5a8c56dd6cb3d4836",
               "publishedAt": "2026-12-21"
-            },
-            {
-              "title": "Which AI tools publish audit logs? (Dec 2026)",
-              "url": "https://dev.to/rankedbytask/which-ai-tools-publish-audit-logs-dec-2026-305n",
-              "publishedAt": "2026-12-20"
             }
           ]
         }
@@ -75,72 +44,41 @@
     },
     {
       "window": "month",
-      "rangeStart": "2026-11-21",
-      "rangeEnd": "2026-12-20",
-      "updatedAt": "2026-12-20T21:50:59+08:00",
+      "rangeStart": "2026-11-22",
+      "rangeEnd": "2026-12-21",
+      "updatedAt": "2026-12-22T10:16:14+08:00",
       "coverageCount": 28,
-      "mode": "generated",
+      "mode": "curated",
       "insights": [
         {
-          "title": "编码智能体从写代码走向交付闭环",
-          "summary": "编码智能体正从生成代码扩展到提交、审查、修复与合并的完整交付链路，Claude Code 的 /ship、GitHub 的 Agent Merge 与 Copilot 代码审查都在把人工从重复环节中移出。但研究显示提交量激增并未同步转化为上线软件，瓶颈转向评审、发布与真实使用，团队需要把门禁、测试和人工判断嵌入工作流。",
+          "title": "提案写完了，谁查最后一次改动？",
+          "summary": "Intentful 的创始人让助手从过往交易里找定价依据，自己改完一页提案才交付。Leave a Nest 的负责人则在演讲前收到提醒，聊天里已确认的新条件，幻灯片第 37 页还写反了。两份访谈提示了一个实用检查点，发出文件前，把最后确认的数字、条件和正文再对一遍。",
           "sources": [
             {
-              "title": "Claude Code 推出 /ship 命令，自动提交、开 PR 并跟进最长七天",
-              "url": "https://aihot.news/items/tepa6oak2kf41it4hgeo3zr4y",
-              "publishedAt": "2026-12-17"
-            },
-            {
-              "title": "Agent Merge in the cloud adds review fixes and easier rollout",
-              "url": "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/",
-              "publishedAt": "2026-12-16"
-            },
-            {
-              "title": "提交暴涨 240%，发布只多 30%：谁在生产没人交付的代码？",
-              "url": "https://www.cnblogs.com/codigger/p/24010621",
-              "publishedAt": "2026-12-18"
-            }
-          ]
-        },
-        {
-          "title": "Agent 治理与权限成为落地前提",
-          "summary": "随着智能体开始接触数据库、邮箱、代码仓库和桌面，企业关注点从模型能力转向权限、审计与隔离。Google 要求智能体经 Workspace MCP 服务器访问服务，GitHub 把代码扫描告警交给 agentic autofix，开发者则用凭据代理、只读规则文件和独立熔断避免越权。治理设计正在决定智能体能否进入生产环境。",
-          "sources": [
-            {
-              "title": "Google 强制 AI Agent 走 Workspace MCP 服务器，Gmail 服务器不能发邮件",
-              "url": "https://aihot.news/items/vboh9u5yjfjgj1ha6rl804tkh",
+              "title": "Intentful 如何给客户做提案",
+              "url": "https://openai.com/business/customer-stories/intentful-dots",
               "publishedAt": "2026-11-26"
             },
             {
-              "title": "Assign code scanning alerts to agentic autofix via REST API",
-              "url": "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/",
-              "publishedAt": "2026-12-17"
-            },
-            {
-              "title": "Checklist: Keep Real Credentials Out of Your AI Agent",
-              "url": "https://dev.to/ly_lienkiet_eda8505a1e04/checklist-keep-real-credentials-out-of-your-ai-agent-1cic",
-              "publishedAt": "2026-12-16"
+              "title": "Leave a Nest 如何发现过时的幻灯片",
+              "url": "https://openai.com/business/customer-stories/leave-a-nest",
+              "publishedAt": "2026-12-03"
             }
           ]
         },
         {
-          "title": "办公与垂直场景被智能体接管",
-          "summary": "智能体正从聊天框进入表格、文档、邮件和电话等具体业务环节：Claude 推出可核查公式来源的电子表格编辑，ChatGPT 的 dot 可代收发邮件，Gemini 智能体支持多任务委派与代打电话。企业侧则把 Codex 用于代码审查、安全响应和金融研究，说明采用重心已从试用转向可审计的流程嵌入。",
+          "title": "广告名单在扩大，回头客有多少？",
+          "summary": "Similarweb 按广告主名称跟踪 ChatGPT 广告。9 月和 10 月的活跃者中，各有 51% 在次月再次出现。这能看出持续投放的规模，算不出投放赚了多少钱。Evernote 在平台访谈中追到试用转付费这一步，比较的却是不同时段。更有用的是对照同一批用户在同样天数内的首次付费成本。",
           "sources": [
             {
-              "title": "Anthropic 推出 Claude 电子表格编辑 Beta 功能，支持 250+ 函数",
-              "url": "https://aihot.news/items/f0cqclcxeaqzrww0s0sucjdc6",
-              "publishedAt": "2026-12-10"
+              "title": "Similarweb 的广告主月表",
+              "url": "https://www.similarweb.com/blog/marketing/advertising/chatgpt-ad-stats/",
+              "publishedAt": "2026-12-21"
             },
             {
-              "title": "ChatGPT dotmail 向 Plus 用户开放，dot 可收发邮件代你处理任务",
-              "url": "https://aihot.news/items/ao74grk99lajqn93fjqds0ape",
-              "publishedAt": "2026-12-16"
-            },
-            {
-              "title": "How Meesho lets AI clear low-risk pull requests",
-              "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-              "publishedAt": "2026-12-16"
+              "title": "Evernote 的试用与付费口径",
+              "url": "https://openai.com/ads/customers/evernote/",
+              "publishedAt": "2026-12-21"
             }
           ]
         }
@@ -149,66 +87,40 @@
     {
       "window": "year",
       "rangeStart": "2026-06-21",
-      "rangeEnd": "2026-12-02",
-      "updatedAt": "2026-12-02T21:48:17+08:00",
-      "coverageCount": 92,
-      "mode": "generated",
+      "rangeEnd": "2026-12-21",
+      "updatedAt": "2026-12-22T10:16:14+08:00",
+      "coverageCount": 110,
+      "mode": "curated",
       "insights": [
         {
-          "title": "Agent技能与记忆走向可复用资产",
-          "summary": "日报显示，Agent能力正从单次提示词转向可复用、可版本化的技能包与共享记忆：Anthropic公开Skills仓库并捐给基金会，社区出现跨会话记忆与技能注册表项目。对团队而言，这意味着Agent交付更依赖技能库与记忆策略的维护，而非反复调参；个人可先把高频操作沉淀为可审计的技能条目。",
+          "title": "翻译接进电话后，谁会买第二张月卡？",
+          "summary": "7 月，德国电信在访谈中谈到把实时翻译放进普通通话。到 12 月，德国符合条件的用户可以开通，通话另一方可以拒绝。运营商公布的免费期到 2027 年 6 月底，之后计划按天、周或月卖。能开通已经有了答案，是否经常用还得等收费后看复购。",
           "sources": [
             {
-              "title": "Anthropic 把 Agent Skills 捐给 Agentic AI Foundation",
-              "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
-              "publishedAt": "2026-11-02"
+              "title": "7 月的通话产品访谈",
+              "url": "https://openai.com/index/deutsche-telekom",
+              "publishedAt": "2026-07-14"
             },
             {
-              "title": "claude-mem：把会话记忆压缩后再注入下一次会话",
-              "url": "https://github.com/thedotmack/claude-mem",
-              "publishedAt": "2026-11-02"
+              "title": "12 月的开通条件与计划价格",
+              "url": "https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/12/goodbye-language-barriers-more-than-words-magenta-ai-assistant-revolutionizes-phone-calls",
+              "publishedAt": "2026-12-21"
             }
           ]
         },
         {
-          "title": "行业工作台取代通用对话框",
-          "summary": "法律、金融、医疗等垂直场景出现带数据源与权限的行业工作台：Astra for Law、ChatGPT for Financial Services、ChatGPT接入医疗数据源，律所与企业用其做文档审阅和初稿。应用层变化是AI从问答转向嵌入具体流程的“工作台”，人负责判断与签字；基层员工可先让AI做初筛归类，再人工复核。",
+          "title": "试过一次的工作，哪些会在下个月再做？",
+          "summary": "OpenAI 跟踪 4 至 7 月的跨岗位使用，在其样本中，次月再次做推广文案的比例约 44%，解释财务信息约 15%。Anthropic 公布的 Claude Code 资料则按会话产出分类。视频类占比上升，仍看不出是不是同一批人回来。评估一款工具时，值得把产出量和重复使用人数分开记。",
           "sources": [
             {
-              "title": "Introducing Astra for Law",
-              "url": "https://openai.com/index/astra-for-law",
-              "publishedAt": "2026-09-21"
+              "title": "OpenAI 对跨岗位任务的跟踪",
+              "url": "https://openai.com/index/unlocking-new-ways-of-working",
+              "publishedAt": "2026-09-17"
             },
             {
-              "title": "Introducing ChatGPT for Financial Services",
-              "url": "https://openai.com/index/introducing-chatgpt-financial-services",
-              "publishedAt": "2026-09-13"
-            },
-            {
-              "title": "Healthcare organizations can now connect EHR and additional industry data to ChatGPT",
-              "url": "https://openai.com/index/chatgpt-connects-health-records-and-healthcare-sources",
-              "publishedAt": "2026-09-04"
-            }
-          ]
-        },
-        {
-          "title": "Agent权限与安全边界成落地前提",
-          "summary": "随着编码Agent接入真实仓库与生产系统，权限最小化、沙箱与审计从最佳实践变成硬要求：Cloudflare为Workers推出细粒度授权，GitHub为Copilot加入企业级Agent操作审批，社区也出现Agent规则文件被绕过的实测。组织采用的关键不再是模型强弱，而是能否界定Agent可读可写范围并留下可追溯记录。",
-          "sources": [
-            {
-              "title": "Give every teammate and agent the right level of access to your Workers",
-              "url": "https://blog.cloudflare.com/workers-granular-authorization/",
-              "publishedAt": "2026-09-21"
-            },
-            {
-              "title": "Enterprise managed permissions for GitHub Copilot agent operations",
-              "url": "https://github.blog/changelog/2026-09-09-enterprise-managed-permissions-for-github-copilot-agent-operations",
-              "publishedAt": "2026-09-11"
-            },
-            {
-              "title": "I Made My AI Agent Rule Files Read-Only. 5 of 8 Edits Still Bypassed It",
-              "url": "https://dev.to/seanjhkwon/i-made-my-ai-agent-rule-files-read-only-5-of-8-edits-still-bypassed-it-and-the-real-fix-broke-git-41mj",
-              "publishedAt": "2026-12-01"
+              "title": "Anthropic 的抽样与分类方法",
+              "url": "https://huggingface.co/datasets/Anthropic/EconomicIndex/blob/main/v1.0/README.md",
+              "publishedAt": "2026-12-21"
             }
           ]
         }

@@ -5,13 +5,13 @@ import { PageContainer } from '@/components/layout/PageContainer'
 import { ContentList } from '@/components/reading/ContentList'
 import { BlogGuides } from '@/components/blog/BlogGuides'
 import { getPosts } from '@/lib/posts'
-import { getAiDailyPosts } from '@/lib/ai-daily'
+import { getLatestBriefing } from '@/lib/ai-daily'
 import projects from '@/data/projects.json'
 
 export function HomePage() {
   const allPosts = getPosts()
   const posts = allPosts.slice(0, 3)
-  const latest = getAiDailyPosts()[0]
+  const latest = getLatestBriefing()
   return (
     <div className="site-page">
       <PageContainer size="wide">
@@ -101,12 +101,12 @@ export function HomePage() {
             aria-labelledby="home-daily-heading"
           >
             <div>
-              <p className="site-eyebrow">AI DAILY / {latest.dateISO}</p>
-              <h2 id="home-daily-heading">每天，筛出值得行动的变化。</h2>
-              <p>{latest.leadTitle}</p>
+              <p className="site-eyebrow">AI 应用观察 / {latest.dateISO}</p>
+              <h2 id="home-daily-heading">{latest.leadTitle}</h2>
+              <p>看具体工作里哪些步骤变了，哪些仍要由人判断。</p>
             </div>
-            <Link to={`/ai-daily/${latest.slug}`}>
-              阅读最新一期 <ArrowRight aria-hidden="true" />
+            <Link to="/ai-daily">
+              阅读应用观察 <ArrowRight aria-hidden="true" />
             </Link>
           </section>
         )}

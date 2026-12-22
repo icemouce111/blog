@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import hashlib
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -380,6 +381,9 @@ class Publisher:
         if result.returncode != 0:
             detail = result.stderr.strip() or result.stdout.strip()
             raise PublishError(f"AI Daily generation failed: {detail}")
+        for line in result.stdout.splitlines():
+            if re.fullmatch(r"\s*\[edition\] mode=(?:original|repaired|fallback) stories=\d+ issues=\d+", line):
+                print(line.strip())
 
     @staticmethod
     def _changed_paths(worktree: Path) -> set[str]:
