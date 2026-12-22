@@ -88,6 +88,36 @@ class ApplicationNotesTest(unittest.TestCase):
 
 
 class OfficialSourceTest(unittest.TestCase):
+    def test_publisher_excerpt_keeps_checks_and_limits_from_embedded_text_only(self):
+        transport = FakeTransport()
+        feed_url = "https://example.org/feed"
+        first = "报销演示中，财务人员先查看票据上的金额和日期，再把建议的分类逐项同原始记录进行核对。"
+        review = "最终提交前仍需人工复核。如果无法确认对应关系，报销人要把原始资料退回去重新填写。"
+        filler = "".join(f"<p>{n} {'背景资料' * 60}</p>" for n in range(10))
+        transport.text[feed_url] = f"""<rss xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel>
+          <item><title>报销演示</title><link>https://example.org/demo</link><description>内容提要</description>
+            <content:encoded><![CDATA[<p>{first}</p>{filler}<p>{review}</p>
+            <pre><p>{'代码示例' * 10}</p></pre><aside><p>{'订阅广告' * 10}</p></aside>]]></content:encoded>
+          </item>
+          <item><title>报销助手</title><link>https://example.org/teaser</link><description>仅有短讯</description>
+            <content:encoded><![CDATA[<p>点击阅读全文</p>]]></content:encoded>
+          </item>
+        </channel></rss>"""
+        source = OfficialRssSource("Publisher", feed_url, keywords=("报销",), transport=transport, read_article=True)
+        full, short = source.fetch(context()).items
+        self.assertEqual([call[1] for call in transport.calls], [feed_url])
+        self.assertEqual(full.metadata["material_kind"], "publisher_excerpt")
+        self.assertTrue(full.summary.startswith(first))
+        self.assertTrue(full.summary.endswith(review))
+        self.assertLessEqual(len(full.summary), 1400)
+        self.assertNotRegex(full.summary, "代码示例|订阅广告")
+        self.assertEqual(short.summary, "仅有短讯")
+        self.assertNotIn("material_kind", short.metadata)
+        for options in ({}, {"read_article": True, "tier": SourceTier.COMMUNITY}):
+            item = OfficialRssSource("Other", feed_url, transport=transport, **options).fetch(context()).items[0]
+            self.assertEqual(item.summary, "内容提要")
+            self.assertNotIn("material_kind", item.metadata)
+
     def test_official_rss_filters_to_selected_topics(self):
         transport = FakeTransport()
         feed_url = "https://example.com/feed.xml"

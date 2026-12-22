@@ -237,7 +237,7 @@ class SourceRegistryContractTest(unittest.TestCase):
                 self.assertIn('evidence: {',raw)
                 self.assertIn('format: application', raw)
                 self.assertIn('AI 应用观察 · 导出后怎么查漏行？', raw)
-                self.assertIn('**线索** 资料发布于 2026-07-01', raw)
+                self.assertIn('**线索** 资料发布于 2026-07-01（北京时间）', raw)
                 history = MODULE.read_history(archive,date(2026,7,2))
                 self.assertEqual(history[0]['sources'][0]['url'],item.url)
                 self.assertEqual(history[0]['quotes'],[item.summary])
@@ -267,6 +267,12 @@ class SourceRegistryContractTest(unittest.TestCase):
             names,
             {
                 "应用原文",
+                "亚马逊云科技中文博客",
+                "AWS Machine Learning",
+                "Microsoft Dynamics 365",
+                "HubSpot 客服",
+                "HubSpot 营销",
+                "Zoom",
                 "Google Workspace",
                 "Microsoft 365",
                 "Salesforce",
@@ -311,6 +317,21 @@ class SourceRegistryContractTest(unittest.TestCase):
             adapters["AI Creator Opportunities"].signal_type.value,
             "opportunity",
         )
+
+    def test_application_feed_uses_seven_shanghai_dates_without_loosening_news(self):
+        dates = [None, "2026-06-24T15:59:59Z", "2026-06-24T16:00:00Z", "2026-07-01T16:00:00Z"]
+        results = {
+            source: SourceResult(source, SourceStatus.ACTIVE, [
+                SourceItem(source, "工单复核", f"https://example.org/review/{index}",
+                           published_at=published, source_tier=SourceTier.OFFICIAL)
+                for index, published in enumerate(dates)
+            ])
+            for source in ("HubSpot 客服", "OpenAI")
+        }
+        with tempfile.TemporaryDirectory() as directory, patch.object(MODULE, "CONTENT_DIR", pathlib.Path(directory)):
+            filtered = MODULE.filter_source_results(results, date(2026, 7, 1))
+        self.assertEqual([item.published_at for item in filtered["HubSpot 客服"].items], [dates[2]])
+        self.assertEqual(filtered["OpenAI"].items, [])
 
     def test_source_policy_limits_agent_input(self):
         results = {
