@@ -20,6 +20,48 @@ import requests
 from bs4 import BeautifulSoup
 
 
+# These publishers include article text in at least some feed entries. Only use
+# the text delivered by the feed itself, never fetch arbitrary links in it.
+APPLICATION_FEEDS = {
+    "亚马逊云科技中文博客": (
+        "https://aws.amazon.com/cn/blogs/china/feed/",
+        ("点单", "门店", "图纸", "表格", "客户案例", "客服", "质检", "审批", "投标",
+         "办公", "人工审核", "单据", "营销", "报表", "销售", "文档处理", "制造业"),
+    ),
+    "Microsoft Dynamics 365": (
+        "https://www.microsoft.com/en-us/dynamics-365/blog/feed/",
+        ("expense agent", "copilot", "AI agent", "invoice processing", "sales order agent",
+         "customer service agent", "intelligent order", "automate"),
+    ),
+    "HubSpot 客服": (
+        "https://blog.hubspot.com/service/rss.xml",
+        ("AI customer service", "AI support", "virtual agent", "AI agent", "customer service automation",
+         "AI chatbot", "automated support", "AI-powered"),
+    ),
+    "Salesforce": (
+        "https://www.salesforce.com/blog/feed/",
+        ("customer service", "sales assistant", "agentforce", "customer story", "AI agent",
+         "customer zero", "sales teams", "support team", "AI adoption"),
+    ),
+    "HubSpot 营销": (
+        "https://blog.hubspot.com/marketing/rss.xml",
+        ("AI search", "AI-generated answers", "AI and search", "AI marketing",
+         "answer engine optimization", "AI referrals", "AI visibility"),
+    ),
+    "Zoom": (
+        "https://www.zoom.com/en/blog/feed/",
+        ("AI customer service", "AI quality assurance", "AI support", "AI companion",
+         "virtual agent", "automated quality", "contact center"),
+    ),
+    "AWS Machine Learning": (
+        "https://aws.amazon.com/blogs/machine-learning/feed/",
+        ("customer service", "contact center", "operations teams", "customer support",
+         "document", "invoices", "audit", "manual review", "warehouse", "manufacturing",
+         "claims processing", "dashboard", "sales team", "call center", "retail"),
+    ),
+}
+
+
 class SourceStatus(str, Enum):
     ACTIVE = "active"
     DEGRADED = "degraded"
@@ -313,6 +355,7 @@ class OfficialRssSource:
         url: str,
         *,
         keywords: Iterable[str] = (),
+        read_article: bool = False,
         transport: HttpTransport | None = None,
         signal_type: SignalType = SignalType.STORY,
         tier: SourceTier = SourceTier.OFFICIAL,
@@ -320,13 +363,14 @@ class OfficialRssSource:
         self.name = name
         self.url = url
         self.keywords = tuple(keyword.casefold() for keyword in keywords)
+        self.read_article = read_article and tier == SourceTier.OFFICIAL
         self.transport = transport or RequestsTransport()
         self.signal_type = signal_type
         self.tier = tier
 
     def fetch(self, context: SourceContext) -> SourceResult:
         try:
-            items = _parse_rss(self.transport.get_text(self.url))
+            items = _parse_rss(self.transport.get_text(self.url), include_body=self.read_article)
             if self.keywords:
                 items = [
                     item
@@ -336,10 +380,16 @@ class OfficialRssSource:
                         for keyword in self.keywords
                     )
                 ]
+            items = items[:context.limit]
+            for item in items:
+                body = item.pop("article_html", "")
+                if body and (excerpt := _application_excerpt(body)):
+                    item["summary"] = excerpt
+                    item["metadata"]["material_kind"] = "publisher_excerpt"
             return SourceResult.from_dicts(
                 self.name,
                 self.tier,
-                items[: context.limit],
+                items,
                 signal_type=self.signal_type,
             )
         except Exception as error:
@@ -827,7 +877,43 @@ def _run_fallback(
         )
 
 
-def _parse_rss(xml_text: str) -> list[dict[str, Any]]:
+def _application_excerpt(body: str) -> str:
+    """Keep whole publisher paragraphs about usage, checks and limits within audit capacity."""
+    soup = BeautifulSoup(body, "html.parser")
+    for element in soup.select("pre,script,style,aside,form,nav,footer,table,figure"):
+        element.decompose()
+    paragraphs = []
+    for node in soup.select("p,li"):
+        if node.find_parent("li"):
+            continue
+        text = " ".join(node.get_text(" ", strip=True).split())
+        if re.match(r"^(?:Figure|Table|图|表)\s*\d+[\s.：:]", text, re.I):
+            continue
+        if 34 <= len(text) <= 750 and text not in paragraphs:
+            paragraphs.append(text)
+    if not paragraphs:
+        return ""
+    checks = re.compile(
+        r"人工|审批|校验|复核|核对|确认|追问|不代表|演示|局限|例外|错误|返工|耗时|实测|"
+        r"\b(?:review|approval|human|manual|exceptions?|errors?|limitations?|verify|"
+        r"verified|validation|production|minutes?|hours?|compared|measured)\b", re.I,
+    )
+    # Retain the introduction and rank the remaining paragraphs, then restore original order.
+    priority = sorted(range(len(paragraphs)), key=lambda i: (
+        i == 0, bool(checks.search(paragraphs[i])),
+        bool(re.search(r"\d+(?:[,.]\d+)?\s*(?:%|小时|分钟|hours?|minutes?)", paragraphs[i])),
+    ), reverse=True)
+    selected, remaining = [], 1400
+    for index in priority:
+        size = len(paragraphs[index]) + 1
+        if size <= remaining:
+            selected.append(index)
+            remaining -= size
+    text = "\n".join(paragraphs[i] for i in sorted(selected))
+    return text if len(text) >= 120 else ""
+
+
+def _parse_rss(xml_text: str, *, include_body: bool = False) -> list[dict[str, Any]]:
     root = ET.fromstring(xml_text)
     items = []
     nodes = root.findall(".//item")
@@ -845,6 +931,7 @@ def _parse_rss(xml_text: str) -> list[dict[str, Any]]:
             "published_at": _node_text(node, "pubDate") or _node_text(node, "published"),
             "metadata": {"updated_at": _normalize_date(_node_text(node, "updated"))},
             "author": _node_text(node, "author") or None,
+            **({"article_html": _node_text(node, "encoded")} if include_body else {}),
         })
     return items
 

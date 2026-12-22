@@ -10,6 +10,11 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from typing import Callable
 
+try:
+    from scripts.ai_daily_sources import APPLICATION_FEEDS
+except ModuleNotFoundError:
+    from ai_daily_sources import APPLICATION_FEEDS
+
 WINDOWS = {
     "week": {"days": 7, "minimum": 4, "cadence_days": 1, "gap": 1},
     "month": {"days": 30, "minimum": 14, "cadence_days": 7, "gap": 7},
@@ -63,7 +68,9 @@ def select_issues(content_dir, days, today=None):
 
 # Raw archives also contain charts, project rankings, opportunity leads and discussion.
 # A headline from one of those lists is not evidence of adoption.
-ARCHIVE_SOURCES = {"应用原文", "OpenAI", "Anthropic", "Google Workspace", "Microsoft 365", "Salesforce"}
+ARCHIVE_SOURCES = {
+    "应用原文", "OpenAI", "Anthropic", "Google Workspace", "Microsoft 365", *APPLICATION_FEEDS,
+}
 APPLICATION = re.compile(
     r"customer|case study|how (?:we|[A-Z])|adoption|workflow|teams?|survey|at work|"
     r"pilot|deploy|using |productivity|enterprise|usage|in production|economic index|"

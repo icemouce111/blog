@@ -51,6 +51,7 @@ try:
     from scripts.llm_config import completion_options, llm_settings
     from scripts.creator_opportunities import CONFIG_PATH as OPPORTUNITY_CONFIG_PATH, refresh_opportunities, selected_items
     from scripts.ai_daily_sources import (
+        APPLICATION_FEEDS,
         ApplicationNotesSource,
         AnthropicNewsSource,
         CallableSource,
@@ -83,6 +84,7 @@ except ModuleNotFoundError:
     from llm_config import completion_options, llm_settings
     from creator_opportunities import CONFIG_PATH as OPPORTUNITY_CONFIG_PATH, refresh_opportunities, selected_items
     from ai_daily_sources import (
+        APPLICATION_FEEDS,
         ApplicationNotesSource,
         AnthropicNewsSource,
         CallableSource,
@@ -119,9 +121,9 @@ CST = timezone(timedelta(hours=8), "Asia/Shanghai")
 # this curated set and makes semantic/editorial decisions over the survivors.
 DEFAULT_ENABLED_SOURCE_NAMES = frozenset({
     "应用原文",
+    *APPLICATION_FEEDS,
     "Google Workspace",
     "Microsoft 365",
-    "Salesforce",
     "HuggingFace Papers",
     "OpenAI",
     "Anthropic",
@@ -140,7 +142,14 @@ DEFAULT_ENABLED_SOURCE_NAMES = frozenset({
     "AIHOT",
 })
 
+APPLICATION_FEED_POLICY = {
+    "max_age_days": 6,
+    "require_published_at": True,
+    "agent_limit": 4,
+    "date_basis": "published",
+}
 SOURCE_POLICIES = {
+    **{name: APPLICATION_FEED_POLICY for name in APPLICATION_FEEDS},
     "应用原文": {
         "max_age_days": 6,
         "require_published_at": True,
@@ -1111,6 +1120,10 @@ def build_source_registry(*, opportunity_snapshot=None, editorial_profile=None):
     """Build the curated source set; optional adapters stay available in code."""
     adapters = [
         ApplicationNotesSource(),
+        *(
+            OfficialRssSource(name, url, keywords=keywords, read_article=True)
+            for name, (url, keywords) in APPLICATION_FEEDS.items()
+        ),
         OpenAINewsSource(),
         OfficialRssSource(
             "Google Workspace",
@@ -1121,11 +1134,6 @@ def build_source_registry(*, opportunity_snapshot=None, editorial_profile=None):
             "Microsoft 365",
             "https://www.microsoft.com/en-us/microsoft-365/blog/feed/",
             keywords=("Copilot", "AI ", "agent"),
-        ),
-        OfficialRssSource(
-            "Salesforce",
-            "https://www.salesforce.com/blog/feed/",
-            keywords=("customer service", "sales assistant", "agentforce", "customer story", "AI agent"),
         ),
         AnthropicNewsSource(),
         CallableSource(
@@ -1343,6 +1351,8 @@ ANALYSIS_SYSTEM_PROMPT = editorial_context(EDITORIAL_PROFILE) + """
 
 选题方法
 - 先选一件能讲清的工作。谁把什么交给谁，原来卡在哪儿，AI 改了哪一步，谁复核，失败了怎么办。先看使用方复盘或公开数字，再看可复现的操作。优先今天的新事实。栏目没有最低条数，最多 4 个不同问题，每栏一个问题。只有一个合格案例也可以成稿。
+- 有同样扎实的材料时，优先跨领域、不同发布者的案例。同一家机构最多写两篇，包括它的中英文博客或不同产品线。亚马逊云科技和 AWS 同属一家，HubSpot 的不同博客也同属一家。不同频道不能当作两家独立验证。
+- 只保留改变读者判断的关键数字，别列系统参数、缩写和服务名。专业词第一次出现就用白话说明。案例小标题说清改变了哪一步。只有演示就写明演示，不能写成已经投入使用。练习写出具体输入和一个会出错的例子，让读者能自己判对错。
 - 对照两家做法时要比较同一个任务，说明差异。只有同口径数据才能谈升降，写清样本、时间和分母。一次宣传只能说明公布了什么。个案不能外推普及率，试用、续用、付费要分开，局部工时与整项交付要分开。
 - 开源项目、工具发布、编程助手和论文只有带使用方、具体任务或可复做实验才有价值。禁止复述榜单、为热度写头条、把技术名词换个说法当趋势。产品实践写具体场景与低成本验证，不包装成赚钱活动。机会、报名与奖励由独立栏目承载。
 - 同一事件只能出现在一个板块，互补来源合写，URL 跨条不能重复。近几期只有相同结论时宁缺毋滥，跟进要点出相较上次对哪个环节有了新证据。没有可写的材料只输出空白。
@@ -1369,7 +1379,9 @@ ANALYSIS_SYSTEM_PROMPT = editorial_context(EDITORIAL_PROFILE) + """
 
    **说明** （还有什么不能证明，接下来要观察哪个结果。）
 
-如有可比的第二份资料，可在同一个编号内再写一个“案例”及相邻来源，最多两个。只有操作说明时写演示步骤及适用限制，不虚构使用者；需明确标注演示。禁止条目以外的文字，禁止分隔线、代码块和嵌套列表。判断、行动、说明各一次，三者都写，不能只给建议不讲结果。
+如有可比的第二份资料，可在同一个编号内再写一个“案例”及相邻来源，最多两个。只有操作说明时写演示步骤及适用限制，不虚构使用者，需明确标注演示。禁止条目以外的文字、分隔线、代码块和嵌套列表。判断、行动、说明各一次。
+
+交稿前逐篇删繁就简。栏目任务名在 12 字以内。案例最多三句话，讲人怎么做、结果如何。删掉与读者判断无关的技术参数。数字只留有用的，按原文的数字和单位写，不换算金额或倍数。练习用有歧义的模拟输入（如“把上次那张也报了”），不用虚构金额和比例。让读者知道哪一步要停下来核对，疑点不能直接当作错误。少用套话，别每篇都写“做对的标准是”。刊期和原文日期由系统标在页上，不要重复。各篇完成后再检查选题是否过于集中在同一家机构。
 """
 
 
@@ -1585,6 +1597,8 @@ def format_raw_data(sources_data):
                 provenance = f"\n     二手摘要：AIHOT；上游署名={item.get('provider_source') or '未知'}；分类={item.get('aihot_category') or '未知'}；须显式归因，不等于已读取原文。"
             if item.get("material_kind") == "application_notes":
                 provenance = "\n     已打开原始页面的编辑摘记，按材料标注的身份归因，不能写成本站实测。"
+            if item.get("material_kind") == "publisher_excerpt":
+                provenance = "\n     这是厂商公开订阅正文节选，段落可能不相邻。先说清是操作演示、作者实测还是客户自述。没有实际部署依据时，不能写成已经落地。"
             description_limit = 1400 if provenance else 450
             lines.append(f"  {i}. {title}{extra_str}\n     {url}\n     {dates}{prior}\n     主线匹配提示={matches}{provenance}\n     {desc[:description_limit]}")
     return "\n".join(lines)
@@ -1601,7 +1615,7 @@ def _date_labels(content, evidence):
                        if (day := shanghai_day(source.get("published_at")))})
         if not days:
             return match[0]
-        return "   **线索** 资料发布于 " + "、".join(days) + "\n\n" + match[0]
+        return "   **线索** 资料发布于 " + "、".join(days) + "（北京时间）\n\n" + match[0]
 
     if re.search(r"(?m)^[ \t]*\*\*线索\*\*", content):
         return content
@@ -1708,9 +1722,9 @@ def _generate_fallback(sources_data):
 
 # ── 主流程 ────────────────────────────
 CORE_SOURCES = {
+    *APPLICATION_FEEDS,
     "Google Workspace",
     "Microsoft 365",
-    "Salesforce",
     "HuggingFace Papers",
     "OpenAI",
     "Anthropic",

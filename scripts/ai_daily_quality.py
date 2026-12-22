@@ -15,13 +15,14 @@ from zoneinfo import ZoneInfo
 try:
     from scripts.ai_daily_evidence import review_evidence
     from scripts.ai_daily_sources import (
+        APPLICATION_FEEDS,
         SourceItem,
         SourceResult,
         SourceTier,
     )
 except ModuleNotFoundError:
     from ai_daily_evidence import review_evidence
-    from ai_daily_sources import SourceItem, SourceResult, SourceTier
+    from ai_daily_sources import APPLICATION_FEEDS, SourceItem, SourceResult, SourceTier
 
 
 URL_PATTERN = re.compile(r"https?://[^\s<>\])]+")
@@ -78,9 +79,9 @@ KNOWN_SOURCE_NAMES = (
 )
 ALWAYS_RELEVANT_FALLBACK_SOURCES = {
     "应用原文",
+    *APPLICATION_FEEDS,
     "Google Workspace",
     "Microsoft 365",
-    "Salesforce",
     "OpenAI",
     "Anthropic",
     "GitHub Changelog",
@@ -512,6 +513,7 @@ def _repair_prompt(
 {"每栏限一个问题，格式为 ## 01 四字栏目 · 简短任务名。1. **问题** 后分段依次写导语、**判断**、**案例 · 角色** 小标题及有原文支持的操作和来源、**行动 · 动手试试**、**说明**。每段缩进三空格。每篇须有实际应用依据，不以榜单、讨论或活动单独成稿，无法举证的整篇删去。" if application else ""}
 - 保留 `## NN` 编号栏目结构。
 - 在事实和来源约束允许时保留面向读者的通俗解释、具体场景和可操作建议，不凭空补充效果或保证。
+- 栏目副题控制在 12 个字内。保留做事的人、步骤、检查与限制。删掉无关的技术参数、产品缩写和模拟金额。案例和练习都用短句。
 - 每条事件必须以 `1. **标题**` 这样的有序列表开头；所有正文都放入对应条目，不写条目外导语或总结。
 - 社区来源必须明确写成“据社区讨论”或“有用户/开发者指出”。
 - AIHOT 是二手摘要，必须明确写“据 AIHOT 整理”，不能改成官方原文或未经采集的原文 URL。
