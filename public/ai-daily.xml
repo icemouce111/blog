@@ -6,7 +6,32 @@
     <description>AI 应用观察，从具体工作、真实案例和公开数据看变化。</description>
     <language>zh-CN</language>
     <atom:link href="https://blog.icemouce.cc/ai-daily.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <item>
+        <title><![CDATA[AI 应用观察 · 采购员每天查材料价、算规格价差，AI 能省下哪一小时？]]></title>
+        <link>https://blog.icemouce.cc/ai-daily/2026-12-24</link>
+        <description><![CDATA[# AI 应用观察 · 2026年12月24日
+
+## 01 表格实操 · 报价单批量生成
+
+1. **采购员每天查材料价、算规格价差，AI 能省下哪一小时？**
+
+   采购员报价前要逐项查材料价格，再按牌号、规格算价差，一张表填完，业务沟通的时间就没了。浙江雅虎汽车部件的采购专员把基础价格和价差规则交给 AI，批量生成各规格报价参考表。
+
+   **线索** 资料发布于 2026-12-20（北京时间）
+
+   **判断** 规则明确、重复计算的报价表适合先试；牌号和价差规则本身有错，AI 只会更快地算错。
+
+   **案例 · 浙江雅虎采购专员** 把查价和算价差交给 AI
+
+   据温州新闻网采访，她估计每天可腾出约 1 小时做业务沟通。报道未说明这一小时是否包含复核和返工，也未给出测量方法。
+
+   [温州新闻网](https://www.66wz.com/wendu/system/2026/12/20/105892924.shtml)
+
+   **行动 · 用一张手写价目表试算** 自拟三种牌号、两种规格的基础价和价差规则，让 AI 生成报价表，再手算其中两行对照。重点核]]></description>
+        <pubDate>Thu, 24 Dec 2026 00:00:00 +0800</pubDate>
+        <guid>https://blog.icemouce.cc/ai-daily/2026-12-24</guid>
+    </item>
     <item>
         <title><![CDATA[AI 应用观察 · 22 分钟出了初稿，为什么又改了三周？]]></title>
         <link>https://blog.icemouce.cc/ai-daily/2026-12-21</link>
@@ -535,24 +560,6 @@
 - **obra/superpowers**：An agentic skills framework & so]]></description>
         <pubDate>Sat, 21 Nov 2026 00:00:00 +0800</pubDate>
         <guid>https://blog.icemouce.cc/ai-daily/2026-11-21</guid>
-    </item>
-    <item>
-        <title><![CDATA[AI 行动情报站 - 2026年11月20日]]></title>
-        <link>https://blog.icemouce.cc/ai-daily/2026-11-20</link>
-        <description><![CDATA[# AI 行动情报站 - 2026年11月20日
-
-> 只保留能帮助你理解变化、开始实践或积累作品的 AI 信号。信息来自产品官方、开源社区、开发者讨论与官方活动页。
-> 编辑重点：Agent 工程与工作流、普通人的 AI 办公、AI 编程与开源实践、产品及创作者机会。
-
----
-
-## 01 📡 今日来源速览
-
-### GitHub Trending
-- **elementalsouls/Claude-BugHunter**：A Claude Code skill bundle for bug hunting and external red-team work - 82 skills, 15 slash commands, 681 disclosed-report patterns curated across 24 core vuln… [来源](https://github.com/elementalsouls/Claude-BugHunter)
-- **obra/superpowers**：An agentic skills framework & software dev]]></description>
-        <pubDate>Fri, 20 Nov 2026 00:00:00 +0800</pubDate>
-        <guid>https://blog.icemouce.cc/ai-daily/2026-11-20</guid>
     </item>
 </channel>
 </rss>
