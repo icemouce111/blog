@@ -6,7 +6,30 @@
     <description>AI 应用观察，从具体工作、真实案例和公开数据看变化。</description>
     <language>zh-CN</language>
     <atom:link href="https://blog.icemouce.cc/ai-daily.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <item>
+        <title><![CDATA[AI 应用观察 · 财务共享中心把差旅、车辆费用交给 AI 稽核，怎么知道它判得对？]]></title>
+        <link>https://blog.icemouce.cc/ai-daily/2026-12-25</link>
+        <description><![CDATA[# AI 应用观察 · 2026年12月25日
+
+## 01 单据核对 · 财务稽核先让 AI 和人对同一张单
+
+1. **财务共享中心把差旅、车辆费用交给 AI 稽核，怎么知道它判得对？**
+
+   中国电建集团所属公司财务共享中心把差旅、车辆和其他费用作为首批稽核场景。难点不在算钱，而在把制度和操作手册变成机器能执行的规则，还要防止规则把正常单据误判成问题。
+
+   **线索** 资料发布于 2026-12-23（北京时间）
+
+   **判断** 规则先由人写清、再让 AI 试判，比直接上线更值得学；但文章没给处理量和错误率，效果还说不准。
+
+   **案例 · 财务共享中心** 先立规则，再逐单比对
+
+   据该中心自述，稽核组先把制度提炼成规则，每条经双人交叉验证、模拟单据回测和人工确认；试运行时让 AI 与稽核员分别判断同一张单据，再逐单比较差异并修正规则。文中“标准业务数字化处理占比超过 50%”是目标，不是现状。
+
+   [中国电建集团财务共享中心](https://chinafec.powerchina.cn/col/col16859/art/2026/art_a97]]></description>
+        <pubDate>Fri, 25 Dec 2026 00:00:00 +0800</pubDate>
+        <guid>https://blog.icemouce.cc/ai-daily/2026-12-25</guid>
+    </item>
     <item>
         <title><![CDATA[AI 应用观察 · 采购员每天查材料价、算规格价差，AI 能省下哪一小时？]]></title>
         <link>https://blog.icemouce.cc/ai-daily/2026-12-24</link>
@@ -542,24 +565,6 @@
 - **obra/superpowers**：An agentic skills framework & so]]></description>
         <pubDate>Sun, 22 Nov 2026 00:00:00 +0800</pubDate>
         <guid>https://blog.icemouce.cc/ai-daily/2026-11-22</guid>
-    </item>
-    <item>
-        <title><![CDATA[AI 行动情报站 - 2026年11月21日]]></title>
-        <link>https://blog.icemouce.cc/ai-daily/2026-11-21</link>
-        <description><![CDATA[# AI 行动情报站 - 2026年11月21日
-
-> 只保留能帮助你理解变化、开始实践或积累作品的 AI 信号。信息来自产品官方、开源社区、开发者讨论、官方活动页与明确归因的聚合摘要。
-> 编辑重点：Agent 工程与工作流、普通人的 AI 办公、AI 编程与开源实践、产品及创作者机会。
-
----
-
-## 01 📡 今日来源速览
-
-### GitHub Trending
-- **elementalsouls/Claude-BugHunter**：A Claude Code skill bundle for bug hunting and external red-team work - 82 skills, 15 slash commands, 681 disclosed-report patterns curated across 24 core vuln… [来源](https://github.com/elementalsouls/Claude-BugHunter)
-- **obra/superpowers**：An agentic skills framework & so]]></description>
-        <pubDate>Sat, 21 Nov 2026 00:00:00 +0800</pubDate>
-        <guid>https://blog.icemouce.cc/ai-daily/2026-11-21</guid>
     </item>
 </channel>
 </rss>
