@@ -6,7 +6,32 @@
     <description>AI 应用观察，从具体工作、真实案例和公开数据看变化。</description>
     <language>zh-CN</language>
     <atom:link href="https://blog.icemouce.cc/ai-daily.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <item>
+        <title><![CDATA[AI 应用观察 · 采购价表换了新版，已经审批过的旧单会不会被悄悄改价？]]></title>
+        <link>https://blog.icemouce.cc/ai-daily/2026-12-26</link>
+        <description><![CDATA[# AI 应用观察 · 2026年12月26日
+
+## 01 采购核价 · 价表换版后旧单会不会跟着改价
+
+1. **采购价表换了新版，已经审批过的旧单会不会被悄悄改价？**
+
+   采购员最怕的不是算错价，而是价表一换，历史订单跟着变。尚易至尚科技集团的服务商文章讲了一套验收办法：让核价流程把价格规则、匹配和计算依据摆出来，由采购人员复核，再用模拟场景检查换版后的行为。
+
+   **线索** 资料发布于 2026-12-24（北京时间）
+
+   **判断** 这套办法适合在测试环境里先跑一遍，不能当成已经验证过的客户结果。
+
+   **案例 · 服务商操作说明** 用假设场景演练换版
+
+   文章建议检查生效日前后订单、缺日期单据和已审批旧单，再演练错误生效日下的暂停、恢复和重测。这是建议的模拟方法，不是具体客户的实测，文章也没有给出效率或准确率数据。
+
+   [尚易至尚科技集团](https://sooneasy.com.cn/ai-practice/geo-manufacturing-ai-price-list-change-acceptance/)
+
+   **行动 · 造一]]></description>
+        <pubDate>Sat, 26 Dec 2026 00:00:00 +0800</pubDate>
+        <guid>https://blog.icemouce.cc/ai-daily/2026-12-26</guid>
+    </item>
     <item>
         <title><![CDATA[AI 应用观察 · 财务共享中心把差旅、车辆费用交给 AI 稽核，怎么知道它判得对？]]></title>
         <link>https://blog.icemouce.cc/ai-daily/2026-12-25</link>
@@ -547,24 +572,6 @@
 - **obra/superpowers**：An agentic skills framework & so]]></description>
         <pubDate>Mon, 23 Nov 2026 00:00:00 +0800</pubDate>
         <guid>https://blog.icemouce.cc/ai-daily/2026-11-23</guid>
-    </item>
-    <item>
-        <title><![CDATA[AI 行动情报站 - 2026年11月22日]]></title>
-        <link>https://blog.icemouce.cc/ai-daily/2026-11-22</link>
-        <description><![CDATA[# AI 行动情报站 - 2026年11月22日
-
-> 只保留能帮助你理解变化、开始实践或积累作品的 AI 信号。信息来自产品官方、开源社区、开发者讨论、官方活动页与明确归因的聚合摘要。
-> 编辑重点：Agent 工程与工作流、普通人的 AI 办公、AI 编程与开源实践、产品及创作者机会。
-
----
-
-## 01 📡 今日来源速览
-
-### GitHub Trending
-- **elementalsouls/Claude-BugHunter**：A Claude Code skill bundle for bug hunting and external red-team work - 82 skills, 15 slash commands, 681 disclosed-report patterns curated across 24 core vuln… [来源](https://github.com/elementalsouls/Claude-BugHunter)
-- **obra/superpowers**：An agentic skills framework & so]]></description>
-        <pubDate>Sun, 22 Nov 2026 00:00:00 +0800</pubDate>
-        <guid>https://blog.icemouce.cc/ai-daily/2026-11-22</guid>
     </item>
 </channel>
 </rss>
