@@ -6,7 +6,32 @@
     <description>AI 应用观察，从具体工作、真实案例和公开数据看变化。</description>
     <language>zh-CN</language>
     <atom:link href="https://blog.icemouce.cc/ai-daily.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 26 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <item>
+        <title><![CDATA[AI 应用观察 · 给新客户挑服务人员，查资料要三四个小时，AI 能省掉哪一步？]]></title>
+        <link>https://blog.icemouce.cc/ai-daily/2026-12-27</link>
+        <description><![CDATA[# AI 应用观察 · 2026年12月27日
+
+## 01 团队案例 · 保险派单
+
+1. **给新客户挑服务人员，查资料要三四个小时，AI 能省掉哪一步？**
+
+   保险经纪公司 Henderson Brothers 的服务经理，过去要给新客户配服务人员，得翻几个表格和系统，再问同事。微软客户案例里，智能体查经授权的业务数据，按工作量和行业经验排出带理由的候选名单，最后仍由经理决定派谁。
+
+   **线索** 资料发布于 2026-12-25（北京时间）
+
+   **判断** 适合“候选多、理由要能说清”的分配工作；最终派单责任仍在人身上。
+
+   **案例 · 服务经理** 把找资料交给智能体
+
+   据微软客户案例，每次收集分析信息从 3 至 4 小时缩到几分钟，但没写样本量，也没说是否含最终决策时间。建设前团队花了约 6 个月研究数据怎么查、怎么关联。
+
+   [微软客户案例](https://www.microsoft.com/en/customers/story/27918-henderson-brothers-microsoft-fabric)
+
+   **行动 ·]]></description>
+        <pubDate>Sun, 27 Dec 2026 00:00:00 +0800</pubDate>
+        <guid>https://blog.icemouce.cc/ai-daily/2026-12-27</guid>
+    </item>
     <item>
         <title><![CDATA[AI 应用观察 · 采购价表换了新版，已经审批过的旧单会不会被悄悄改价？]]></title>
         <link>https://blog.icemouce.cc/ai-daily/2026-12-26</link>
@@ -554,24 +579,6 @@
 - **obra/superpowers**：An agentic skills framework & so]]></description>
         <pubDate>Wed, 25 Nov 2026 00:00:00 +0800</pubDate>
         <guid>https://blog.icemouce.cc/ai-daily/2026-11-25</guid>
-    </item>
-    <item>
-        <title><![CDATA[AI 行动情报站 - 2026年11月23日]]></title>
-        <link>https://blog.icemouce.cc/ai-daily/2026-11-23</link>
-        <description><![CDATA[# AI 行动情报站 - 2026年11月23日
-
-> 只保留能帮助你理解变化、开始实践或积累作品的 AI 信号。信息来自产品官方、开源社区、开发者讨论、官方活动页与明确归因的聚合摘要。
-> 编辑重点：Agent 工程与工作流、普通人的 AI 办公、AI 编程与开源实践、产品及创作者机会。
-
----
-
-## 01 📡 今日来源速览
-
-### GitHub Trending
-- **elementalsouls/Claude-BugHunter**：A Claude Code skill bundle for bug hunting and external red-team work - 82 skills, 15 slash commands, 681 disclosed-report patterns curated across 24 core vuln… [来源](https://github.com/elementalsouls/Claude-BugHunter)
-- **obra/superpowers**：An agentic skills framework & so]]></description>
-        <pubDate>Mon, 23 Nov 2026 00:00:00 +0800</pubDate>
-        <guid>https://blog.icemouce.cc/ai-daily/2026-11-23</guid>
     </item>
 </channel>
 </rss>
