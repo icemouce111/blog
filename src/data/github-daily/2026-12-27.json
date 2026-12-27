@@ -1,0 +1,213 @@
+{
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27 21:34",
+  "mode": "analyzed",
+  "intro": "今日榜单明显偏向 Agent 能力层：给 AI 装“眼睛”和“手”的 MCP 与技能包集中上榜，文档解析、语音识别等基础设施同步升温。",
+  "repos": [
+    {
+      "rank": 1,
+      "fullName": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "language": "Python",
+      "stars": 125902,
+      "starsToday": 1925,
+      "forks": 11412,
+      "topics": [],
+      "what": "一个用 Python 写的本地命令行工具，把小红书、B站、YouTube、Reddit、V2EX、雪球、GitHub 等 14 个渠道的读取能力打包成 MCP（Model Context Protocol，模型上下文协议）服务，让 Claude Code、Codex、Cursor 等 Agent 直接用大白话搜内容、拉字幕、读评论；登录态只留在本机，只读不发帖，不读密码库。",
+      "help": "适合想让本机 Agent 读到通用搜索抓不到的登录后内容、视频字幕和中文社区讨论的人，比如做竞品调研、选题收集、社区口碑分析；不想自己维护账号或需要抖音、公众号等 60+ 数据源的人可以改用它的云端版。",
+      "how": "把这句话直接发给你的 Agent 即可完成安装和升级：帮我安装 Agent Reach：https://raw.githubusercontent.com/Panniantong/Agent-Reach/main/docs/install.md，装完问它「帮我搜一下小红书上大家对 XX 产品的真实避坑评价」验证。"
+    },
+    {
+      "rank": 2,
+      "fullName": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "language": "Python",
+      "stars": 20396,
+      "starsToday": 1578,
+      "forks": 2785,
+      "topics": [],
+      "what": "一个用 Python 写的个人新闻雷达，按你配置的信息源抓取内容，再调用 Claude、GPT、Gemini、DeepSeek、豆包、MiniMax 等大模型做筛选与摘要，每天生成中英文双语简报；支持 RSS 等来源，可自托管定时运行。",
+      "help": "适合不想被信息流淹没、想每天拿到一份按自己兴趣过滤过的中英文要闻的人，也适合想把「AI 每日简报」做成个人品牌内容或团队晨报的运营者。",
+      "how": "克隆仓库后按 README 配置好模型 API Key 与订阅源，先跑一次本地生成看输出质量，再挂到 cron 或 GitHub Actions 上每天定时推送。"
+    },
+    {
+      "rank": 3,
+      "fullName": "HeyPuter/everything",
+      "url": "https://github.com/HeyPuter/everything",
+      "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+      "language": "JavaScript",
+      "stars": 13252,
+      "starsToday": 1465,
+      "forks": 1399,
+      "topics": [],
+      "what": "Puter 团队发起的单体仓库项目，用 JavaScript 从零重写并开源一整套桌面软件：表格、文档、演示、白板、PDF、笔记、数据库、会议、团队聊天、邮件，以及对标 Lovable/v0 的 AI 建站工具，每个应用都对应一个商业软件的免费替代品。",
+      "help": "适合想找可自托管、可二次开发的办公套件替代方案的团队，也适合前端开发者拿现成的表格、白板、PDF 等模块当组件库或参考实现来学习复杂 Web 应用的工程结构。",
+      "how": "需要 Node.js 22.12 以上，执行 git clone https://github.com/HeyPuter/everything.git，进入 src/spreadsheet 后 npm install && npm run dev，先在本地跑起表格应用看架构。"
+    },
+    {
+      "rank": 4,
+      "fullName": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "language": "Python",
+      "stars": 86791,
+      "starsToday": 962,
+      "forks": 7088,
+      "topics": [],
+      "what": "一个 Python 文档解析工具，把 PDF、Office 文档和扫描件转成适合大模型消费的 Markdown 或结构化 JSON，能提取文本、表格、公式和图片，支持 OCR（光学字符识别）和长文档分段读取，并保留页码与区块引用信息，方便在 Agent 工作流里溯源。",
+      "help": "适合要做 RAG（检索增强生成）知识库、论文/财报/合同批量入库、扫描件数字化的开发者，尤其是需要表格和公式不丢结构、还要能标注原文出处的场景。",
+      "how": "pip 安装 mineru 后，用命令行对一份 PDF 执行转换，先拿一篇带表格和公式的论文试跑，检查输出的 Markdown 里表格与公式是否完整。"
+    },
+    {
+      "rank": 5,
+      "fullName": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "language": "Python",
+      "stars": 8561,
+      "starsToday": 770,
+      "forks": 801,
+      "topics": [],
+      "what": "一套面向 Claude Code、Codex、Grok、Antigravity 的 Agent 技能包，把一句需求变成 2D 游戏美术：先用图像模型生成一张定稿主图，再为每个动作生成图生视频片段，最后由确定性的 Python 工具完成抠图、对齐、循环挑选、重定时和打包，输出可直接进 Godot、Aseprite 或网页游戏的精灵图；v1.1 起支持纯文字描述生成动作、可旋转物件和八方向行走。",
+      "help": "适合独立游戏开发者和做游戏原型的人，用自然语言就能拿到带真实时序的角色动作集和可玩的小游戏，不必手绘逐帧动画；也适合想研究「生成模型 + 确定性后处理」混合流水线的工程师。",
+      "how": "按 README 的 Quickstart 把技能装进你的 Claude Code 或 Codex，先用一句描述生成一个角色的待机与奔跑动作，检查导出的帧序列和循环是否可用。"
+    },
+    {
+      "rank": 6,
+      "fullName": "sergebulaev/linkedin-skills",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "language": "Python",
+      "stars": 7631,
+      "starsToday": 679,
+      "forks": 1131,
+      "topics": [],
+      "what": "12 个面向 Claude Code 和 Codex 的 LinkedIn 营销技能，覆盖写帖、写评论、回复、审稿去 AI 味、拆解爆款钩子、排一周内容计划、优化个人主页；内置 lib 目录下的 URL 解析、Apify 读帖与互动数据、Publora 发布客户端，所有发布动作都等你确认后才执行。",
+      "help": "适合要在 LinkedIn 上做个人品牌或 B2B 获客的创始人、市场人员，不需要写代码，用终端里的 Agent 就能稳定产出符合自己语气的内容并保持发布节奏。",
+      "how": "在 Claude Code 里执行 /plugin marketplace add sergebulaev/linkedin-skills 和 /plugin install linkedin-skills@linkedin-skills，或用 npx skills add sergebulaev/linkedin-skills，然后直接说「帮我写一条关于 XX 的 LinkedIn 帖子」。"
+    },
+    {
+      "rank": 7,
+      "fullName": "google/or-tools",
+      "url": "https://github.com/google/or-tools",
+      "description": "Google's Operations Research tools:",
+      "language": "C++",
+      "stars": 15708,
+      "starsToday": 645,
+      "forks": 2717,
+      "topics": [],
+      "what": "Google 开源的组合优化工具套件，C++ 实现并提供 Python、C#、Java 封装，内含两个约束规划求解器（CP* 与 CP-SAT）、两个线性规划求解器（Glop 与 PDLP）、混合整数求解器封装，以及装箱、集合覆盖、背包、旅行商与车辆路径、最短路与最小费用流等算法。",
+      "help": "适合需要做排班、路径规划、资源分配、调度这类精确求解问题的工程团队，尤其是想用 Python 快速建模又不想买商业求解器许可的场景。",
+      "how": "pip install ortools 后，从 examples/python 里挑一个车辆路径或排班示例直接运行，把数据换成自己的业务约束看求解结果。"
+    },
+    {
+      "rank": 8,
+      "fullName": "google-gemini/demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "language": "JavaScript",
+      "stars": 11059,
+      "starsToday": 505,
+      "forks": 681,
+      "topics": [],
+      "what": "Gemini 团队维护的 Agent 技能库，包含四个技能：deep-research 派发并行子 Agent 做多源检索与交叉验证并输出带引用的报告；gemini-frontend-design 针对 Gemini 模型调优前端设计；nano-banana-parallax 用 Nano Banana 3 的透明通道加 Node.js 与 sharp 管线做 4K 视差滚动叙事网站；research-visuals 把研究证据转成 HTML/SVG 图表与示意图。",
+      "help": "适合想提升 Agent 产出质量的前端与内容团队，README 给出的盲测显示 deep-research 在数百次评测中超过 90% 被评委偏好，前端设计技能相对无技能版本有 67% 的偏好率。",
+      "how": "执行 npx skills add google-gemini/demolab --skill deep-research 安装单个技能，或 npx skills add google-gemini/demolab --list 浏览全部，然后用一个真实选题跑一次深度研究看引用质量。"
+    },
+    {
+      "rank": 9,
+      "fullName": "openai/whisper",
+      "url": "https://github.com/openai/whisper",
+      "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
+      "language": "Python",
+      "stars": 115948,
+      "starsToday": 249,
+      "forks": 14084,
+      "topics": [],
+      "what": "OpenAI 开源的通用语音识别模型，基于 Transformer 序列到序列架构，把多语言转写、语音翻译、语种识别和语音活动检测统一成同一套 token 预测任务，提供 tiny 到 large 及 turbo 六档模型，按显存与速度权衡选择。",
+      "help": "适合需要把播客、会议录音、视频字幕批量转成文字的人，也适合做多语言内容本地化；turbo 模型速度快但未针对翻译训练，需要非英语转英语时应改用多语言模型。",
+      "how": "先装好 ffmpeg，再 pip install -U openai-whisper，然后执行 whisper audio.mp3 --model turbo 转写一段音频；要翻译成英文则加 --task translate 并换用 medium 等多语言模型。"
+    },
+    {
+      "rank": 10,
+      "fullName": "NVIDIA/warp",
+      "url": "https://github.com/NVIDIA/warp",
+      "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+      "language": "Python",
+      "stars": 7813,
+      "starsToday": 208,
+      "forks": 814,
+      "topics": [],
+      "what": "NVIDIA 推出的 Python 框架，把 Python 代码即时编译成可在 GPU 上运行的核函数，用于物理仿真、机器人控制和机器学习中的高性能计算，让开发者用 Python 语法写 GPU 程序而不必手写 CUDA。",
+      "help": "适合做机器人仿真、物理引擎、可微仿真或需要 GPU 加速数值计算的研发人员，尤其是想保留 Python 开发体验又要拿到 GPU 性能的团队。",
+      "how": "按官方文档用 pip 安装 warp 包，先跑仓库里的基础示例验证本机 GPU 环境可用，再把自己的仿真循环改写成 warp 核函数。"
+    },
+    {
+      "rank": 11,
+      "fullName": "agegr/pi-web",
+      "url": "https://github.com/agegr/pi-web",
+      "description": "Web UI for the pi coding agent",
+      "language": "TypeScript",
+      "stars": 9440,
+      "starsToday": 196,
+      "forks": 1432,
+      "topics": [],
+      "what": "pi 编程 Agent 的本地浏览器界面，用 TypeScript 实现，复用 pi 的本地配置与会话文件，可以在浏览器里浏览和续跑会话、按项目分组管理对话、用 # 引用其他会话作为上下文、查看 Git 差异与预览 PDF/DOCX/图片，并在网页里配置模型、API Key、插件与技能；支持 Mac/Windows 桌面版、npm 启动和 Docker 部署。",
+      "help": "适合已经在用 pi 编程 Agent 但想要更友好的会话管理和项目文件浏览体验的人，也适合需要把 Agent 会话放到局域网或手机上访问的开发者。",
+      "how": "需要 Node.js 22.19 以上，执行 npx @agegr/pi-web@latest，浏览器会自动打开 http://127.0.0.1:30141，先浏览一个已有会话确认能正常续跑。"
+    },
+    {
+      "rank": 12,
+      "fullName": "lusor-ai/lusor",
+      "url": "https://github.com/lusor-ai/lusor",
+      "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+      "language": "TypeScript",
+      "stars": 1358,
+      "starsToday": 46,
+      "forks": 220,
+      "topics": [],
+      "what": "一个让 Agent 操作真实 iPhone 和 Android 设备的工具链，用 TypeScript 实现，底层跑在 Pi 编程 Agent 运行时上，通过统一的 InteractEngine 把 Claude、ChatGPT、Cursor、Codex 等 Agent 或 @lusor/sdk 连接到确定性的 phone.* 脚本与真实设备驱动，支持 Wi-Fi/USB/模拟器连接，也可用云端托管手机；流程固定时走脚本，界面变化时回退到 AI Agent。",
+      "help": "适合做移动端自动化测试、App 数据采集和移动端 Agent 实验的团队，README 提到其生产构建在 AndroidWorld 基准上拿到 116/116，本地 CLI 与开源运行器尚未做基准测试。",
+      "how": "执行 npx lusor-ai devices 列出已连接的 Android 手机或 iPhone 驱动，再用 npx lusor-ai scrape app://settings --formats markdown 读一次屏幕，验证链路打通。"
+    }
+  ],
+  "highlights": [
+    {
+      "repo": "Panniantong/Agent-Reach",
+      "title": "给 Agent 装上互联网眼睛的 MCP 工具",
+      "why": "今日新增 1925 Star 居榜首，README 明确列出 14 个渠道的覆盖等级与账号隐私边界，且同时提供本地开源版与云端远程 MCP 两条路径，说明它已从玩具走向可日常使用的基础设施。",
+      "value": "能把「让 AI 读小红书评论、拉 B 站字幕、查 V2EX 讨论」这类过去要写爬虫的需求变成一句自然语言，是 Agent 工程里最典型的工具接入范式，也天然适合做成小白教程。",
+      "how": "把安装指令发给你的 Claude Code 或 Cursor，装完后用一句「把这个 B 站视频的字幕拉出来按要点总结」验证端到端链路。"
+    },
+    {
+      "repo": "google-gemini/demolab",
+      "title": "Gemini 官方 Agent 技能库与评测数据",
+      "why": "由 Gemini 团队直接维护，README 给出了盲测偏好率、DeepSearchQA 准确率等可核验数字，是少见的带量化证据的技能包，且安装方式覆盖 Vercel skills CLI、Context7、Claude Code、Cursor、Codex 多种生态。",
+      "value": "既能直接提升深度研究与前端设计的产出质量，又能作为「如何写一个高质量 Agent Skill」的范本，适合拆解学习技能文件结构与评测方法。",
+      "how": "执行 npx skills add google-gemini/demolab --skill deep-research，然后拿一个你关心的技术选题跑一次，对比有无技能时的报告引用质量。"
+    },
+    {
+      "repo": "opendatalab/MinerU",
+      "title": "把复杂文档变成 LLM 可读数据的解析器",
+      "why": "累计 8.6 万 Star 且今日仍在增长，README 强调表格、公式、图片提取与页码区块溯源，正对应 RAG 落地中最痛的一环——文档入库质量。",
+      "value": "是构建企业知识库、论文库、财报分析流水线时绕不开的预处理组件，也适合作为「文档解析 + 检索」教程的核心案例。",
+      "how": "pip 安装后对一份带表格的 PDF 跑一次转换，检查输出的 Markdown 里表格与公式是否完整、能否定位到原页码。"
+    },
+    {
+      "repo": "agegr/pi-web",
+      "title": "编程 Agent 的本地 Web 工作台",
+      "why": "用 TypeScript 实现、复用 pi 的本地会话文件，支持会话分支、跨会话引用、Git worktree 切换和网页端配置模型与技能，还提供桌面版与 Docker，工程完整度明显高于多数 Agent 前端。",
+      "value": "展示了「Agent 运行时 + 本地 Web UI」的清晰分层，对想做 Agent 产品界面、会话管理与权限控制的开发者是很好的参考实现。",
+      "how": "npx @agegr/pi-web@latest 启动后，在浏览器里打开一个已有会话，试一次「Edit from here」分支和 # 引用其他会话。"
+    },
+    {
+      "repo": "lusor-ai/lusor",
+      "title": "让 Agent 操作真实手机的运行时",
+      "why": "把 Pi 编程 Agent 运行时与真实 iOS/Android 驱动打通，README 给出 AndroidWorld 116/116 的基准结果与确定性脚本回退 AI 的混合策略，代表了 Agent 从网页走向移动端的工程方向。",
+      "value": "移动端自动化长期缺少可靠方案，这个项目把「脚本优先、Agent 兜底」的可靠性思路落到了设备层，适合做移动端测试与 Agent 应用的团队评估。",
+      "how": "用 Android 手机开启无线调试后执行 npx lusor-ai devices，再用 scrape 命令读一次设置页，确认本地链路可用。"
+    }
+  ]
+}
