@@ -6,7 +6,28 @@
     <description>AI 应用观察，从具体工作、真实案例和公开数据看变化。</description>
     <language>zh-CN</language>
     <atom:link href="https://blog.icemouce.cc/ai-daily.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 27 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <item>
+        <title><![CDATA[AI 应用观察 · 给客服智能体定“一小时最多两次”这类规则，写漏了细节怎么办？]]></title>
+        <link>https://blog.icemouce.cc/ai-daily/2026-12-28</link>
+        <description><![CDATA[# AI 应用观察 · 2026年12月28日
+
+## 01 权限核对 · 智能体规则
+
+1. **给客服智能体定“一小时最多两次”这类规则，写漏了细节怎么办？**
+
+   开发者在搭建客服智能体时，要限制它调用工具的次数和顺序，比如同一账户一小时内最多提交两次争议、退款前必须先有争议记录。规则写成文字容易漏掉前提，写成代码又要懂一门治理语言。
+
+   **线索** 资料发布于 2026-12-23（北京时间）
+
+   **判断** 让编程助手补全规则细节、并把假设列出来给人看，适合规则还不完整的早期阶段；最终仍要人确认。
+
+   **案例 · 亚马逊云科技操作演示** 官方博客演示用编程助手编写 Dogwood 治理规则。助手在规则缺事实时会追问，并把自行补上的假设记录下来供人复核。示例是零售银行客服智能体：同一账户一小时内最多提交两次争议；退款须在同一笔扣款过去 24 小时内已成功提交争议。
+
+   [AWS Machine Learning](https://aws.amazon.com/blogs/machine-learning/author-dogwood-policie]]></description>
+        <pubDate>Mon, 28 Dec 2026 00:00:00 +0800</pubDate>
+        <guid>https://blog.icemouce.cc/ai-daily/2026-12-28</guid>
+    </item>
     <item>
         <title><![CDATA[AI 应用观察 · 给新客户挑服务人员，查资料要三四个小时，AI 能省掉哪一步？]]></title>
         <link>https://blog.icemouce.cc/ai-daily/2026-12-27</link>
@@ -561,24 +582,6 @@
 - **obra/superpowers**：An agentic skills framework & so]]></description>
         <pubDate>Thu, 26 Nov 2026 00:00:00 +0800</pubDate>
         <guid>https://blog.icemouce.cc/ai-daily/2026-11-26</guid>
-    </item>
-    <item>
-        <title><![CDATA[AI 行动情报站 - 2026年11月25日]]></title>
-        <link>https://blog.icemouce.cc/ai-daily/2026-11-25</link>
-        <description><![CDATA[# AI 行动情报站 - 2026年11月25日
-
-> 只保留能帮助你理解变化、开始实践或积累作品的 AI 信号。信息来自产品官方、开源社区、开发者讨论、官方活动页与明确归因的聚合摘要。
-> 编辑重点：Agent 工程与工作流、普通人的 AI 办公、AI 编程与开源实践、产品及创作者机会。
-
----
-
-## 01 📡 今日来源速览
-
-### GitHub Trending
-- **elementalsouls/Claude-BugHunter**：A Claude Code skill bundle for bug hunting and external red-team work - 84 skills, 15 slash commands, 681 disclosed-report patterns curated across 24 core vuln… [来源](https://github.com/elementalsouls/Claude-BugHunter)
-- **obra/superpowers**：An agentic skills framework & so]]></description>
-        <pubDate>Wed, 25 Nov 2026 00:00:00 +0800</pubDate>
-        <guid>https://blog.icemouce.cc/ai-daily/2026-11-25</guid>
     </item>
 </channel>
 </rss>
