@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28 21:30",
+  "mode": "analyzed",
+  "intro": "今日榜单明显偏向「给 Agent 装能力」：联网读内容、手机真机操控、文档解析、技能包与安全红队，工具链正从模型转向可落地的执行层。",
+  "repos": [
+    {
+      "rank": 1,
+      "fullName": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "language": "Python",
+      "stars": 128012,
+      "starsToday": 2228,
+      "forks": 11572,
+      "topics": [],
+      "what": "一个 Python 写的本地 CLI 工具，把小红书、B站、YouTube、Reddit、V2EX、雪球、GitHub 等 14 个渠道的读取能力封装成 MCP（模型上下文协议，让 Agent 调用外部工具的通用接口），装进 Claude Code、Codex、Cursor 等 Agent 后，Agent 就能直接读字幕、评论、帖子和结构化行情，登录态只留在本机、只读不发帖。",
+      "help": "解决通用网页搜索抓不到登录后内容、视频字幕和中文社区完整讨论的问题，适合想让本机 Agent 真正「看见」中文互联网内容、又不想付第三方 API 费用的开发者。",
+      "how": "把这句话直接发给你的 Agent 即可完成安装：帮我安装 Agent Reach：https://raw.githubusercontent.com/Panniantong/Agent-Reach/main/docs/install.md ，装完后用大白话让它「把这个 B站视频的字幕拉出来按要点总结」验证。"
+    },
+    {
+      "rank": 2,
+      "fullName": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "language": "Python",
+      "stars": 22187,
+      "starsToday": 1851,
+      "forks": 2929,
+      "topics": [],
+      "what": "一个 Python 实现的个人 AI 新闻雷达，从 RSS 等信息源抓取内容，再调用 Claude、GPT、Gemini、DeepSeek、豆包等大模型做筛选、去噪和摘要，把每天的信息流压缩成少量高信号条目。",
+      "help": "适合信息过载、想每天只看几条真正相关新闻的人，也适合想把「AI 摘要流水线」当模板复用到自己领域资讯的开发者。",
+      "how": "克隆仓库后按 README 配置好模型 API Key 与订阅源列表，先跑一次本地运行看输出的日报效果，再按需增删 RSS 源。"
+    },
+    {
+      "rank": 3,
+      "fullName": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 26971,
+      "starsToday": 1547,
+      "forks": 4714,
+      "topics": [],
+      "what": "一个面向红队（模拟攻击方）的自主渗透 Agent，用 Python 实现，核心是 LangGraph（用图结构编排多步 Agent 流程的框架）驱动的多智能体编排，通过 Docker Compose 拉起一整套服务，终端 CLI 发起任务后由 Agent 自主完成侦察与攻击链推演。",
+      "help": "适合安全从业者、渗透测试团队在授权范围内做自动化红队演练与流程验证，不适合无授权环境使用。",
+      "how": "从 GitHub Releases 下载最新 OSS 版本，用其中的 Docker Compose 栈启动服务，再在终端运行 CLI 对你自己搭建的靶机环境发起一次演练。"
+    },
+    {
+      "rank": 4,
+      "fullName": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "language": "Python",
+      "stars": 10096,
+      "starsToday": 1490,
+      "forks": 888,
+      "topics": [],
+      "what": "一套给 Claude Code、Codex、Grok 等 Agent 用的技能包（skills，即写给 Agent 的操作指南），把一句自然语言需求变成 2D 游戏美术：角色立绘、动作帧、八方向行走图、可旋转可破坏的物件，甚至能生成可在浏览器里直接玩的完整小游戏，靠的是 Agent 调用图像/视频模型加 Python 图像处理脚本。",
+      "help": "适合独立游戏开发者、做游戏原型的美术小白，不需要会画画或写代码，只要有一个 AI 订阅就能产出像素风素材和可玩 Demo。",
+      "how": "在 Claude Code 里执行 claude plugin marketplace add 0x0funky/agent-sprite-forge --sparse .claude-plugin skills 和 claude plugin install agent-sprite-forge@agent-sprite-forge，再 pip 安装 numpy、Pillow、scipy，然后新开会话说「做一个穿格子衬衫的河狸伐木工像素角色，含站立呼吸和一次挥斧」。"
+    },
+    {
+      "rank": 5,
+      "fullName": "thisnick/agent-wechat",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "language": "Rust",
+      "stars": 2954,
+      "starsToday": 1183,
+      "forks": 1374,
+      "topics": [],
+      "what": "一个用 Rust 重写的开源微信客户端替代品，直接与微信协议通信而不依赖官方客户端或 RPA（模拟点击的自动化），同一套后端同时提供桌面端、wx 命令行、HTTP/WebSocket API 和 OpenClaw 插件，覆盖私聊群聊、图片视频、语音、朋友圈、收藏、转账等日常功能。",
+      "help": "适合想把微信接入自动化脚本或 AI Agent 的开发者，以及需要无 GUI 环境下读写微信数据的场景，前提是你自己拥有并授权使用该账号。",
+      "how": "执行 npm install -g --allow-scripts=@agent-wechat/cli @agent-wechat/cli 安装 CLI，运行 wx serve 启动服务，再在另一个终端 wx auth login 扫码登录，然后 wx chats list 看会话列表。"
+    },
+    {
+      "rank": 6,
+      "fullName": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "language": "Python",
+      "stars": 87874,
+      "starsToday": 1076,
+      "forks": 7138,
+      "topics": [],
+      "what": "一个 Python 文档解析工具，把 PDF、Office 文档和扫描件转成 LLM 可直接吃的 Markdown 或结构化 JSON，能识别文本、表格、公式和图片，并保留页码与区块引用，支持长文档分段读取，也提供 OCR 处理扫描件。",
+      "help": "适合做 RAG（检索增强生成，把文档切块喂给大模型）和 Agent 知识库的开发者，解决复杂排版 PDF 解析后表格公式全乱、无法溯源的问题。",
+      "how": "pip install mineru 安装后，用命令行对一份带表格和公式的 PDF 跑一次转换，检查输出的 Markdown 里表格与公式是否保留完整。"
+    },
+    {
+      "rank": 7,
+      "fullName": "lusor-ai/lusor",
+      "url": "https://github.com/lusor-ai/lusor",
+      "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+      "language": "TypeScript",
+      "stars": 2260,
+      "starsToday": 922,
+      "forks": 371,
+      "topics": [],
+      "what": "一个 TypeScript 写的手机自动化框架，让 Claude、ChatGPT、Cursor 等 Agent 或代码直接操控真实 iPhone 和 Android 设备：底层是 Pi 编码 Agent 运行时加一个统一的 InteractEngine（交互引擎），把操作翻译成确定性的 phone.* 脚本和带版本号的 { ref, seq } 快照引用，再交给 Android 驱动或 iPhone 驱动执行，也支持云端托管真机。",
+      "help": "适合要测试真实 App、做移动端数据采集或让 Agent 操作手机应用的团队，比模拟器更接近真实用户环境。",
+      "how": "先执行 npx lusor-ai devices 列出已连接的手机，再跑 npx lusor-ai scrape app://settings --formats markdown 读取设置页，验证链路通了再写交互脚本。"
+    },
+    {
+      "rank": 8,
+      "fullName": "sergebulaev/linkedin-skills",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "language": "Python",
+      "stars": 8545,
+      "starsToday": 911,
+      "forks": 1178,
+      "topics": [],
+      "what": "一套 12 个面向 LinkedIn 的 Claude Code / Codex 技能包，用 SKILL.md 描述工作流，配合 Python 脚本解析帖子链接、读取评论与互动者、执行发布，能按你的语气写帖子、写评论、审稿去 AI 味、拆解爆款结构并排一周内容计划，发布前必须经你确认。",
+      "help": "适合在 LinkedIn 做个人品牌或 B2B 获客的人，以及想把「内容工程」流程沉淀成可复用技能包的创作者。",
+      "how": "在 Claude Code 里执行 /plugin marketplace add sergebulaev/linkedin-skills 和 /plugin install linkedin-skills@linkedin-skills，或直接 npx skills add sergebulaev/linkedin-skills，然后新开会话说「帮我写一条关于 AI 代理替代传统外包公司的 LinkedIn 帖子」。"
+    },
+    {
+      "rank": 9,
+      "fullName": "NVIDIA/warp",
+      "url": "https://github.com/NVIDIA/warp",
+      "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+      "language": "Python",
+      "stars": 8462,
+      "starsToday": 680,
+      "forks": 855,
+      "topics": [],
+      "what": "一个 Python 框架，把普通 Python 函数用 JIT（即时编译）编译成可在 CPU 或 GPU 上跑的核函数，内置物理仿真、机器人、几何处理等原语，且核函数可微，能接进 PyTorch、JAX、Paddle 的训练流程。",
+      "help": "适合做物理仿真、机器人控制、可微仿真研究的工程师和研究者，用 Python 就能写出接近手写 CUDA 性能的并行计算。",
+      "how": "pip install warp-lang 安装后，把 README 里那段 20 行的百万粒子引力仿真代码存成文件跑一遍，看输出位置数组是否正常。"
+    },
+    {
+      "rank": 10,
+      "fullName": "google/or-tools",
+      "url": "https://github.com/google/or-tools",
+      "description": "Google's Operations Research tools:",
+      "language": "C++",
+      "stars": 16294,
+      "starsToday": 604,
+      "forks": 2782,
+      "topics": [],
+      "what": "Google 开源的组合优化工具套件，C++ 实现并提供 Python、C#、Java 封装，内含 CP-SAT 与 CP* 两个约束规划求解器、Glop 与 PDLP 两个线性规划求解器、混合整数求解器封装，以及装箱、集合覆盖、背包、旅行商、车辆路径和图算法。",
+      "help": "适合做排班、路径规划、资源分配、调度等组合优化问题的工程师，不必自己从零实现求解器。",
+      "how": "按官方安装文档装好 Python 包后，直接跑 examples/python 目录下的一个示例（如线性规划或路径规划），改一改数据看求解结果变化。"
+    }
+  ],
+  "highlights": [
+    {
+      "repo": "Panniantong/Agent-Reach",
+      "title": "给 Agent 装上中文互联网的眼睛",
+      "why": "今日榜单第一、单日涨 2228 星，README 已给出「一句话让 Agent 自己安装」的极简路径，并同时提供本地开源版与远程 MCP 云端版，说明它正处在从个人工具走向基础设施的阶段。",
+      "value": "能直接补齐 Agent 在登录后内容、视频字幕、中文社区上的能力缺口，且登录态不出本机，是当前最值得复用的 Agent 联网方案。",
+      "how": "把「帮我安装 Agent Reach：https://raw.githubusercontent.com/Panniantong/Agent-Reach/main/docs/install.md」发给你的 Claude Code 或 Cursor，然后用一句大白话让它总结一个 B站视频的字幕。"
+    },
+    {
+      "repo": "opendatalab/MinerU",
+      "title": "把复杂文档变成 Agent 能吃的 Markdown",
+      "why": "近 8.8 万星的老牌项目今日仍涨 1076 星，README 已按 Agent 技能格式描述自身用途，说明它正主动适配 Agentic 工作流。",
+      "value": "表格、公式、扫描件解析是 RAG 与知识库落地最大的脏活，MinerU 输出带页码引用的结构化结果，可直接用于溯源问答。",
+      "how": "pip install mineru 后，拿一份带表格和公式的 PDF 跑一次转换，检查 Markdown 里的表格与公式是否完整保留。"
+    },
+    {
+      "repo": "0x0funky/agent-sprite-forge",
+      "title": "用一句提示词生成可玩的 2D 游戏",
+      "why": "单日涨 1490 星，README 详细对比了 Codex、Grok、Claude Code 等不同 AI 组合的产出耗时，说明这套技能包已经过真实多模型验证，而非概念演示。",
+      "value": "把「AI 生成游戏素材」变成可复现的流程，非常适合做成面向小白的教程选题，也适合独立开发者快速验证玩法原型。",
+      "how": "在 Claude Code 里装好插件并 pip 安装 numpy、Pillow、scipy，然后新开会话说「做一个穿格子衬衫的河狸伐木工像素角色，含站立呼吸和一次挥斧」。"
+    },
+    {
+      "repo": "thisnick/agent-wechat",
+      "title": "Rust 重写的微信客户端，直接给 Agent 用",
+      "why": "单日涨 1183 星，README 明确说明不依赖官方客户端和 RPA、直接与微信协议通信，并提供桌面端、CLI、HTTP API、OpenClaw 插件四套入口，工程完成度较高。",
+      "value": "微信是国内办公与私域的核心入口，把它变成可编程接口后，办公自动化与 Agent 场景的空间很大，但需注意账号合规与授权边界。",
+      "how": "npm install -g --allow-scripts=@agent-wechat/cli @agent-wechat/cli 后运行 wx serve，再开一个终端 wx auth login 扫码登录，用 wx chats list 验证。"
+    },
+    {
+      "repo": "lusor-ai/lusor",
+      "title": "让 Agent 操控真实手机",
+      "why": "单日涨 922 星，README 给出 AndroidWorld 基准 116/116 的成绩与每任务 48 秒的耗时数据，同时开源 CLI 与本地运行器，处于从研究走向产品的阶段。",
+      "value": "真机自动化是移动端测试与 App 数据采集的刚需，Lusor 用确定性脚本加 AI 兜底的混合设计，比纯视觉点击方案更稳。",
+      "how": "执行 npx lusor-ai devices 确认手机已连接，再跑 npx lusor-ai scrape app://settings --formats markdown 读取设置页验证链路。"
+    }
+  ]
+}
