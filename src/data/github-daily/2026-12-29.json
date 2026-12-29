@@ -1,0 +1,199 @@
+{
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29 23:46",
+  "mode": "analyzed",
+  "intro": "今日榜单几乎被 Agent 生态占满：红队、技能包、微信接入、互联网检索、设计评审与自进化 Agent 齐上榜，配套的 RAG 与渲染引擎也在补位。",
+  "repos": [
+    {
+      "rank": 1,
+      "fullName": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 29658,
+      "starsToday": 2514,
+      "forks": 5230,
+      "topics": [],
+      "what": "面向红队（red team，模拟攻击方的安全测试）的自主黑客 Agent，用 Python 实现，通过 LangGraph（把多步推理串成有向图的编排框架）驱动攻击流程，并以 Docker Compose 打包成终端 CLI 与配套服务栈，最新 v2.2.2 使用 decepticon-langgraph 与 langgraph dev 启动，源码版则运行 decepticon-quantum-agent 并执行 decepticon-quantum-server。",
+      "help": "适合做授权渗透测试、安全演练和红队自动化研究的团队，能把侦察、利用等步骤交给 Agent 编排；README 明确桌面端尚未发布、也没有移动端，当前开源安装包只含 CLI 与 Compose 栈。",
+      "how": "先从 GitHub Releases 下载最新正式版，按 README 用 Docker Compose 拉起整套服务，再在终端里运行 CLI 连接本地栈，跑一次最小化的目标探测任务。"
+    },
+    {
+      "rank": 2,
+      "fullName": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "language": "Python",
+      "stars": 12452,
+      "starsToday": 2028,
+      "forks": 1035,
+      "topics": [],
+      "what": "一套 Agent 技能包（skills，给编码 Agent 的可复用操作手册），把一句自然语言需求变成 2D 游戏美术：角色、招式动画、地图、八方向行走图，乃至能在浏览器里直接玩的完整小游戏；它靠 Codex、Grok、Antigravity 等 CLI 的图像与视频模型出图，用 numpy、Pillow、scipy 做像素级后处理，视频转精灵图时依赖 ffmpeg，HD-2D 战斗与横版场景依赖 Blender。",
+      "help": "适合独立游戏开发者、做像素美术原型的人，以及想用 AI 快速产出可玩 demo 的创作者；README 说明 Claude Code 擅长指挥但不会画，需要搭配 Codex 或 Grok，且不需要额外 API key。",
+      "how": "在 Claude Code 里执行 claude plugin marketplace add 0x0funky/agent-sprite-forge --sparse .claude-plugin skills 和 claude plugin install agent-sprite-forge@agent-sprite-forge，再 pip install numpy Pillow scipy，然后新开会话说一句「画一个穿格子衬衫、拿大斧头的像素水獭伐木工，站立呼吸加一次重劈」。"
+    },
+    {
+      "rank": 3,
+      "fullName": "thisnick/agent-wechat",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "language": "Rust",
+      "stars": 4950,
+      "starsToday": 1875,
+      "forks": 2062,
+      "topics": [],
+      "what": "用 Rust 重写的开源微信客户端替代品，基于官方微信 Linux 版实现，直接与微信协议通信，不依赖官方客户端、不靠 RPA（模拟点击界面）或内存钩子；桌面端、wx 命令行、HTTP/WebSocket API 与 OpenClaw 插件共用同一后端，还提供可嵌入 Node.js 与 WebAssembly 的 wechat-protocol 库。",
+      "help": "适合想把微信接进自动化脚本或 AI Agent 的开发者，以及想在桌面端用非官方客户端的人；README 列出私聊群聊、原图视频、语音、视频号、朋友圈、收藏、转账、语音视频通话等能力，并支持原地读写官方 Linux 版配置。",
+      "how": "执行 npm install -g --allow-scripts=@agent-wechat/cli @agent-wechat/cli 后运行 wx serve，另开终端 wx auth login 扫码登录，再用 wx chats list 和 wx messages send CHAT_ID --text \"Hello from wx\" 验证收发。"
+    },
+    {
+      "rank": 4,
+      "fullName": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "language": "Python",
+      "stars": 129835,
+      "starsToday": 1682,
+      "forks": 11669,
+      "topics": [],
+      "what": "给 AI Agent 装上「看互联网的眼睛」的本地工具，用 Python 实现，通过 MCP（Model Context Protocol，让 Agent 调用外部工具的协议）或本地命令接入 Claude Code、Codex、Cursor、OpenClaw 等，覆盖小红书、B站、YouTube、Reddit、V2EX、雪球、GitHub 等 14 个渠道，能取字幕、评论、行情与完整帖子，登录态只留在本机、只读不发帖。",
+      "help": "适合需要中文社区真实评价、视频字幕和垂直站点结构化信息的用户，弥补通用网页搜索只能抓到碎片的问题；README 也提供免安装的云端版，支持抖音、公众号等 60+ 数据源，按量计费。",
+      "how": "把「帮我安装 Agent Reach：https://raw.githubusercontent.com/Panniantong/Agent-Reach/main/docs/install.md」这句话直接发给你的 Agent，装完后用大白话问它「帮我搜小红书上大家对某产品的真实避坑评价，顺便看看高赞评论怎么说」。"
+    },
+    {
+      "rank": 5,
+      "fullName": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "language": "Python",
+      "stars": 23444,
+      "starsToday": 1223,
+      "forks": 3042,
+      "topics": [],
+      "what": "个人 AI 新闻雷达，用 Python 实现，从 RSS 等来源聚合资讯，再交给 Claude、GPT、Gemini、DeepSeek、豆包、MiniMax 等模型筛选、去噪和摘要，输出一份低噪音的每日简报，可接入 OpenClaw 等 Agent 渠道。",
+      "help": "适合信息过载、想每天只读高信号内容的开发者与研究者，也适合想自建个性化资讯流的人；README 强调「少噪音、多信号」，并欢迎贡献新信息源。",
+      "how": "按 README 克隆仓库并配置好模型 API key 与订阅源列表，先跑一次本地生成，看输出的简报是否符合口味，再决定是否挂到定时任务或 Agent 渠道上。"
+    },
+    {
+      "rank": 6,
+      "fullName": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": 360372,
+      "starsToday": 1073,
+      "forks": 30502,
+      "topics": [],
+      "what": "作者日常真实工程里用的 Agent 技能集合，以 Shell 与 Markdown 文件形式分发，设计成小而可改、可组合、不绑定模型；核心思路是用 /grill-me、/grill-with-docs 这类「拷问式」技能在动手前把需求问清楚，再用共享术语表让 Agent 少说废话，而不是让流程框架接管你的控制权。",
+      "help": "适合用 Claude Code、Codex、GitHub Copilot、Gemini CLI 等编码 Agent 做真实项目、又嫌现有 GSD/BMAD/Spec-Kit 类流程太重的人；安装后每个仓库跑一次 /setup-matt-pocock-skills 即可配置 issue 跟踪器与标签。",
+      "how": "在 Claude Code 里执行 claude plugin install mattpocock-skills@claude-plugins-official（Codex 用 codex plugin marketplace add mattpocock/skills 加 codex plugin add mattpocock-skills@mattpocock），然后在新会话里运行 /setup-matt-pocock-skills。"
+    },
+    {
+      "rank": 7,
+      "fullName": "HeyPuter/everything",
+      "url": "https://github.com/HeyPuter/everything",
+      "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+      "language": "JavaScript",
+      "stars": 16778,
+      "starsToday": 865,
+      "forks": 1641,
+      "topics": [],
+      "what": "一个单体仓库（monorepo），目标是重写并开源全世界的软件，用 JavaScript 实现，覆盖 Office（表格、文档、演示、白板、PDF、笔记、Records）、协作（会议、Teamchat、邮件）、创意工具、工程、效率、金融、商业、开发者工具与游戏等类别，每个应用都能在 puter.com 上直接试用。",
+      "help": "适合想找免费开源替代品（对标 Excel、Slack、Photoshop、AutoCAD、Zoom 等）的个人和小团队，也适合想参与开源重写项目的贡献者；README 要求 Node.js 22.12 以上。",
+      "how": "执行 git clone https://github.com/HeyPuter/everything.git，进入 cd everything/src/[app-name]（如 spreadsheet 或 documents），运行 npm install 与 npm run dev 即可在本地启动该应用。"
+    },
+    {
+      "rank": 8,
+      "fullName": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "language": "Rust",
+      "stars": 132666,
+      "starsToday": 528,
+      "forks": 8140,
+      "topics": [],
+      "what": "给编码 Agent 用的设计词汇表与评审工具，通过 npx impeccable install 把技能装进 Claude Code、Codex、Gemini CLI、Copilot 等 20 多种工具；它提供 24 条命令（bolder、quieter、polish、critique、audit 等）来指挥改版，内置 63 条确定性规则检测「AI slop」（模板化的紫蓝渐变、卡片套卡片等套路），不调用 LLM、不需要 API key，还支持在浏览器里热替换变体的 live 模式。",
+      "help": "适合用 AI 生成前端页面但苦于千篇一律、缺少设计判断的开发者；README 说明它对已有界面迭代效果最好，也能用于新建页面，critique 按可用性启发式打分，audit 按 P0 到 P3 排优先级检查无障碍、性能与响应式。",
+      "how": "在项目根目录执行 npx impeccable install，重载编码工具后运行 /impeccable init 生成 PRODUCT.md，然后对某个具体组件说 /impeccable critique the pricing cards。"
+    },
+    {
+      "rank": 9,
+      "fullName": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "stars": 277261,
+      "starsToday": 365,
+      "forks": 63776,
+      "topics": [],
+      "what": "Nous Research 出品的自进化 AI Agent，用 Python 实现，支持任意模型（Nous Portal、OpenRouter、OpenAI 或自建端点，用 hermes model 切换）；它有完整终端 TUI、单一网关进程接入 Telegram/Discord/Slack/WhatsApp/Signal、带 FTS5 全文检索的会话记忆与自动技能生成、内置 cron 定时任务、可并行派生子 Agent，并支持本地、Docker、SSH、Modal、Daytona、Vercel Sandbox 六种终端后端。",
+      "help": "适合想要一个能长期记住偏好、跨设备续聊、还能无人值守跑定时任务的个人 Agent 的用户，也适合做 Agent 轨迹数据生成的研究者；README 提供桌面端、CLI 与手机 App。",
+      "how": "在 Linux/macOS/WSL2 执行 curl -fsSL https://hermesagent.com/install.sh | bash（Windows 用 PowerShell 的 iex (irm https://hermesagent.com/install.ps1)），重载 shell 后运行 hermes 开始对话。"
+    },
+    {
+      "rank": 10,
+      "fullName": "infiniflow/ragflow",
+      "url": "https://github.com/infiniflow/ragflow",
+      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "language": "Go",
+      "stars": 96485,
+      "starsToday": 273,
+      "forks": 11833,
+      "topics": [],
+      "what": "开源 RAG（检索增强生成）引擎，已演进为「Agent 原生数据库」式的上下文基础设施，用 Go 与 Python 实现；核心能力包括深度文档理解与模板化分块、知识编译（把文档与数据集编译成 Wiki、图谱、树、PageIndex、思维导图、时间线、Skills）、Agentic 检索（Low/Medium/High/Ultra 四档思考深度）、可追溯引用与多源异构数据接入。",
+      "help": "适合要把 Word、PPT、Excel、PDF、扫描件、网页等复杂资料变成可问答知识库的企业与开发者；README 称其支持个人到大型企业的 RAG 编排，可配置 LLM 与 embedding 模型、多路召回加融合重排，并提供 API 集成。",
+      "how": "按 README 的本地部署章节用 Docker 拉起 RAGFlow 服务（或从源码启动），在 Web 界面新建知识库并上传一份 PDF，选一个分块模板后试一次带引用的问答。"
+    },
+    {
+      "rank": 11,
+      "fullName": "shinyobjectz/raea",
+      "url": "https://github.com/shinyobjectz/raea",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+      "language": "TypeScript",
+      "stars": 7303,
+      "starsToday": 222,
+      "forks": 576,
+      "topics": [],
+      "what": "「渲染任何东西」引擎，让你用 React 与 TypeScript（AI 本来就会写的代码）描述视频、动态图形、3D 与游戏，由 Rust 与 Bevy 0.20 引擎在你自己的 GPU 上渲染；一个 Composition 组件按帧绘制画面，同一份文件既能 raea render 出 mp4，也能 raea play 当游戏玩，还能用 raea check 检查裁切文字、低对比度、冻结帧与响度问题。",
+      "help": "适合想让 AI 直接产出可交付视频、动效或 3D 场景的创作者与开发者；README 提醒目前版本实验性强，Linux 与 Windows 上较粗糙，应用与引擎免费，Pro 增加云存储与发布功能。",
+      "how": "执行 curl -fsSL https://raea.io/install | sh（Windows 用 irm https://raea.io/install.ps1 | iex），它会装好 raea 命令并把技能写入 ~/.claude/skills，然后写一个 hello.tsx 并运行 raea render hello.tsx -o hello.mp4。"
+    }
+  ],
+  "highlights": [
+    {
+      "repo": "Panniantong/Agent-Reach",
+      "title": "给 Agent 装上中文互联网的眼睛",
+      "why": "README 显示它已覆盖 14 个渠道并支持 MCP 与本地 Agent 一键安装，同时提供云端版扩展抖音、公众号等 60+ 数据源，处于快速扩张期，是当前 Agent 工具链里稀缺的「中文内容可达性」补位。",
+      "value": "能直接解决小红书、B站、V2EX、雪球等站点通用搜索抓不全的问题，把真实用户评价和视频字幕变成 Agent 可用的结构化输入，且只读不发帖、登录态不出本机。",
+      "how": "把「帮我安装 Agent Reach：https://raw.githubusercontent.com/Panniantong/Agent-Reach/main/docs/install.md」发给你的 Agent，装完后让它搜一次小红书上某个产品的避坑评价并总结高赞评论。"
+    },
+    {
+      "repo": "mattpocock/skills",
+      "title": "真实工程里的 Agent 技能，小而可改",
+      "why": "作者明确反对 GSD、BMAD、Spec-Kit 这类接管流程的框架，主张技能要小、可组合、不绑定模型，并给出 30 秒安装与 /setup-matt-pocock-skills 初始化流程，是理解「技能即工程习惯」的好样本。",
+      "value": "用 /grill-me 在动手前把需求问清楚、用共享术语表压缩 Agent 的啰嗦输出，能显著降低返工；技能文件可读可改，适合沉淀成自己的团队规范。",
+      "how": "在 Claude Code 执行 claude plugin install mattpocock-skills@claude-plugins-official，然后在一个真实仓库里运行 /setup-matt-pocock-skills，再用 /grill-me 开一次需求对齐会话。"
+    },
+    {
+      "repo": "pbakaus/impeccable",
+      "title": "把设计评审变成 Agent 可执行的命令",
+      "why": "它用 63 条确定性规则检测 AI 生成页面的套路化痕迹，不依赖 LLM 与 API key，还提供 critique 打分与 audit 分级报告，并支持 Vite、Next、SvelteKit 等框架的浏览器内热替换，工程化程度高。",
+      "value": "让「AI 做的页面都长一个样」变成可检测、可修复的问题，把设计判断拆成 bolder、quieter、polish 等具体动作，适合沉淀为前端交付前的检查清单。",
+      "how": "在项目根目录执行 npx impeccable install，重载工具后运行 /impeccable init，再对现有页面里的定价卡片执行 /impeccable critique the pricing cards 看评分与修复优先级。"
+    },
+    {
+      "repo": "NousResearch/hermes-agent",
+      "title": "会记忆、会自建技能的个人 Agent",
+      "why": "README 展示了完整闭环：FTS5 会话检索加 LLM 摘要的跨会话记忆、复杂任务后自动生成并自我改进技能、内置 cron 定时任务、六种终端后端与多平台网关，且支持任意模型切换，是研究 Agent 长期记忆与技能沉淀的现成载体。",
+      "value": "适合作为个人常驻 Agent 的底座，把日常重复任务沉淀成可复用技能，并用定时任务无人值守执行；也便于批量生成工具调用轨迹用于研究。",
+      "how": "执行 curl -fsSL https://hermesagent.com/install.sh | bash，重载 shell 后运行 hermes，先让它记住一条偏好，再让它把某个重复操作整理成一个技能。"
+    },
+    {
+      "repo": "infiniflow/ragflow",
+      "title": "从 RAG 引擎长成 Agent 上下文基础设施",
+      "why": "README 记录它在 2026 年发布 1.0.0，并新增知识编译（Wiki、图谱、时间线、Skills）与四档思考深度的 Agentic 检索，定位已从检索增强生成转向「Agent 原生数据库」，是观察 RAG 演进方向的标杆项目。",
+      "value": "能把复杂格式文档变成带可追溯引用的知识库，模板化分块与可视化分块让人工可介入，适合做企业知识问答与 Agent 上下文层的底座。",
+      "how": "按 README 本地部署章节用 Docker 启动服务，新建知识库上传一份 PDF，选分块模板后提一个需要跨段落推理的问题，查看引用来源。"
+    }
+  ]
+}
