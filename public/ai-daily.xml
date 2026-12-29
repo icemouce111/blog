@@ -6,7 +6,32 @@
     <description>AI 应用观察，从具体工作、真实案例和公开数据看变化。</description>
     <language>zh-CN</language>
     <atom:link href="https://blog.icemouce.cc/ai-daily.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 28 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <item>
+        <title><![CDATA[AI 应用观察 · 预算参数一改，测算要等一周，AI 能省掉哪一步？]]></title>
+        <link>https://blog.icemouce.cc/ai-daily/2026-12-29</link>
+        <description><![CDATA[# AI 应用观察 · 2026年12月29日
+
+## 01 团队案例 · 预算测算提速
+
+1. **预算参数一改，测算要等一周，AI 能省掉哪一步？**
+
+   中顺洁柔的管理人员向 21 世纪经济报道复盘：过去调整预算参数要重新跑数，一次更新至少等一周，两个多月只能测算五六个场景。现在费用假设改变后，测算可实时更新。
+
+   **线索** 资料发布于 2026-12-29（北京时间）
+
+   **判断** 这是企业受访者自述，能说明测算环节从“等数”变成“边改边看”，不能说明预算结论更准。
+
+   **案例 · 中顺洁柔** 改的是参数更新后的重算环节
+
+   报道还提到，供应链平台结合订单、发货和库存等环节给出方案，电商 SKU 巡检和促销复盘实现自动化，人员转向选品、内容和客户运营。文章未说明预算模型误差、人工复核步骤和时间统计口径。
+
+   [21世纪经济报道](https://m.21jingji.com/article/20261229/87c5901fd3646ed60089629238827d8c.html)
+
+   **行动 · 用一张假设表试一次** 手写三行费]]></description>
+        <pubDate>Tue, 29 Dec 2026 00:00:00 +0800</pubDate>
+        <guid>https://blog.icemouce.cc/ai-daily/2026-12-29</guid>
+    </item>
     <item>
         <title><![CDATA[AI 应用观察 · 给客服智能体定“一小时最多两次”这类规则，写漏了细节怎么办？]]></title>
         <link>https://blog.icemouce.cc/ai-daily/2026-12-28</link>
@@ -564,24 +589,6 @@
 - **obra/superpowers**：An agentic skills framework & so]]></description>
         <pubDate>Fri, 27 Nov 2026 00:00:00 +0800</pubDate>
         <guid>https://blog.icemouce.cc/ai-daily/2026-11-27</guid>
-    </item>
-    <item>
-        <title><![CDATA[AI 行动情报站 - 2026年11月26日]]></title>
-        <link>https://blog.icemouce.cc/ai-daily/2026-11-26</link>
-        <description><![CDATA[# AI 行动情报站 - 2026年11月26日
-
-> 只保留能帮助你理解变化、开始实践或积累作品的 AI 信号。信息来自产品官方、开源社区、开发者讨论、官方活动页与明确归因的聚合摘要。
-> 编辑重点：Agent 工程与工作流、普通人的 AI 办公、AI 编程与开源实践、产品及创作者机会。
-
----
-
-## 01 📡 今日来源速览
-
-### GitHub Trending
-- **elementalsouls/Claude-BugHunter**：A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vuln… [来源](https://github.com/elementalsouls/Claude-BugHunter)
-- **obra/superpowers**：An agentic skills framework & so]]></description>
-        <pubDate>Thu, 26 Nov 2026 00:00:00 +0800</pubDate>
-        <guid>https://blog.icemouce.cc/ai-daily/2026-11-26</guid>
     </item>
 </channel>
 </rss>
