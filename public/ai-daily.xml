@@ -6,7 +6,28 @@
     <description>AI 应用观察，从具体工作、真实案例和公开数据看变化。</description>
     <language>zh-CN</language>
     <atom:link href="https://blog.icemouce.cc/ai-daily.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 29 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <item>
+        <title><![CDATA[AI 应用观察 · 修缮现场查灰浆配比，AI 答出的数字怎么核对？]]></title>
+        <link>https://blog.icemouce.cc/ai-daily/2026-12-30</link>
+        <description><![CDATA[# AI 应用观察 · 2026年12月30日
+
+## 01 条文核对 · 古建修缮查规范
+
+1. **修缮现场查灰浆配比，AI 答出的数字怎么核对？**
+
+   古建修缮现场要查允许偏差、灰浆配比、木材含水率这类硬数字，答错一个数，可能做坏一道地仗、换错一根构件。亚马逊云科技中文博客介绍，他们为某古建修缮企业构建了规章制度知识库，让现场人员像问老师傅一样提问，同时拿到答案和出处。
+
+   **线索** 资料发布于 2026-12-30（北京时间）
+
+   **判断** 这类工作适合把“每个数字都能翻回原文”当作硬要求，而不是只看回答是否通顺。
+
+   **案例 · 亚马逊云科技（厂商自述）** 把答案钉回原文
+
+   厂商称，按字数切块的标准做法会把表格和条款切散，新旧版本混在一起，模型还会补出原文没有的数字。其做法是让每段内容还原到“哪份标准、哪一章、哪一条、哪张表”，默认只检索现行版本，并要求每个数字都能在原文中找到。在 32 份文档、1,407 页语料的 43 题回归评测中，引用得分 1.000，98 条引用全部落在原文对应页。这是厂商公布的评测，不是现场使用记录。]]></description>
+        <pubDate>Wed, 30 Dec 2026 00:00:00 +0800</pubDate>
+        <guid>https://blog.icemouce.cc/ai-daily/2026-12-30</guid>
+    </item>
     <item>
         <title><![CDATA[AI 应用观察 · 预算参数一改，测算要等一周，AI 能省掉哪一步？]]></title>
         <link>https://blog.icemouce.cc/ai-daily/2026-12-29</link>
@@ -571,24 +592,6 @@
 - **obra/superpowers**：An agentic skills framework & so]]></description>
         <pubDate>Sat, 28 Nov 2026 00:00:00 +0800</pubDate>
         <guid>https://blog.icemouce.cc/ai-daily/2026-11-28</guid>
-    </item>
-    <item>
-        <title><![CDATA[AI 行动情报站 - 2026年11月27日]]></title>
-        <link>https://blog.icemouce.cc/ai-daily/2026-11-27</link>
-        <description><![CDATA[# AI 行动情报站 - 2026年11月27日
-
-> 只保留能帮助你理解变化、开始实践或积累作品的 AI 信号。信息来自产品官方、开源社区、开发者讨论、官方活动页与明确归因的聚合摘要。
-> 编辑重点：Agent 工程与工作流、普通人的 AI 办公、AI 编程与开源实践、产品及创作者机会。
-
----
-
-## 01 📡 今日来源速览
-
-### GitHub Trending
-- **elementalsouls/Claude-BugHunter**：A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vuln… [来源](https://github.com/elementalsouls/Claude-BugHunter)
-- **obra/superpowers**：An agentic skills framework & so]]></description>
-        <pubDate>Fri, 27 Nov 2026 00:00:00 +0800</pubDate>
-        <guid>https://blog.icemouce.cc/ai-daily/2026-11-27</guid>
     </item>
 </channel>
 </rss>
