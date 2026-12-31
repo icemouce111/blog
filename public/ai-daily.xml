@@ -6,7 +6,32 @@
     <description>AI 应用观察，从具体工作、真实案例和公开数据看变化。</description>
     <language>zh-CN</language>
     <atom:link href="https://blog.icemouce.cc/ai-daily.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <item>
+        <title><![CDATA[AI 应用观察 · 团队把任务交给 AI 分派后，谁来判断它做得对不对？]]></title>
+        <link>https://blog.icemouce.cc/ai-daily/2026-12-31</link>
+        <description><![CDATA[# AI 应用观察 · 2026年12月31日
+
+## 01 团队案例 · 周报与任务分派
+
+1. **团队把任务交给 AI 分派后，谁来判断它做得对不对？**
+
+   软件团队把任务分派、卡点跟进和协作经验记录交给平台，AI 给方案，最终判断仍由人作出。难点不在生成，而在提示不完整、不同智能体对同一事项口径不一。
+
+   **线索** 资料发布于 2026-12-30（北京时间）
+
+   **判断** 适合把 AI 放在“出方案”的位置，判断权留在人手里；前提是有人负责统一口径。
+
+   **案例 · 锐捷网络软件项目经理** 提示不完整就补培训
+
+   东南网采访的项目经理发现员工提示不完整后组织培训，也曾人工统一不同智能体对同一事项的判断口径。报道列出周报生成从 180 分钟缩短至 30 分钟，但未交代样本、工作范围和人工复核工时。
+
+   [东南网](https://fjnews.fjsen.com/2026-12/30/content_32308333.htm)
+
+   **行动 · 用一份模糊任务试一次** 写一条模拟任务：“把上次那张表也更新一下，顺便提醒相关人。”让]]></description>
+        <pubDate>Thu, 31 Dec 2026 00:00:00 +0800</pubDate>
+        <guid>https://blog.icemouce.cc/ai-daily/2026-12-31</guid>
+    </item>
     <item>
         <title><![CDATA[AI 应用观察 · 修缮现场查灰浆配比，AI 答出的数字怎么核对？]]></title>
         <link>https://blog.icemouce.cc/ai-daily/2026-12-30</link>
@@ -574,24 +599,6 @@
 - **obra/superpowers**：An agentic skills framework & so]]></description>
         <pubDate>Sun, 29 Nov 2026 00:00:00 +0800</pubDate>
         <guid>https://blog.icemouce.cc/ai-daily/2026-11-29</guid>
-    </item>
-    <item>
-        <title><![CDATA[AI 行动情报站 - 2026年11月28日]]></title>
-        <link>https://blog.icemouce.cc/ai-daily/2026-11-28</link>
-        <description><![CDATA[# AI 行动情报站 - 2026年11月28日
-
-> 只保留能帮助你理解变化、开始实践或积累作品的 AI 信号。信息来自产品官方、开源社区、开发者讨论、官方活动页与明确归因的聚合摘要。
-> 编辑重点：Agent 工程与工作流、普通人的 AI 办公、AI 编程与开源实践、产品及创作者机会。
-
----
-
-## 01 📡 今日来源速览
-
-### GitHub Trending
-- **elementalsouls/Claude-BugHunter**：A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vuln… [来源](https://github.com/elementalsouls/Claude-BugHunter)
-- **obra/superpowers**：An agentic skills framework & so]]></description>
-        <pubDate>Sat, 28 Nov 2026 00:00:00 +0800</pubDate>
-        <guid>https://blog.icemouce.cc/ai-daily/2026-11-28</guid>
     </item>
 </channel>
 </rss>
