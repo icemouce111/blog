@@ -1,0 +1,199 @@
+{
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31 21:31",
+  "mode": "analyzed",
+  "intro": "今日榜单由 Agent 技能与执行框架领跑：从技能包、渲染引擎到安全审计和文档解析，AI 工程化正从对话走向可交付工作流。",
+  "repos": [
+    {
+      "rank": 1,
+      "fullName": "physicsdolphin/nv-uefi-unlocker",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "language": "Rust",
+      "stars": 7058,
+      "starsToday": 1777,
+      "forks": 510,
+      "topics": [],
+      "what": "一个用 Rust 编写的 UEFI 预驱动解锁工具，在显卡驱动加载前，通过 U 盘启动链依次执行 SEC2 清理、FWSEC/WPR2 校验、签名 Booter 和通用 PLM 攻击载荷，临时解除 NVIDIA 显卡的算力速率限制、TPC/GPC 开核和 ReBAR 限制，断电即恢复原状。",
+      "help": "适合拥有 GTX 16、RTX 20/30/40 系列显卡、希望在不刷写 VBIOS 的前提下提升 Tensor 算力或恢复被屏蔽核心的玩家与 AI 推理用户；不支持 Pascal 及更早、GA100、Hopper 和 RTX 50。",
+      "how": "先读 docs/faq.md 和 docs/compatibility.md 确认自己的显卡型号在支持矩阵内，再按 README 的 U 盘文件放置说明制作启动盘，从 U 盘引导进入系统后运行 ssdiag 检查是否显示 UNLOCKED。"
+    },
+    {
+      "rank": 2,
+      "fullName": "shinyobjectz/raea",
+      "url": "https://github.com/shinyobjectz/raea",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "language": "TypeScript",
+      "stars": 9049,
+      "starsToday": 1489,
+      "forks": 660,
+      "topics": [],
+      "what": "一个本地 GPU 渲染引擎，用 TypeScript 配合 Solid（前端响应式框架）和 Three.js（3D 图形库）把视频、动效、3D 和游戏写成代码文件，通过 raea 命令行渲染成 MP4 或网页，并内置 Slang 着色器实现的光线追踪和 Open Image Denoise 降噪。",
+      "help": "适合想让 AI 编程代理直接产出视频广告、动效或可玩 3D 场景的创作者和开发者，也适合需要把渲染能力嵌入自有产品的团队。",
+      "how": "在 macOS 或 Linux 执行 curl -fsSL https://raea.io/install | sh（Windows 用 irm https://raea.io/install.ps1 | iex），然后保存 README 里的 flight.tsx，运行 raea render flight.tsx flight.mp4 --in rays=on 看第一段渲染结果。"
+    },
+    {
+      "rank": 3,
+      "fullName": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": 363159,
+      "starsToday": 1482,
+      "forks": 30701,
+      "topics": [],
+      "what": "一套面向真实工程而非氛围编程的 Agent 技能集合，以可编辑、可组合的小文件形式提供，核心技能包括用 /grill-me 让代理先反问需求、用共享术语表统一领域语言，并支持 Claude Code、Codex、Copilot、Gemini CLI 等多种代理安装。",
+      "help": "适合觉得 AI 编程代理经常理解偏差、输出啰嗦、缺乏项目上下文的工程师，希望用轻量技能而非重型流程框架来约束代理行为。",
+      "how": "在 Claude Code 里执行 claude plugin install mattpocock-skills@claude-plugins-official（其他代理见 README 对应命令），然后在仓库里运行一次 /setup-matt-pocock-skills 配置 issue 跟踪器和标签。"
+    },
+    {
+      "rank": 4,
+      "fullName": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "language": "Python",
+      "stars": 15545,
+      "starsToday": 1251,
+      "forks": 1257,
+      "topics": [],
+      "what": "一套把自然语言请求变成 2D 游戏美术的 Agent 技能，覆盖角色、动作帧、地图和可在浏览器里玩的完整游戏，通过给 Claude Code、Codex、Grok 等代理提供绘制指南来分工协作，无需额外 API key。",
+      "help": "适合独立游戏开发者和想快速产出 2D 角色动画、Boss 动作与场景素材的创作者，尤其适合只有单个 AI 订阅、不想搭复杂管线的人。",
+      "how": "按 README 的 Quickstart 把技能装进你的代理（如 Codex 或 Claude Code + Codex 组合），然后用一句话描述想要的角色和动作，例如“一个飞踢动作”，让代理按指南生成精灵图。"
+    },
+    {
+      "rank": 5,
+      "fullName": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "language": "TypeScript",
+      "stars": 226966,
+      "starsToday": 1192,
+      "forks": 11830,
+      "topics": [],
+      "what": "一套让 Agent 接入网页的知识基础设施，提供搜索、抓取任意页面为干净 Markdown 或结构化 JSON、用自然语言指令操作页面，以及通过 Alexandria 调用公司文件、法院记录、论文等数据源；有本地单二进制、云端和自托管三种形态，并附带 MCP 服务器。",
+      "help": "适合需要给 AI Agent 补充实时网页数据或结构化外部知识的开发者，以及希望自建抓取服务、控制成本与隐私的团队。",
+      "how": "无需注册直接运行 npx -y firecrawl-cli@latest scrape https://firecrawl.dev 看抓取效果，再按 README 用 claude mcp add 或 SDK 把 Firecrawl 接入你的代理。"
+    },
+    {
+      "rank": 6,
+      "fullName": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "language": "Python",
+      "stars": 90261,
+      "starsToday": 971,
+      "forks": 7250,
+      "topics": [],
+      "what": "一个把 PDF、Office、WPS、LaTeX、EPUB 等复杂文档转成 LLM 可用 Markdown 或结构化 JSON 的 Python 工具，支持扫描件 OCR，能抽取文本、表格、公式和图片，并支持分段阅读长文档、引用原始页码或区块。",
+      "help": "适合需要把大量合同、论文、报告喂给 RAG 或 Agent 工作流的开发者与知识管理团队，尤其是文档版式复杂、含表格公式的场景。",
+      "how": "用 pip 安装 mineru 后，按 README 的 Quick Start 对一份 PDF 执行解析命令，先看输出的 Markdown 是否保留了表格和公式结构。"
+    },
+    {
+      "rank": 7,
+      "fullName": "bytedance/deer-flow",
+      "url": "https://github.com/bytedance/deer-flow",
+      "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+      "language": "Python",
+      "stars": 88046,
+      "starsToday": 329,
+      "forks": 12624,
+      "topics": [],
+      "what": "一个基于 LangGraph 和 LangChain 的开源超级 Agent 运行框架，内置文件系统、记忆、技能、沙箱执行和子代理编排能力，可处理从几分钟到数小时的研究、编码和内容生成任务，2.0 版本为完全重写。",
+      "help": "适合需要长时程多步骤任务自动化的团队，例如数据管道、幻灯片生成、仪表盘搭建和内容工作流，也适合想研究 Agent 编排架构的开发者。",
+      "how": "执行 git clone https://github.com/bytedance/deer-flow.git && cd deer-flow && make setup 完成交互式配置，再用 make docker-init 和 make docker-start 启动，打开 http://localhost:2026。"
+    },
+    {
+      "rank": 8,
+      "fullName": "OpenBMB/MiniCPM-o",
+      "url": "https://github.com/OpenBMB/MiniCPM-o",
+      "description": "See, listen, and speak while thinking and acting.",
+      "language": "Python",
+      "stars": 27883,
+      "starsToday": 208,
+      "forks": 2192,
+      "topics": [],
+      "what": "一个原生全双工全模态 Agent 模型，基于 35B-A3B 混合专家架构，能在说话、推理和调用工具的同时持续处理实时视频与音频，通过 OmniAgent-Flow 的时间分复用把多模态流和工具调用排在同一条时间线上，并支持 DuFlex 自定义交互和本地低延迟推理。",
+      "help": "适合要做实时语音视频助手、可打断对话或端侧多模态 Agent 的开发者，也适合关注开源全模态模型与本地部署的研究者。",
+      "how": "先在官方平台 https://platform.modelbest.ai/playground/duplex 体验全双工对话，再按 README 的 Quick Start 选择 vLLM、SGLang-Omni 或 llama.cpp-omni 部署权重做本地调用。"
+    },
+    {
+      "rank": 9,
+      "fullName": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "language": "TypeScript",
+      "stars": 55791,
+      "starsToday": 178,
+      "forks": 6589,
+      "topics": [],
+      "what": "一个自主 AI 渗透测试代理，先分析 Web 应用源码找出攻击路径，再用浏览器自动化和命令行工具对运行中的应用与 API 执行真实漏洞利用，只有带可用概念验证的漏洞才会进入最终报告。",
+      "help": "适合在持续交付中希望每次构建都跑一次安全测试的团队，以及想用 AI 辅助红队演练的安全工程师；它定位为人类渗透测试师的补充而非替代。",
+      "how": "执行 npx @keygraph/shannon@latest 启动交互式引导，按提示配置模型和扫描目标，先对一个测试环境跑一次完整扫描看报告格式。"
+    },
+    {
+      "rank": 10,
+      "fullName": "soxoj/maigret",
+      "url": "https://github.com/soxoj/maigret",
+      "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+      "language": "Python",
+      "stars": 42636,
+      "starsToday": 134,
+      "forks": 3560,
+      "topics": [],
+      "what": "一个只凭用户名就能在 3 万多个网站排查账号并抓取公开信息的 OSINT（开源情报）工具，无需 API key，支持递归搜索、按标签筛选、绕过部分封锁与验证码、Tor/I2P 站点检查，并带网页界面和可选的 AI 分析摘要。",
+      "help": "适合安全研究人员、记者和尽职调查人员做账号溯源与公开信息收集，也适合需要把用户名检索能力嵌入自有工具链的开发者。",
+      "how": "确保 Python 3.10 以上后执行 pip install maigret && maigret YOUR_USERNAME，默认扫描流量最高的 500 个站点，加 -a 可扫全部。"
+    },
+    {
+      "rank": 11,
+      "fullName": "hatchet-dev/hatchet",
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "language": "Go",
+      "stars": 8620,
+      "starsToday": 22,
+      "forks": 589,
+      "topics": [],
+      "what": "一个用 Go 编写的后台任务、AI Agent 和持久化工作流编排引擎，支持 Python、TypeScript、Go、Ruby 应用，以 Postgres 作为任务运行时和可观测性的持久层，提供队列、自动重试、DAG、持久睡眠、事件等待、限流和实时监控。",
+      "help": "适合需要可靠执行长时任务和 Agent 工作流、又希望自托管且便于运维的团队，尤其看重正确性、水平扩展和可观测性的场景。",
+      "how": "在装有 Docker 的 macOS、Linux 或 WSL 上执行 curl -fsSL https://install.hatchet.run/install.sh | bash，然后 hatchet server start 启动本地服务，再按 docs.hatchet.run 的 cookbook 跑一个示例工作流。"
+    }
+  ],
+  "highlights": [
+    {
+      "repo": "bytedance/deer-flow",
+      "title": "DeerFlow 2.0：从深度研究框架重写为超级 Agent 运行框架",
+      "why": "2.0 是完全重写，内置文件系统、记忆、技能、沙箱和子代理编排，且刚登顶 GitHub Trending，说明社区已把它从研究工具扩展成通用 Agent 运行时。",
+      "value": "可直接作为长时程多步骤任务的执行底座，也能拆开研究其 LangGraph 编排、沙箱和记忆设计，适合沉淀成 Agent 工程教程。",
+      "how": "今天执行 git clone 后跑 make setup 和 make docker-start，打开 localhost:2026 提交一个需要多步检索与生成的任务，观察子代理和沙箱如何协作。"
+    },
+    {
+      "repo": "mattpocock/skills",
+      "title": "mattpocock/skills：用轻量技能约束真实工程中的 AI 代理",
+      "why": "作者明确反对重型流程框架，技能设计为小而可组合、可自行修改，覆盖需求对齐、领域语言和代码审查等真实失败模式，且安装只需 30 秒。",
+      "value": "能直接改善日常使用 Claude Code、Codex 时的需求偏差和输出啰嗦问题，也是学习如何写可复用 Agent 技能的现成样本。",
+      "how": "今天在 Claude Code 里安装插件并运行 /setup-matt-pocock-skills，然后对一个小改动先用 /grill-me 让代理反问需求再动手。"
+    },
+    {
+      "repo": "firecrawl/firecrawl",
+      "title": "Firecrawl：给 Agent 接上网页与结构化知识源",
+      "why": "同时提供本地单二进制、云端和自托管，新增无 key 的 Keyless 模式和 MCP 服务器，覆盖搜索、抓取、页面交互和 Alexandria 数据源，处于快速迭代期。",
+      "value": "是 RAG 和 Agent 获取实时网页数据的基础设施，可直接做成小白教程里的“让 Agent 读网页”环节，也能自托管控制成本。",
+      "how": "今天运行 npx -y firecrawl-cli@latest scrape https://firecrawl.dev 看 Markdown 输出，再用 claude mcp add 把本地 MCP 服务器接入代理。"
+    },
+    {
+      "repo": "KeygraphHQ/shannon",
+      "title": "Shannon：把渗透测试变成每次构建都能跑的 Agent",
+      "why": "它强调“没有可用利用就不出报告”，把源码分析与真实漏洞利用结合，并提供 CI/CD 集成和本地命令行运行，处于开源代理与安全测试结合的前沿。",
+      "value": "适合做 Agent 工程中的安全评测案例，也能作为教程演示如何让代理在沙箱里执行真实操作并产出可验证结论。",
+      "how": "今天在测试环境执行 npx @keygraph/shannon@latest，按引导配置模型后对一个本地 Web 应用跑一次扫描，检查报告里是否只保留带 PoC 的漏洞。"
+    },
+    {
+      "repo": "opendatalab/MinerU",
+      "title": "MinerU：把复杂文档变成 Agent 可读的结构化数据",
+      "why": "支持 PDF、Office、扫描件 OCR 和表格公式抽取，并强调引用原始页码与区块，是 RAG 和 Agent 工作流中高频且刚需的文档解析环节。",
+      "value": "能直接用于搭建文档问答或知识库教程，解决表格公式丢失这一常见痛点，也便于对比不同解析方案的效果。",
+      "how": "今天 pip 安装 mineru 后解析一份含表格的 PDF，检查输出的 Markdown 与 JSON 是否保留表格和公式，并记录页码引用格式。"
+    }
+  ]
+}
