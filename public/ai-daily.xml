@@ -6,7 +6,32 @@
     <description>AI 应用观察，从具体工作、真实案例和公开数据看变化。</description>
     <language>zh-CN</language>
     <atom:link href="https://blog.icemouce.cc/ai-daily.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 01 Jan 2027 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 00:00:00 +0800</lastBuildDate>
+    <item>
+        <title><![CDATA[AI 应用观察 · 合同要素提取上线七个月就停用，问题出在哪一步？]]></title>
+        <link>https://blog.icemouce.cc/ai-daily/2027-01-02</link>
+        <description><![CDATA[# AI 应用观察 · 2027年01月02日
+
+## 01 表格实操 · 合同要素提取停用之后
+
+1. **合同要素提取上线七个月就停用，问题出在哪一步？**
+
+   合同里的甲方、金额、期限被系统抽出来，填进审批单。上海宝软信息技术有限公司复盘一个合同要素提取应用：上线7个月后停用，月调用量从首月两千多次降到不足两百次；一次抽样中，无需人工修改就能直接采用的比例不足四成。团队把入口嵌进审批单，调用量回升两周后又下降。
+
+   **线索** 资料发布于 2026-12-31（北京时间）
+
+   **判断** 省下的录入时间，要和人工修改、维护的时间一起算；只算前者，容易高估收益。
+
+   **案例 · 服务商复盘** 入口嵌进审批单也没留住人
+
+   文章指出，实际人工修改和维护工时需要纳入判断。客户身份、抽样数量和数据核验方式未披露，这是服务商自述，不能推断其他项目必然如此。
+
+   [上海宝软企业AI落地复盘](https://www.isoftbao.com/news/enterprise-ai-review-2026-12-shutdown)
+
+   **行动 · 用一页模]]></description>
+        <pubDate>Sat, 02 Jan 2027 00:00:00 +0800</pubDate>
+        <guid>https://blog.icemouce.cc/ai-daily/2027-01-02</guid>
+    </item>
     <item>
         <title><![CDATA[AI 应用观察 · 工厂自己做一个看板，为什么还要 IT 批准？]]></title>
         <link>https://blog.icemouce.cc/ai-daily/2027-01-01</link>
@@ -588,24 +613,6 @@
 - **obra/superpowers**：An agentic skills framework & so]]></description>
         <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
         <guid>https://blog.icemouce.cc/ai-daily/2026-12-01</guid>
-    </item>
-    <item>
-        <title><![CDATA[AI 行动情报站 - 2026年11月30日]]></title>
-        <link>https://blog.icemouce.cc/ai-daily/2026-11-30</link>
-        <description><![CDATA[# AI 行动情报站 - 2026年11月30日
-
-> 只保留能帮助你理解变化、开始实践或积累作品的 AI 信号。信息来自产品官方、开源社区、开发者讨论、官方活动页与明确归因的聚合摘要。
-> 编辑重点：Agent 工程与工作流、普通人的 AI 办公、AI 编程与开源实践、产品及创作者机会。
-
----
-
-## 01 📡 今日来源速览
-
-### GitHub Trending
-- **elementalsouls/Claude-BugHunter**：A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vuln… [来源](https://github.com/elementalsouls/Claude-BugHunter)
-- **obra/superpowers**：An agentic skills framework & so]]></description>
-        <pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-        <guid>https://blog.icemouce.cc/ai-daily/2026-11-30</guid>
     </item>
 </channel>
 </rss>

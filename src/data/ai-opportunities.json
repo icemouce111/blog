@@ -1,16 +1,16 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2027-01-01",
+  "updatedAt": "2027-01-02",
   "collection": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "searches": 2,
     "searchFailures": 0,
-    "discovered": 3,
+    "discovered": 0,
     "pagesChecked": 10,
-    "pageFailures": 7,
+    "pageFailures": 5,
     "verified": 2,
     "directoriesChecked": 1,
-    "modelStatus": "no-verified-results",
+    "modelStatus": "completed",
     "discoveryFingerprint": "469404ab43bd470a06012d23222d209533604aaf8d4a87f4d944743f78434b54",
     "channels": {},
     "reviewQueue": [
@@ -521,9 +521,10 @@
       "priority": 40,
       "verification": "pending",
       "verifiedAt": "2026-10-30",
-      "checkedAt": "2026-10-30",
+      "checkedAt": "2027-01-02",
       "sourceHash": "3d2d80e8295742feae55437a91bd8e7f7021b5fe0d00608a73a05c40ad65273f",
-      "pendingReason": "核验已超过有效期或细则不完整，待重新确认"
+      "pendingReason": "官方页面发生变化或需重新确认",
+      "checkNote": "奖励类型不明确"
     },
     {
       "id": "libtv-honor-2026",
@@ -764,7 +765,7 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "discoveredAt": "2026-12-03",
       "pendingReason": "本次未能读取官方细则，待重新核实",
       "checkNote": "本次未读到完整官方页面，保留上次核验日期"
@@ -1192,7 +1193,7 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "discoveredAt": "2026-11-19",
       "pendingReason": "本次未能读取官方细则，待重新核实",
       "checkNote": "本次未读到完整官方页面，保留上次核验日期"
@@ -1243,7 +1244,7 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "discoveredAt": "2026-12-06",
       "pendingReason": "本次未能读取官方细则，待重新核实",
       "checkNote": "本次未读到完整官方页面，保留上次核验日期"
@@ -1948,7 +1949,7 @@
       "priority": 50,
       "verification": "pending",
       "verifiedAt": null,
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "discoveredAt": "2026-12-03",
       "pendingReason": "本次未能读取官方细则，待重新核实",
       "checkNote": "本次未读到完整官方页面，保留上次核验日期"
@@ -2447,8 +2448,8 @@
       "minFollowers": null,
       "priority": 58,
       "verification": "official",
-      "verifiedAt": "2027-01-01",
-      "checkedAt": "2027-01-01",
+      "verifiedAt": "2027-01-02",
+      "checkedAt": "2027-01-02",
       "sourceHash": "9253b5129b0b0cfa15acf9754aa0020477c6364684428d35278eaee844760dfd"
     },
     {
@@ -2472,9 +2473,9 @@
       "priority": 60,
       "verification": "pending",
       "verifiedAt": "2026-10-30",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "sourceHash": "1a1292c791e1b3070335ddb9c7ce5c252dc4b4d41f8733c7ad038d57178ec3dd",
-      "checkNote": "官方页面需重新核对，未据可访问状态更新核验日期",
+      "checkNote": "奖励类型不明确",
       "pendingReason": "官方页面发生变化或需重新确认"
     },
     {
@@ -2496,8 +2497,8 @@
       "minFollowers": null,
       "priority": 78,
       "verification": "official",
-      "verifiedAt": "2027-01-01",
-      "checkedAt": "2027-01-01",
+      "verifiedAt": "2027-01-02",
+      "checkedAt": "2027-01-02",
       "sourceHash": "37b86e1bdfa64108ccd0dc362313290c9be7ad6e1cae177b221efac0f1640ed6"
     },
     {
